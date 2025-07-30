@@ -1,0 +1,268 @@
+{
+  "id": "ch",
+  "name": "Schweiz",
+  "licenseExample": "ZH 123456",
+  "wikiLink": "https://de.wikipedia.org/wiki/Kontrollschild_(Schweiz)",
+  "regions": [
+    {
+      "code": "AG",
+      "name": "Aargau",
+      "licenseExample": "AG 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Aargau",
+      "funFact": "Der Aargau wird auch 'Wasserschloss der Schweiz' genannt, da sich hier Aare, Reuss und Limmat vereinigen. Zudem steht hier die Habsburg, Stammburg der berühmten Herrscherdynastie.",
+      "population": 735619,
+      "latitude": 47.3909,
+      "longitude": 8.0431
+    },
+    {
+      "code": "AI",
+      "name": "Appenzell Innerrhoden",
+      "licenseExample": "AI 12345",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Appenzell_Innerrhoden",
+      "funFact": "Der kleinste Schweizer Kanton nach Einwohnerzahl führte erst 1990 das Frauenwahlrecht ein - als letzter Kanton Europas. Die Landsgemeinde unter freiem Himmel ist ein UNESCO-Weltkulturerbe.",
+      "population": 16732,
+      "latitude": 47.3317,
+      "longitude": 9.4073
+    },
+    {
+      "code": "AR",
+      "name": "Appenzell Ausserrhoden",
+      "licenseExample": "AR 12345",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Appenzell_Ausserrhoden",
+      "funFact": "Appenzell Ausserrhoden entstand 1597 durch die konfessionelle Spaltung des ursprünglichen Kantons Appenzell. Hier wird seit Jahrhunderten der berühmte Appenzeller Käse hergestellt.",
+      "population": 56688,
+      "latitude": 47.3667,
+      "longitude": 9.2833
+    },
+    {
+      "code": "BE",
+      "name": "Bern",
+      "licenseExample": "BE 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Bern",
+      "funFact": "Bern ist die 'Bierhauptstadt' der Schweiz mit der höchsten Brauerei-Dichte des Landes. Die Stadt wurde der Legende nach nach dem ersten erlegten Bären benannt und Einstein entwickelte hier seine Relativitätstheorie.",
+      "population": 1070898,
+      "latitude": 46.9483,
+      "longitude": 7.4514
+    },
+    {
+      "code": "BL",
+      "name": "Basel-Landschaft",
+      "licenseExample": "BL 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Basel-Landschaft",
+      "funFact": "Basel-Landschaft entstand 1833 durch die Teilung des Kantons Basel nach dem 'Basler Kantonstrennung'. Das Baselbieter Kirschenwasser und die traditionelle Fasnacht sind weltbekannt.",
+      "population": 301280,
+      "latitude": 47.4814,
+      "longitude": 7.7492
+    },
+    {
+      "code": "BS",
+      "name": "Basel-Stadt",
+      "licenseExample": "BS 12345",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Basel-Stadt",
+      "funFact": "Basel-Stadt ist mit nur 37 km² der kleinste Schweizer Kanton, hat aber die höchste Bevölkerungsdichte. Hier steht das älteste Papiermuseum der Welt und die Stadt war schon zur Römerzeit wichtiger Handelsplatz.",
+      "population": 201333,
+      "latitude": 47.5584,
+      "longitude": 7.5733
+    },
+    {
+      "code": "FR",
+      "name": "Freiburg",
+      "licenseExample": "FR 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Freiburg",
+      "funFact": "Freiburg ist der einzige zweisprachige Kanton der Schweiz mit deutscher und französischer Amtssprache. Hier wird der berühmte Gruyère-Käse produziert und die Kathedrale St. Nikolaus hat das größte Orgelwerk der Schweiz.",
+      "population": 346589,
+      "latitude": 46.8059,
+      "longitude": 7.1525
+    },
+    {
+      "code": "GE",
+      "name": "Genf",
+      "licenseExample": "GE 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Genf",
+      "funFact": "Genf ist die 'internationale Hauptstadt' der Schweiz mit dem höchsten Ausländeranteil aller Kantone. John Calvin machte die Stadt zum 'protestantischen Rom' und hier wurde das Rote Kreuz gegründet.",
+      "population": 530999,
+      "latitude": 46.2044,
+      "longitude": 6.1432
+    },
+    {
+      "code": "GL",
+      "name": "Glarus",
+      "licenseExample": "GL 12345",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Glarus",
+      "funFact": "Glarus führte bereits 1864 das erste Fabrikgesetz der Schweiz ein und gilt als Wiege der Schweizer Arbeiterbewegung. Der Kanton hat nur drei Gemeinden - so wenige wie kein anderer.",
+      "population": 42364,
+      "latitude": 47.0415,
+      "longitude": 9.0678
+    },
+    {
+      "code": "GR",
+      "name": "Graubünden",
+      "licenseExample": "GR 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_GraubÃ¼nden",
+      "funFact": "Graubünden ist der einzige Kanton mit drei Amtssprachen: Deutsch, RÃ¤toromanisch und Italienisch. Der größte Kanton der Schweiz beherbergt 150 Täler, 615 Seen und über 930 Berggipfel.",
+      "population": 206111,
+      "latitude": 46.8489,
+      "longitude": 9.533
+    },
+    {
+      "code": "JU",
+      "name": "Jura",
+      "licenseExample": "JU 12345",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Jura",
+      "funFact": "Der Jura ist der jüngste Kanton der Schweiz (gegründet 1979) und entstand nach dem 'Jurakonflikt' als Abspaltung von Bern. Hier werden die berühmten Schweizer Uhren hergestellt und Pferde gezüchtet.",
+      "population": 74822,
+      "latitude": 47.3515,
+      "longitude": 7.3424
+    },
+    {
+      "code": "LU",
+      "name": "Luzern",
+      "licenseExample": "LU 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Luzern",
+      "funFact": "Luzern war der erste Kanton, der 1901 ein Autokennzeichen einführte. Die berühmte Kapellbrücke ist die älteste gedeckte Holzbrücke Europas und das Löwendenkmal gilt als 'traurigstes Stück Stein der Welt'.",
+      "population": 437838,
+      "latitude": 47.0505,
+      "longitude": 8.3054
+    },
+    {
+      "code": "NE",
+      "name": "Neuenburg",
+      "licenseExample": "NE 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Neuenburg",
+      "funFact": "Neuenburg war bis 1857 gleichzeitig preußisch und schweizerisch - der einzige Kanton mit dieser Doppelherrschaft. Hier wurde 1790 die erste Uhrmacherschule der Welt gegründet und Abraham-Louis Breguet erfand die moderne Armbanduhr.",
+      "population": 179496,
+      "latitude": 47.0005,
+      "longitude": 6.93
+    },
+    {
+      "code": "NW",
+      "name": "Nidwalden",
+      "licenseExample": "NW 12345",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Nidwalden",
+      "funFact": "Nidwalden ist einer der drei Urkantone der Schweiz und Geburtsort der Eidgenossenschaft. Der Kanton hat die tiefsten Steuern der Schweiz und beherbergt das Stanserhorn mit der ersten Cabrio-Luftseilbahn der Welt.",
+      "population": 45343,
+      "latitude": 46.9578,
+      "longitude": 8.3658
+    },
+    {
+      "code": "OW",
+      "name": "Obwalden",
+      "licenseExample": "OW 12345",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Obwalden",
+      "funFact": "Obwalden ist der zweite Urkanton und Heimat von Wilhelm Tell. Der Kanton besitzt mit dem Pilatus den 'Drachensberg' der Schweiz und hatte einst das strengste Sonntags-Fahrverbot Europas.",
+      "population": 39660,
+      "latitude": 46.8972,
+      "longitude": 8.2514
+    },
+    {
+      "code": "SG",
+      "name": "St. Gallen",
+      "licenseExample": "SG 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_St._Gallen",
+      "funFact": "St. Gallen war einst Europas Zentrum der Textilindustrie und heute gehen 50% aller Haute Couture-Stickereien weltweit von hier aus. Der FC St. Gallen ist der älteste Fußballclub Kontinentaleuropas (1879).",
+      "population": 539944,
+      "latitude": 47.4245,
+      "longitude": 9.3767
+    },
+    {
+      "code": "SH",
+      "name": "Schaffhausen",
+      "licenseExample": "SH 12345",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Schaffhausen",
+      "funFact": "Schaffhausen ist der nördlichste Kanton der Schweiz und beherbergt mit dem Rheinfall den mächtigsten Wasserfall Europas. Die Stadt war einst freie Reichsstadt und ist berühmt für ihre Erker und Wandmalereien.",
+      "population": 88650,
+      "latitude": 47.6979,
+      "longitude": 8.6309
+    },
+    {
+      "code": "SO",
+      "name": "Solothurn",
+      "licenseExample": "SO 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Solothurn",
+      "funFact": "Solothurn wird die 'schönste Barockstadt der Schweiz' genannt und hatte über 250 Jahre lang eine französische Botschaft - länger als jede andere Stadt. Die Zahl 11 ist überall in der Stadt zu finden.",
+      "population": 289731,
+      "latitude": 47.2067,
+      "longitude": 7.5339
+    },
+    {
+      "code": "SZ",
+      "name": "Schwyz",
+      "licenseExample": "SZ 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Schwyz",
+      "funFact": "Schwyz gab der ganzen Schweiz ihren Namen und ist einer der drei Urkantone. Hier werden seit 1291 die Original-Bundesbriefe aufbewahrt und das berühmte Schweizer Taschenmesser wurde hier erfunden.",
+      "population": 168906,
+      "latitude": 47.0202,
+      "longitude": 8.6532
+    },
+    {
+      "code": "TG",
+      "name": "Thurgau",
+      "licenseExample": "TG 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Thurgau",
+      "funFact": "Thurgau ist der 'Mostindien' der Schweiz - nirgends gibt es mehr Apfelbäume pro Quadratkilometer. Der Kanton wurde erst 1803 gegründet und war vorher nur gemeinsame Herrschaft der Eidgenossen.",
+      "population": 289731,
+      "latitude": 47.5663,
+      "longitude": 8.8958
+    },
+    {
+      "code": "TI",
+      "name": "Tessin",
+      "licenseExample": "TI 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Tessin",
+      "funFact": "Das Tessin ist die 'Sonnenstube der Schweiz' und der einzige vollständig italienischsprachige Kanton. Hier gibt es Palmen, Seen und mediterrane Architektur - sowie den höchsten Staudamm der Schweiz.",
+      "population": 353343,
+      "latitude": 46.1956,
+      "longitude": 9.0224
+    },
+    {
+      "code": "UR",
+      "name": "Uri",
+      "licenseExample": "UR 12345",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Uri",
+      "funFact": "Uri ist einer der drei Urkantone und Heimat der Wilhelm Tell-Sage. Der Kanton besitzt mit dem Gotthardpass die wichtigste Alpenquerung Europas und hier wurde das erste Alpine Postautosystem eingeführt.",
+      "population": 37317,
+      "latitude": 46.8805,
+      "longitude": 8.6239
+    },
+    {
+      "code": "VD",
+      "name": "Waadt",
+      "licenseExample": "VD 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Waadt",
+      "funFact": "Die Waadt beherbergt das UNESCO-Welterbe Lavaux - die spektakulärsten Weinberg-Terrassen der Welt. Hier befindet sich das Olympische Museum in Lausanne und Freddie Mercury lebte viele Jahre am Genfersee.",
+      "population": 830431,
+      "latitude": 46.5197,
+      "longitude": 6.6323
+    },
+    {
+      "code": "VS",
+      "name": "Wallis",
+      "licenseExample": "VS 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Wallis",
+      "funFact": "Das Wallis beherbergt 45 der 48 Viertausender der Schweiz, darunter das Matterhorn und die Dufourspitze. Hier befindet sich die höchste Bahnstation Europas und die längste Hängebrücke der Welt.",
+      "population": 348503,
+      "latitude": 46.2322,
+      "longitude": 7.3586
+    },
+    {
+      "code": "ZG",
+      "name": "Zug",
+      "licenseExample": "ZG 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Zug",
+      "funFact": "Zug ist der reichste Kanton der Schweiz mit den niedrigsten Steuern und der höchsten Millionärsdichte. Hier wurde die berühmte Zuger Kirschtorte erfunden und der Kanton ist kleiner als manche Schweizer Gemeinde.",
+      "population": 131164,
+      "latitude": 47.1663,
+      "longitude": 8.5113
+    },
+    {
+      "code": "ZH",
+      "name": "Zürich",
+      "licenseExample": "ZH 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kanton_Zürich",
+      "funFact": "Zürich ist der bevölkerungsreichste und wirtschaftsstärkste Kanton der Schweiz. Die Stadt wurde von den Römern Turicum genannt und hier wurde 1519 die Reformation durch Huldrych Zwingli eingeleitet.",
+      "population": 1615000,
+      "latitude": 47.3769,
+      "longitude": 8.5417
+    }
+  ]
+}

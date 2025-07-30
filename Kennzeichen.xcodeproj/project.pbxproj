@@ -1,0 +1,584 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		DC36F6832E3956A900B12487 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DC36F66D2E3956A700B12487 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DC36F6742E3956A700B12487;
+			remoteInfo = Kennzeichen;
+		};
+		DC36F68D2E3956A900B12487 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DC36F66D2E3956A700B12487 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DC36F6742E3956A700B12487;
+			remoteInfo = Kennzeichen;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		DC36F6752E3956A700B12487 /* Kennzeichen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kennzeichen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC36F6822E3956A900B12487 /* KennzeichenTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KennzeichenTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC36F68C2E3956A900B12487 /* KennzeichenUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KennzeichenUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		DC36F6772E3956A700B12487 /* Kennzeichen */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Kennzeichen;
+			sourceTree = "<group>";
+		};
+		DC36F6852E3956A900B12487 /* KennzeichenTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = KennzeichenTests;
+			sourceTree = "<group>";
+		};
+		DC36F68F2E3956A900B12487 /* KennzeichenUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = KennzeichenUITests;
+			sourceTree = "<group>";
+		};
+		DC36F6A82E3956DE00B12487 /* Resource */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Resource;
+			sourceTree = "<group>";
+		};
+		DC36F6B12E39589F00B12487 /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DC36F6B22E3958A800B12487 /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DC36F6722E3956A700B12487 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC36F67F2E3956A900B12487 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC36F6892E3956A900B12487 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DC36F66C2E3956A700B12487 = {
+			isa = PBXGroup;
+			children = (
+				DC36F6772E3956A700B12487 /* Kennzeichen */,
+				DC36F6852E3956A900B12487 /* KennzeichenTests */,
+				DC36F68F2E3956A900B12487 /* KennzeichenUITests */,
+				DC36F6A82E3956DE00B12487 /* Resource */,
+				DC36F6B12E39589F00B12487 /* Models */,
+				DC36F6B22E3958A800B12487 /* Views */,
+				DC36F6762E3956A700B12487 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DC36F6762E3956A700B12487 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DC36F6752E3956A700B12487 /* Kennzeichen.app */,
+				DC36F6822E3956A900B12487 /* KennzeichenTests.xctest */,
+				DC36F68C2E3956A900B12487 /* KennzeichenUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DC36F6742E3956A700B12487 /* Kennzeichen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC36F6962E3956A900B12487 /* Build configuration list for PBXNativeTarget "Kennzeichen" */;
+			buildPhases = (
+				DC36F6712E3956A700B12487 /* Sources */,
+				DC36F6722E3956A700B12487 /* Frameworks */,
+				DC36F6732E3956A700B12487 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DC36F6772E3956A700B12487 /* Kennzeichen */,
+				DC36F6A82E3956DE00B12487 /* Resource */,
+				DC36F6B12E39589F00B12487 /* Models */,
+				DC36F6B22E3958A800B12487 /* Views */,
+			);
+			name = Kennzeichen;
+			packageProductDependencies = (
+			);
+			productName = Kennzeichen;
+			productReference = DC36F6752E3956A700B12487 /* Kennzeichen.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DC36F6812E3956A900B12487 /* KennzeichenTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC36F6992E3956A900B12487 /* Build configuration list for PBXNativeTarget "KennzeichenTests" */;
+			buildPhases = (
+				DC36F67E2E3956A900B12487 /* Sources */,
+				DC36F67F2E3956A900B12487 /* Frameworks */,
+				DC36F6802E3956A900B12487 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DC36F6842E3956A900B12487 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DC36F6852E3956A900B12487 /* KennzeichenTests */,
+			);
+			name = KennzeichenTests;
+			packageProductDependencies = (
+			);
+			productName = KennzeichenTests;
+			productReference = DC36F6822E3956A900B12487 /* KennzeichenTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DC36F68B2E3956A900B12487 /* KennzeichenUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC36F69C2E3956A900B12487 /* Build configuration list for PBXNativeTarget "KennzeichenUITests" */;
+			buildPhases = (
+				DC36F6882E3956A900B12487 /* Sources */,
+				DC36F6892E3956A900B12487 /* Frameworks */,
+				DC36F68A2E3956A900B12487 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DC36F68E2E3956A900B12487 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DC36F68F2E3956A900B12487 /* KennzeichenUITests */,
+			);
+			name = KennzeichenUITests;
+			packageProductDependencies = (
+			);
+			productName = KennzeichenUITests;
+			productReference = DC36F68C2E3956A900B12487 /* KennzeichenUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DC36F66D2E3956A700B12487 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					DC36F6742E3956A700B12487 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					DC36F6812E3956A900B12487 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = DC36F6742E3956A700B12487;
+					};
+					DC36F68B2E3956A900B12487 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = DC36F6742E3956A700B12487;
+					};
+				};
+			};
+			buildConfigurationList = DC36F6702E3956A700B12487 /* Build configuration list for PBXProject "Kennzeichen" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DC36F66C2E3956A700B12487;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DC36F6762E3956A700B12487 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DC36F6742E3956A700B12487 /* Kennzeichen */,
+				DC36F6812E3956A900B12487 /* KennzeichenTests */,
+				DC36F68B2E3956A900B12487 /* KennzeichenUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DC36F6732E3956A700B12487 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC36F6802E3956A900B12487 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC36F68A2E3956A900B12487 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DC36F6712E3956A700B12487 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC36F67E2E3956A900B12487 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC36F6882E3956A900B12487 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DC36F6842E3956A900B12487 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DC36F6742E3956A700B12487 /* Kennzeichen */;
+			targetProxy = DC36F6832E3956A900B12487 /* PBXContainerItemProxy */;
+		};
+		DC36F68E2E3956A900B12487 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DC36F6742E3956A700B12487 /* Kennzeichen */;
+			targetProxy = DC36F68D2E3956A900B12487 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DC36F6942E3956A900B12487 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 89UC4M2344;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DC36F6952E3956A900B12487 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 89UC4M2344;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DC36F6972E3956A900B12487 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 89UC4M2344;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = locmedia.Kennzeichen;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DC36F6982E3956A900B12487 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 89UC4M2344;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = locmedia.Kennzeichen;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DC36F69A2E3956A900B12487 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 89UC4M2344;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = locmedia.KennzeichenTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kennzeichen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Kennzeichen";
+			};
+			name = Debug;
+		};
+		DC36F69B2E3956A900B12487 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 89UC4M2344;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = locmedia.KennzeichenTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kennzeichen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Kennzeichen";
+			};
+			name = Release;
+		};
+		DC36F69D2E3956A900B12487 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 89UC4M2344;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = locmedia.KennzeichenUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Kennzeichen;
+			};
+			name = Debug;
+		};
+		DC36F69E2E3956A900B12487 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 89UC4M2344;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = locmedia.KennzeichenUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Kennzeichen;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DC36F6702E3956A700B12487 /* Build configuration list for PBXProject "Kennzeichen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC36F6942E3956A900B12487 /* Debug */,
+				DC36F6952E3956A900B12487 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC36F6962E3956A900B12487 /* Build configuration list for PBXNativeTarget "Kennzeichen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC36F6972E3956A900B12487 /* Debug */,
+				DC36F6982E3956A900B12487 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC36F6992E3956A900B12487 /* Build configuration list for PBXNativeTarget "KennzeichenTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC36F69A2E3956A900B12487 /* Debug */,
+				DC36F69B2E3956A900B12487 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC36F69C2E3956A900B12487 /* Build configuration list for PBXNativeTarget "KennzeichenUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC36F69D2E3956A900B12487 /* Debug */,
+				DC36F69E2E3956A900B12487 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DC36F66D2E3956A700B12487 /* Project object */;
+}

@@ -1,0 +1,258 @@
+{
+  "id": "at",
+  "name": "Österreich",
+  "licenseExample": "W-12345 A",
+  "wikiLink": "https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Österreich)",
+  "regions": [
+    {
+      "code": "W",
+      "name": "Wien",
+      "licenseExample": "W-12345 A",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wien",
+      "funFact": "Wien ist die einzige Metropole der Welt mit Weinbau innerhalb der Stadtgrenzen und hat mehr Brücken als Venedig. Die Stadt war über 600 Jahre Zentrum des Habsburgerreichs.",
+      "population": 1975498,
+      "latitude": 48.2082,
+      "longitude": 16.3738
+    },
+    {
+      "code": "G",
+      "name": "Graz",
+      "licenseExample": "G-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Graz",
+      "funFact": "Graz ist UNESCO‑Weltkulturerbe und mit über 45.000 Studierenden eine der größten Universitätsstädte Österreichs. Die Altstadt gilt als besterhaltene Altstadt Mitteleuropas.",
+      "population": 299024,
+      "latitude": 47.0707,
+      "longitude": 15.4395
+    },
+    {
+      "code": "L",
+      "name": "Linz",
+      "licenseExample": "L-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Linz",
+      "funFact": "Linz war 2009 Kulturhauptstadt Europas und ist Österreichs Stahlstadt mit dem größten Stahlwerk des Landes. Hitler wollte die Stadt zu seinem Alterssitz ausbauen.",
+      "population": 207247,
+      "latitude": 48.3064,
+      "longitude": 14.2861
+    },
+    {
+      "code": "S",
+      "name": "Salzburg",
+      "licenseExample": "S-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Salzburg",
+      "funFact": "Salzburg ist Mozarts Geburtsstadt und UNESCO‑Weltkulturerbe mit der besterhaltenen barocken Altstadt nördlich der Alpen. Hier wurde auch Red Bull 1987 erfunden.",
+      "population": 155416,
+      "latitude": 47.8095,
+      "longitude": 13.055
+    },
+    {
+      "code": "I",
+      "name": "Innsbruck",
+      "licenseExample": "I-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Innsbruck",
+      "funFact": "Innsbruck war zweimal Olympia‑Gastgeber (1964, 1976) und beherbergt den höchstgelegenen Zoo Europas. Die Stadt ist das Zentrum der Europaregion Tirol.",
+      "population": 132236,
+      "latitude": 47.2692,
+      "longitude": 11.4041
+    },
+    {
+      "code": "K",
+      "name": "Klagenfurt",
+      "licenseExample": "K-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Klagenfurt_am_Wörthersee",
+      "funFact": "Klagenfurt liegt am wärmsten Alpensee Europas, dem Wörthersee mit bis zu 28 °C Wassertemperatur. Die Stadt war bis 1518 Sitz der Kärntner Landstände.",
+      "population": 101403,
+      "latitude": 46.6244,
+      "longitude": 14.3055
+    },
+    {
+      "code": "VI",
+      "name": "Villach",
+      "licenseExample": "VI-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Villach",
+      "funFact": "Villach ist die siebtgrößte Stadt Österreichs und wichtiger Verkehrsknotenpunkt zwischen Italien, Slowenien und Österreich. Die Stadt hat 15 Thermalbäder in der Umgebung.",
+      "population": 63681,
+      "latitude": 46.6111,
+      "longitude": 13.8558
+    },
+    {
+      "code": "WE",
+      "name": "Wels",
+      "licenseExample": "WE-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wels",
+      "funFact": "Wels war im Mittelalter eine der reichsten Städte Österreichs und ist heute das Zentrum der österreichischen Landwirtschaftsmesse. Kaiser Maximilian I. starb hier 1519.",
+      "population": 62946,
+      "latitude": 48.1597,
+      "longitude": 14.0289
+    },
+    {
+      "code": "P",
+      "name": "Perg",
+      "licenseExample": "P-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bezirk_Perg",
+      "funFact": "Der Bezirk Perg liegt im Mühlviertel und ist bekannt für die Burgruine Clam, eine der ältesten Burgen Österreichs. Die Region ist ein wichtiges Granit‑Abbaugebiet.",
+      "population": 69448,
+      "latitude": 48.2511,
+      "longitude": 14.6383
+    },
+    {
+      "code": "DO",
+      "name": "Dornbirn",
+      "licenseExample": "DO-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Dornbirn",
+      "funFact": "Dornbirn ist die größte Stadt Vorarlbergs und wichtiges Textilzentrum mit der jährlichen Bregenzer Festspiele‑Seebühne in der Nähe. Die Stadt liegt nur 12 km vom Bodensee entfernt.",
+      "population": 50029,
+      "latitude": 47.4125,
+      "longitude": 9.7417
+    },
+    {
+      "code": "ST",
+      "name": "Steyr",
+      "licenseExample": "ST-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Steyr",
+      "funFact": "Steyr ist die drittälteste Stadt Österreichs und war jahrhundertelang Zentrum der Waffenproduktion – hier entstanden die berühmten Steyr‑Gewehre. Die Altstadt ist vollständig unter Denkmalschutz.",
+      "population": 38309,
+      "latitude": 48.0384,
+      "longitude": 14.4208
+    },
+    {
+      "code": "KR",
+      "name": "Krems",
+      "licenseExample": "KR-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Krems_an_der_Donau",
+      "funFact": "Krems ist das Zentrum der Wachau, einem UNESCO‑Weltkulturerbe und berühmt für den Weinbau. Die Stadt ist über 1000 Jahre alt und war im Mittelalter reicher als Wien.",
+      "population": 25435,
+      "latitude": 48.4092,
+      "longitude": 15.6142
+    },
+    {
+      "code": "BL",
+      "name": "Bludenz",
+      "licenseExample": "BL-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bludenz",
+      "funFact": "Bludenz ist die Schokoladenstadt Österreichs – hier produziert Milka seit 1901 seine berühmte Alpenmilch‑Schokolade. Die Stadt liegt am Zusammenfluss von fünf Tälern.",
+      "population": 14842,
+      "latitude": 47.1525,
+      "longitude": 9.8172
+    },
+    {
+      "code": "E",
+      "name": "Eisenstadt",
+      "licenseExample": "E-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Eisenstadt",
+      "funFact": "Eisenstadt ist die kleinste Landeshauptstadt Österreichs und war die Wirkungsstätte von Joseph Haydn am Hof der Fürsten Esterházy. Das Schloss Esterházy wird „österreichisches Versailles“ genannt.",
+      "population": 14895,
+      "latitude": 47.845,
+      "longitude": 16.52
+    },
+    {
+      "code": "B",
+      "name": "Bregenz",
+      "licenseExample": "B-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bregenz",
+      "funFact": "Bregenz ist berühmt für die Bregenzer Festspiele mit der größten Seebühne der Welt am Bodensee. Die Stadt liegt auf drei Länderebenen: Österreich, Deutschland und Schweiz treffen hier aufeinander.",
+      "population": 29806,
+      "latitude": 47.5058,
+      "longitude": 9.7473
+    },
+    {
+      "code": "WT",
+      "name": "Waidhofen an der Thaya",
+      "licenseExample": "WT-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bezirk_Waidhofen_an_der_Thaya",
+      "funFact": "Der Bezirk Waidhofen an der Thaya liegt im nördlichsten Waldviertel an der Grenze zu Tschechien. Die Region ist bekannt für den Mohn‑Anbau und die Burg Raabs an der Thaya.",
+      "population": 24810,
+      "latitude": 48.8089,
+      "longitude": 15.2953
+    },
+    {
+      "code": "HA",
+      "name": "Hallein",
+      "licenseExample": "HA-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bezirk_Hallein",
+      "funFact": "Hallein war jahrhundertelang durch Salzabbau reich – „weißes Gold“ brachte enormen Wohlstand. Heute ist der Bezirk Teil der UNESCO‑Welterberegion Hallstatt‑Dachstein.",
+      "population": 61616,
+      "latitude": 47.6833,
+      "longitude": 13.1
+    },
+    {
+      "code": "LL",
+      "name": "Lienz",
+      "licenseExample": "LL-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Lienz",
+      "funFact": "Lienz wird die „Sonnenstadt der Alpen“ genannt und hat über 2000 Sonnenstunden pro Jahr. Die Stadt liegt in Osttirol, ist aber durch Südtirol von Nordtirol getrennt.",
+      "population": 11903,
+      "latitude": 46.8289,
+      "longitude": 12.77
+    },
+    {
+      "code": "GD",
+      "name": "Gmunden",
+      "licenseExample": "GD-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Gmunden",
+      "funFact": "Gmunden am Traunsee ist berühmt für die Gmundner Keramik mit dem grünen Flammendekor, die seit 1492 produziert wird. Die Stadt war Sommersitz des Kaiserhofs.",
+      "population": 13204,
+      "latitude": 47.9167,
+      "longitude": 13.8
+    },
+    {
+      "code": "TU",
+      "name": "Tulln an der Donau",
+      "licenseExample": "TU-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Tulln_an_der_Donau",
+      "funFact": "Tulln ist die Geburtsstadt des berühmten Malers Egon Schiele und wird „Blumenstadt an der Donau“ genannt. Hier fand 2008 die Niederösterreichische Landesgartenschau statt.",
+      "population": 16816,
+      "latitude": 48.3278,
+      "longitude": 16.0578
+    },
+    {
+      "code": "KO",
+      "name": "Korneuburg",
+      "licenseExample": "KO-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Korneuburg",
+      "funFact": "Korneuburg war im Mittelalter Krönungsstadt – hier wurden österreichische Herzöge gekrönt. Die Stadtmauer aus dem 13. Jahrhundert ist noch heute weitgehend erhalten.",
+      "population": 12915,
+      "latitude": 48.35,
+      "longitude": 16.3333
+    },
+    {
+      "code": "WN",
+      "name": "Wiener Neustadt",
+      "licenseExample": "WN-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wiener_Neustadt",
+      "funFact": "Wiener Neustadt beherbergt die älteste Militärakademie der Welt (gegründet 1751) und war Geburtsort von Kaiser Maximilian I. Die Stadt wurde als „Neunkirchen“ geplant.",
+      "population": 47069,
+      "latitude": 47.8167,
+      "longitude": 16.25
+    },
+    {
+      "code": "FK",
+      "name": "Feldkirch",
+      "licenseExample": "FK-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Feldkirch_(Vorarlberg)",
+      "funFact": "Feldkirch ist die westlichste Stadt Österreichs und liegt im Vierländereck zu Deutschland, Schweiz und Liechtenstein. Die mittelalterliche Schattenburg thront über der Altstadt.",
+      "population": 34204,
+      "latitude": 47.2333,
+      "longitude": 9.6
+    },
+    {
+      "code": "VB",
+      "name": "Vöcklabruck",
+      "licenseExample": "VB-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Vöcklabruck",
+      "funFact": "Vöcklabruck liegt im Hausruckviertel und ist bekannt als Geburtsort des Komponisten Franz von Suppé. Die Stadt hat eine der schönsten erhaltenen Innenstädte Oberösterreichs.",
+      "population": 12433,
+      "latitude": 48.0,
+      "longitude": 13.6667
+    },
+    {
+      "code": "SP",
+      "name": "Spittal an der Drau",
+      "licenseExample": "SP-123 AB",
+      "wikiLink": "https://de.wikipedia.org/wiki/Spittal_an_der_Drau",
+      "funFact": "Spittal an der Drau liegt im oberen Drautal und ist das Tor zum Nationalpark Hohe Tauern. Das Renaissance-Schloss Porcia beherbergt ein Museum und Konzerte.",
+      "population": 15640,
+      "latitude": 46.8,
+      "longitude": 13.5
+    }
+  ]
+}

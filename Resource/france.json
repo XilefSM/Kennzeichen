@@ -1,0 +1,719 @@
+{
+  "id": "fr",
+  "name": "Frankreich",
+  "licenseExample": "AB-123-CD",
+  "wikiLink": "https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Frankreich)",
+  "regions": [
+    {
+      "code": "01",
+      "name": "Ain",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Ain",
+      "funFact": "Die Schlucht von Gorges de l’Ain ist ein beliebtes Klettergebiet; das Département gehört historisch zur Region Bresse.",
+      "population": 688626,
+      "latitude": 46.2057,
+      "longitude": 5.2259
+    },
+    {
+      "code": "02",
+      "name": "Aisne",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Aisne",
+      "funFact": "Im Ersten Weltkrieg fanden hier einige der blutigsten Schlachten statt – z. B. an der Chemin des Dames.",
+      "population": 528433,
+      "latitude": 49.5643,
+      "longitude": 3.6270
+    },
+    {
+      "code": "03",
+      "name": "Allier",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Allier",
+      "funFact": "Die Königsfamilie der Bourbonen stammt aus Allier; Vichy war Regierungssitz des kollaborierenden Frankreichs (1940–1944).",
+      "population": 331407,
+      "latitude": 46.1290,
+      "longitude": 3.4264
+    },
+    {
+      "code": "04",
+      "name": "Alpes-de-Haute-Provence",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Alpes-de-Haute-Provence",
+      "funFact": "Berühmt für den Lavendel-Anbau und die tiefste Schlucht Europas: Gorges du Verdon.",
+      "population": 167901,
+      "latitude": 44.1904,
+      "longitude": 6.2313
+    },
+    {
+      "code": "05",
+      "name": "Hautes-Alpes",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Hautes-Alpes",
+      "funFact": "Der Col d’Izoard ist ein legendärer Alpenpass der Tour de France; jährlich Treffpunkt für Radsportfans.",
+      "population": 142555,
+      "latitude": 44.5597,
+      "longitude": 6.0796
+    },
+    {
+      "code": "06",
+      "name": "Alpes-Maritimes",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Alpes-Maritimes",
+      "funFact": "Die Côte d’Azur mit Nizza, Cannes und Antibes ist berühmt für ihre mediterrane Eleganz und Filmfestivals.",
+      "population": 1094576,
+      "latitude": 43.9352,
+      "longitude": 7.1790
+    },
+    {
+      "code": "07",
+      "name": "Ardèche",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Ardèche",
+      "funFact": "Hier befindet sich die Chauvet-Höhle, eine der ältesten Höhlenmalereien der Welt (über 30.000 Jahre alt).",
+      "population": 336235,
+      "latitude": 44.7500,
+      "longitude": 4.5833
+    },
+    {
+      "code": "08",
+      "name": "Ardennes",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Ardennes",
+      "funFact": "Die hügelige Waldlandschaft spielte in beiden Weltkriegen eine strategische Rolle – besonders 1940 und 1944.",
+      "population": 265642,
+      "latitude": 49.7621,
+      "longitude": 4.7160
+    },
+    {
+      "code": "09",
+      "name": "Ariège",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Ariège",
+      "funFact": "Bekannt für Pyrenäenhöhlen mit prähistorischer Kunst und die mittelalterliche Festung Foix.",
+      "population": 157412,
+      "latitude": 42.9561,
+      "longitude": 1.6054
+    },
+    {
+      "code": "10",
+      "name": "Aube",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Aube",
+      "funFact": "Die Stadt Troyes war einst Sitz der Grafen der Champagne und Zentrum der französischen Textilindustrie.",
+      "population": 311841,
+      "latitude": 48.2973,
+      "longitude": 4.0744
+    },
+    {
+      "code": "11",
+      "name": "Aude",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Aude",
+      "funFact": "Carcassonne ist mit seiner vollständig erhaltenen Festungsstadt UNESCO-Weltkulturerbe.",
+      "population": 379664,
+      "latitude": 43.2167,
+      "longitude": 2.35
+    },
+    {
+      "code": "12",
+      "name": "Aveyron",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Aveyron",
+      "funFact": "Das Viadukt von Millau ist die höchste Brücke Europas und ein Meisterwerk moderner Ingenieurskunst.",
+      "population": 279136,
+      "latitude": 44.4,
+      "longitude": 2.5
+    },
+    {
+      "code": "13",
+      "name": "Bouches-du-Rhône",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bouches-du-Rhône",
+      "funFact": "Marseille ist Frankreichs älteste Stadt (600 v. Chr.) und liegt am Rande des Naturschutzgebiets Camargue.",
+      "population": 2090225,
+      "latitude": 43.2965,
+      "longitude": 5.3698
+    },
+    {
+      "code": "14",
+      "name": "Calvados",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Calvados",
+      "funFact": "Berühmt für Apfelbranntwein und die Landung der Alliierten am Omaha Beach am 6. Juni 1944.",
+      "population": 694905,
+      "latitude": 49.1833,
+      "longitude": -0.35
+    },
+    {
+      "code": "15",
+      "name": "Cantal",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Cantal",
+      "funFact": "Der Vulkan Cantal ist einer der größten Europas – heute sanft erodiert mit grünen Kuppen und traditionellem Käse.",
+      "population": 144692,
+      "latitude": 45.0333,
+      "longitude": 2.6333
+    },
+    {
+      "code": "16",
+      "name": "Charente",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Charente",
+      "funFact": "Die Stadt Cognac gab dem berühmten Weinbrand seinen Namen; Region mit Weinanbau und historischen Höhlen.",
+      "population": 351279,
+      "latitude": 45.6333,
+      "longitude": -0.15
+    },
+    {
+      "code": "17",
+      "name": "Charente-Maritime",
+      "licenseExample": "AB-123-CD",
+      "wikiLink": "https://de.wikipedia.org/wiki/Charente-Maritime",
+      "funFact": "Hier liegt La Rochelle – alte Hugenottenstadt und Hafen mit tiefgreifender Handelsgeschichte.",
+      "population": 661999,
+      "latitude": 45.9333,
+      "longitude": -1.1
+    },
+        {
+          "code": "18",
+          "name": "Cher",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Cher_(Département)",
+          "funFact": "Das Département ist berühmt für die Stadt Bourges mit ihrer imposanten gotischen Kathedrale (UNESCO-Welterbe).",
+          "population": 301282,
+          "latitude": 47.0833,
+          "longitude": 2.4
+        },
+        {
+          "code": "19",
+          "name": "Corrèze",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Corrèze",
+          "funFact": "Schon zwei französische Präsidenten kamen von hier: Jacques Chirac und François Hollande.",
+          "population": 240363,
+          "latitude": 45.2667,
+          "longitude": 1.7667
+        },
+        {
+          "code": "2A",
+          "name": "Corse-du-Sud",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Corse-du-Sud",
+          "funFact": "Hauptstadt Ajaccio war Geburtsstadt von Napoleon Bonaparte; bekannt für gleißend weiße Strände und Kalksteinfelsen.",
+          "population": 159486,
+          "latitude": 41.9266,
+          "longitude": 8.7369
+        },
+        {
+          "code": "2B",
+          "name": "Haute-Corse",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Haute-Corse",
+          "funFact": "Hier liegt das Cap Corse, eine eindrucksvolle, wild-romantische Halbinsel; Bastia war jahrhundertelang Hauptstadt Korsikas.",
+          "population": 186942,
+          "latitude": 42.5091,
+          "longitude": 9.1406
+        },
+        {
+          "code": "21",
+          "name": "Côte-d’Or",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Côte-d’Or",
+          "funFact": "Die Côte-d'Or ist das Herzstück des weltberühmten Burgunder Weinanbaugebiets.",
+          "population": 532932,
+          "latitude": 47.3167,
+          "longitude": 5.0333
+        },
+        {
+          "code": "22",
+          "name": "Côtes-d’Armor",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Côtes-d’Armor",
+          "funFact": "Die Rosa Granitküste ist eine geologische Besonderheit und zieht jedes Jahr viele Fotografen an.",
+          "population": 602415,
+          "latitude": 48.5167,
+          "longitude": -2.7667
+        },
+        {
+          "code": "23",
+          "name": "Creuse",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Creuse",
+          "funFact": "Eines der am dünnsten besiedelten Départements Frankreichs; berühmt für seine grüne Landschaft und Granit.",
+          "population": 113590,
+          "latitude": 46.1667,
+          "longitude": 1.8833
+        },
+        {
+          "code": "24",
+          "name": "Dordogne",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Dordogne_(Département)",
+          "funFact": "Bekannt für prähistorische Höhlenmalereien von Lascaux und ihre vielseitige Küche (z. B. Trüffel).",
+          "population": 415168,
+          "latitude": 45.1333,
+          "longitude": 0.75
+        },
+        {
+          "code": "25",
+          "name": "Doubs",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Doubs",
+          "funFact": "Die Uhrmacherstadt Besançon war im 19. Jh. Zentrum der französischen Zeitmessung.",
+          "population": 541763,
+          "latitude": 47.25,
+          "longitude": 6.1
+        },
+        {
+          "code": "26",
+          "name": "Drôme",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Drôme",
+          "funFact": "Im Département liegt der südlichste Weinberg Frankreichs – Weltkulturerbe Altstadt von Valence.",
+          "population": 527619,
+          "latitude": 44.75,
+          "longitude": 5.25
+        },
+        {
+          "code": "27",
+          "name": "Eure",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Eure",
+          "funFact": "Das Tal der Seine und das Musée des Impressionnismes in Giverny (Claude Monets berühmter Garten).",
+          "population": 602892,
+          "latitude": 49.0833,
+          "longitude": 1.2
+        },
+        {
+          "code": "28",
+          "name": "Eure-et-Loir",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Eure-et-Loir",
+          "funFact": "Chartres ist für ihre gewaltige gotische Kathedrale (UNESCO-Welterbe) berühmt.",
+          "population": 441560,
+          "latitude": 48.45,
+          "longitude": 1.4167
+        },
+        {
+          "code": "29",
+          "name": "Finistère",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Finistère",
+          "funFact": "Der westlichste Punkt Kontinentalfrankreichs ('Ende der Welt') und Heimat bretonischer Kultur.",
+          "population": 904241,
+          "latitude": 48.4,
+          "longitude": -4.1667
+        },
+        {
+          "code": "30",
+          "name": "Gard",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Gard",
+          "funFact": "Im Département steht das weltberühmte römische Aquädukt Pont du Gard (UNESCO).",
+          "population": 755180,
+          "latitude": 43.95,
+          "longitude": 4.4167
+        },
+        {
+          "code": "31",
+          "name": "Haute-Garonne",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Haute-Garonne",
+          "funFact": "Toulouse ist Zentrum der europäischen Luftfahrt- und Raumfahrtindustrie, Sitz von Airbus.",
+          "population": 1486871,
+          "latitude": 43.6,
+          "longitude": 1.4333
+        },
+        {
+          "code": "32",
+          "name": "Gers",
+          "licenseExample": "AB-123-CD",
+          "wikiLink": "https://de.wikipedia.org/wiki/Gers",
+          "funFact": "Das Département ist bekannt für Armagnac-Brand und die Wiege des Musketiers d’Artagnan.",
+          "population": 190488,
+          "latitude": 43.7,
+          "longitude": 0.5833
+        },
+            {
+              "code": "63",
+              "name": "Puy-de-Dôme",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Puy-de-Dôme",
+              "funFact": "Der Puy de Dôme war Kultstätte der Gallier und ist heute ein bekannter Vulkanwanderberg sowie Ziel der Tour de France.",
+              "population": 662152,
+              "latitude": 45.7772,
+              "longitude": 3.0870
+            },
+            {
+              "code": "64",
+              "name": "Pyrénées-Atlantiques",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Pyrénées-Atlantiques",
+              "funFact": "Hier treffen Pyrenäen, Atlantik, Baskenland und Béarn aufeinander. Berühmt für Surferstrände und das baskische Kulturleben.",
+              "population": 676354,
+              "latitude": 43.2951,
+              "longitude": -0.3686
+            },
+            {
+              "code": "65",
+              "name": "Hautes-Pyrénées",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Hautes-Pyrénées",
+              "funFact": "Lourdes ist berühmtester Marienwallfahrtsort Europas, im Département liegt zudem der höchste Pyrenäengipfel Pic du Midi.",
+              "population": 228581,
+              "latitude": 43.1276,
+              "longitude": 0.0682
+            },
+            {
+              "code": "66",
+              "name": "Pyrénées-Orientales",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Pyrénées-Orientales",
+              "funFact": "Katharerburgen, katalanische Tradition und das Fest ‚Fête de l’Ours‘ prägen die Region am Mittelmeer.",
+              "population": 484689,
+              "latitude": 42.6986,
+              "longitude": 2.8957
+            },
+            {
+              "code": "67",
+              "name": "Bas-Rhin",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Bas-Rhin",
+              "funFact": "Straßburg ist Sitz des Europäischen Parlaments und für das älteste Weihnachtsmarkt Europas bekannt.",
+              "population": 1160470,
+              "latitude": 48.5734,
+              "longitude": 7.7521
+            },
+            {
+              "code": "68",
+              "name": "Haut-Rhin",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Haut-Rhin",
+              "funFact": "Die elsässische Weinstraße und das historische Colmar machen das Département zum Tourismusmagneten.",
+              "population": 767107,
+              "latitude": 47.7528,
+              "longitude": 7.3359
+            },
+            {
+              "code": "69",
+              "name": "Rhône",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Rhône_(Département)",
+              "funFact": "Lyon, die Metropole an Rhône und Saône, gilt als kulinarische Hauptstadt Frankreichs.",
+              "population": 1868296,
+              "latitude": 45.7578,
+              "longitude": 4.8320
+            },
+            {
+              "code": "70",
+              "name": "Haute-Saône",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Haute-Saône",
+              "funFact": "Bekannt für nahe Vogesenwälder und mittelalterliche Dorfarchitektur mit beeindruckenden Waschhäusern.",
+              "population": 233882,
+              "latitude": 47.6367,
+              "longitude": 6.1639
+            },
+            {
+              "code": "71",
+              "name": "Saône-et-Loire",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Saône-et-Loire",
+              "funFact": "Hier liegt Cluny – Jahrhunderte kulturelles und religiöses Zentrum Europas.",
+              "population": 551493,
+              "latitude": 46.7798,
+              "longitude": 4.8537
+            },
+            {
+              "code": "72",
+              "name": "Sarthe",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Sarthe",
+              "funFact": "Das 24-Stunden-Rennen von Le Mans ist das älteste und berühmteste Langstreckenrennen der Welt.",
+              "population": 570843,
+              "latitude": 48.0061,
+              "longitude": 0.1996
+            },
+            {
+              "code": "73",
+              "name": "Savoie",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Savoie",
+              "funFact": "Schroffe Alpenpässe, Mont Blanc (höchster Alpengipfel) – die Gegend ist Wintersportgebiet und Heimat des berühmten Comté-Käses.",
+              "population": 436934,
+              "latitude": 45.5656,
+              "longitude": 5.9178
+            },
+            {
+              "code": "74",
+              "name": "Haute-Savoie",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Haute-Savoie",
+              "funFact": "Populäre Wintersportregion, Startpunkt für die Besteigung des Mont Blanc.",
+              "population": 839094,
+              "latitude": 46.1460,
+              "longitude": 6.0805
+            },
+            {
+              "code": "75",
+              "name": "Paris",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Paris",
+              "funFact": "Paris besitzt 37 Seine-Brücken, ist Mode-Metropole und war 1900 Gastgeber der Olympischen Spiele.",
+              "population": 2165423,
+              "latitude": 48.8566,
+              "longitude": 2.3522
+            },
+            {
+              "code": "76",
+              "name": "Seine-Maritime",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Seine-Maritime",
+              "funFact": "Rouen, Todesstätte von Jeanne d’Arc, ist berühmt für gotische Kathedralen.",
+              "population": 1250894,
+              "latitude": 49.4432,
+              "longitude": 1.0993
+            },
+            {
+              "code": "77",
+              "name": "Seine-et-Marne",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Seine-et-Marne",
+              "funFact": "Fontainebleau mit seinem Schloss und Nationalwald ist UNESCO-Welterbe – einst Napoleonresidenz.",
+              "population": 1407859,
+              "latitude": 48.4047,
+              "longitude": 2.7016
+            },
+            {
+              "code": "78",
+              "name": "Yvelines",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Yvelines",
+              "funFact": "Das prachtvolle Schloss von Versailles zog einst den gesamten Hofstaat Frankreichs nach Westen.",
+              "population": 1464202,
+              "latitude": 48.8049,
+              "longitude": 2.1204
+            },
+            {
+              "code": "79",
+              "name": "Deux-Sèvres",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Deux-Sèvres",
+              "funFact": "Das Marais Poitevin ist das zweitgrößte Feuchtgebiet Frankreichs – ein verwunschenes Labyrinth aus Wasserwegen.",
+              "population": 371875,
+              "latitude": 46.3219,
+              "longitude": -0.4632
+            },
+            {
+              "code": "80",
+              "name": "Somme",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Somme",
+              "funFact": "Während der Schlacht an der Somme 1916 starben mehr als eine Million Soldaten – heute Friedenstaube der Erinnerung.",
+              "population": 571211,
+              "latitude": 49.8956,
+              "longitude": 2.3022
+            },
+            {
+              "code": "81",
+              "name": "Tarn",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Tarn_(Département)",
+              "funFact": "Albi ist Heimat des Malers Toulouse-Lautrec und der größten Backsteinkathedrale der Welt.",
+              "population": 391407,
+              "latitude": 43.9282,
+              "longitude": 2.1480
+            },
+            {
+              "code": "82",
+              "name": "Tarn-et-Garonne",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Tarn-et-Garonne",
+              "funFact": "Montauban ist eine der ältesten Bastidenstädte Südwestfrankreichs.",
+              "population": 267673,
+              "latitude": 44.0167,
+              "longitude": 1.3500
+            },
+            {
+              "code": "83",
+              "name": "Var",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Var_(Département)",
+              "funFact": "Das Massif des Maures und die Weinanbaugebiete machen das Département bei Urlaubern so beliebt.",
+              "population": 1078926,
+              "latitude": 43.4339,
+              "longitude": 6.7381
+            },
+            {
+              "code": "84",
+              "name": "Vaucluse",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Vaucluse",
+              "funFact": "Der Papstpalast von Avignon ist ein Monument weltweiter Bedeutung; hier wurde von 1309 bis 1377 der Papstsitz aus Rom verlegt.",
+              "population": 563626,
+              "latitude": 43.9514,
+              "longitude": 4.8055
+            },
+            {
+              "code": "85",
+              "name": "Vendée",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Vendée",
+              "funFact": "Die Vendée ist bekannt für ihr traditionelles Bootsrennen und als Rückzugsgebiet historischer Rebellen.",
+              "population": 688868,
+              "latitude": 46.6706,
+              "longitude": -1.4267
+            },
+            {
+              "code": "86",
+              "name": "Vienne",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Vienne_(Département)",
+              "funFact": "Poitiers war Hauptstadt des altwestgotischen Königreichs und besitzt eine der ältesten Kirchen Frankreichs.",
+              "population": 450072,
+              "latitude": 46.5802,
+              "longitude": 0.3404
+            },
+            {
+              "code": "87",
+              "name": "Haute-Vienne",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Haute-Vienne",
+              "funFact": "Limoges ist berühmt für Porzellanindustrie und einen einzigartigen mittelalterlichen Bahnhof.",
+              "population": 376199,
+              "latitude": 45.8340,
+              "longitude": 1.2615
+            },
+            {
+              "code": "88",
+              "name": "Vosges",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Vosges",
+              "funFact": "Die Höhenzüge des Ballon d'Alsace sind Paradies für Naturfans; die Gegend ist Quellgebiet der Mosel.",
+              "population": 364425,
+              "latitude": 48.1626,
+              "longitude": 6.4501
+            },
+            {
+              "code": "89",
+              "name": "Yonne",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Yonne",
+              "funFact": "Auxerre ist bekannt für seinen Chablis-Wein und die gotische Kathedrale St. Étienne.",
+              "population": 340084,
+              "latitude": 47.7982,
+              "longitude": 3.5737
+            },
+            {
+              "code": "90",
+              "name": "Territoire de Belfort",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Territoire_de_Belfort",
+              "funFact": "Das Département entstand nach dem Deutsch-Französischen Krieg 1871; der berühmte Löwe von Bartholdi wacht über die Stadt.",
+              "population": 141318,
+              "latitude": 47.6379,
+              "longitude": 6.8632
+            },
+            {
+              "code": "91",
+              "name": "Essonne",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Essonne",
+              "funFact": "Hier steht das Sternwarten-Dorf Meudon und die Forschungszentren für französische Raumfahrt.",
+              "population": 1315436,
+              "latitude": 48.7071,
+              "longitude": 2.2673
+            },
+            {
+              "code": "92",
+              "name": "Hauts-de-Seine",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Hauts-de-Seine",
+              "funFact": "La Défense bei Paris ist das größte Geschäftsviertel Kontinentaleuropas.",
+              "population": 1608137,
+              "latitude": 48.8882,
+              "longitude": 2.2347
+            },
+            {
+              "code": "93",
+              "name": "Seine-Saint-Denis",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Seine-Saint-Denis",
+              "funFact": "Die Basilika Saint-Denis ist Grablege fast aller französischen Könige.",
+              "population": 1647686,
+              "latitude": 48.9362,
+              "longitude": 2.3574
+            },
+            {
+              "code": "94",
+              "name": "Val-de-Marne",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Val-de-Marne",
+              "funFact": "Das Département liegt an der Marne und ist durch den Parc Floral berühmt für Gartenkunst.",
+              "population": 1408781,
+              "latitude": 48.7928,
+              "longitude": 2.4656
+            },
+            {
+              "code": "95",
+              "name": "Val-d’Oise",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Val-d’Oise",
+              "funFact": "Hier befindet sich der Flughafen Charles de Gaulle und das impressionistische Auvers-sur-Oise.",
+              "population": 1249487,
+              "latitude": 49.0584,
+              "longitude": 2.1002
+            },
+            {
+              "code": "971",
+              "name": "Guadeloupe",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Guadeloupe",
+              "funFact": "Guadeloupe besitzt ein UNESCO-Biosphärenreservat und einen aktiven Vulkan (La Soufrière).",
+              "population": 375693,
+              "latitude": 16.2650,
+              "longitude": -61.5500
+            },
+            {
+              "code": "972",
+              "name": "Martinique",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Martinique",
+              "funFact": "Die Geburtsinsel von Napoleon Bonapartes Frau Joséphine und Kulisse für den Film 'Meutre au Paradis'.",
+              "population": 364508,
+              "latitude": 14.6415,
+              "longitude": -61.0242
+            },
+            {
+              "code": "973",
+              "name": "Guyane",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Guyane",
+              "funFact": "Guyane ist das größte französische Département und Startplatz der europäischen Weltraumraketen (ESA).",
+              "population": 294071,
+              "latitude": 4.0621,
+              "longitude": -52.3579
+            },
+            {
+              "code": "974",
+              "name": "La Réunion",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/La_Réunion",
+              "funFact": "Hier steht eine der aktivsten Vulkaninseln der Erde (Piton de la Fournaise) – beliebt bei Wander:innen.",
+              "population": 870153,
+              "latitude": -21.1151,
+              "longitude": 55.5364
+            },
+            {
+              "code": "976",
+              "name": "Mayotte",
+              "licenseExample": "AB-123-CD",
+              "wikiLink": "https://de.wikipedia.org/wiki/Mayotte",
+              "funFact": "Mayotte ist einer der jüngsten französischen Überseedépartment und berühmt für seine Lagunen und Korallenriffe.",
+              "population": 317192,
+              "latitude": -12.8275,
+              "longitude": 45.1662
+            }
+  ]
+}
+

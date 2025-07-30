@@ -1,0 +1,4688 @@
+{
+  "id": "de",
+  "name": "Deutschland",
+  "licenseExample": "B – AB 1234",
+  "wikiLink": "https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Deutschland)",
+  "regions": [
+    {
+      "code": "A",
+      "name": "Augsburg",
+      "licenseExample": "A – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Augsburg",
+      "funFact": "Augsburg ist eine der ältesten Städte Deutschlands und Heimat der Fugger-Handelsfamilie.",
+      "population": 302885,
+      "latitude": 48.3715,
+      "longitude": 10.8985
+    },
+    {
+      "code": "AA",
+      "name": "Ostalbkreis",
+      "licenseExample": "AA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Ostalbkreis",
+      "funFact": "Die Region um Aalen war einst Teil des römischen Limes, heute UNESCO-Welterbe.",
+      "population": 317861,
+      "latitude": 48.8377,
+      "longitude": 10.0936
+    },
+    {
+      "code": "AB",
+      "name": "Aschaffenburg",
+      "licenseExample": "AB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Aschaffenburg",
+      "funFact": "Aschaffenburg war jahrhundertelang Zweitresidenz der Mainzer Erzbischöfe und besitzt das beeindruckende Schloss Johannisburg.",
+      "population": 70884,
+      "latitude": 49.977,
+      "longitude": 9.152
+    },
+    {
+      "code": "ABG",
+      "name": "Altenburger Land",
+      "licenseExample": "ABG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Altenburger_Land",
+      "funFact": "Die Region ist Geburtsort des Skatspiels, das 1813 erstmals erwähnt wurde.",
+      "population": 87967,
+      "latitude": 50.9872,
+      "longitude": 12.4372
+    },
+    {
+      "code": "ABI",
+      "name": "Salzlandkreis",
+      "licenseExample": "ABI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Salzlandkreis",
+      "funFact": "Der Landkreis verdankt seinen Namen der historischen Salzgewinnung in Staßfurt.",
+      "population": 185168,
+      "latitude": 51.8491,
+      "longitude": 11.5838
+    },
+    {
+      "code": "AC",
+      "name": "Städteregion Aachen",
+      "licenseExample": "AC – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Städteregion_Aachen",
+      "funFact": "Aachen war rund 600 Jahre Krönungsort deutscher Könige und Residenz von Karl dem Großen.",
+      "population": 555661,
+      "latitude": 50.7766,
+      "longitude": 6.0834
+    },
+    {
+      "code": "AIC",
+      "name": "Landkreis Aichach-Friedberg",
+      "licenseExample": "AIC – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Aichach-Friedberg",
+      "funFact": "Hier begann die erste bayerische Eisenbahnlinie, eröffnet 1839 zwischen München und Augsburg.",
+      "population": 136523,
+      "latitude": 48.4563,
+      "longitude": 11.126
+    },
+    {
+      "code": "AK",
+      "name": "Landkreis Altenkirchen (Westerwald)",
+      "licenseExample": "AK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Altenkirchen_(Westerwald)",
+      "funFact": "Die Region ist geprägt vom Westerwald und war jahrhundertelang durch Bergbau bekannt.",
+      "population": 126503,
+      "latitude": 50.693,
+      "longitude": 7.667
+    },
+    {
+      "code": "ALF",
+      "name": "Landkreis Hildesheim",
+      "licenseExample": "ALF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Hildesheim",
+      "funFact": "Alfeld beherbergt das Fagus-Werk, ein UNESCO-Welterbe der Moderne (Walter Gropius).",
+      "population": 274172,
+      "latitude": 52.1102,
+      "longitude": 9.8224
+    },
+    {
+      "code": "ALZ",
+      "name": "Landkreis Aschaffenburg",
+      "licenseExample": "ALZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Aschaffenburg",
+      "funFact": "Die Region ist bekannt für ihre idyllischen Spessart-Wälder und historischen Mühlen.",
+      "population": 174253,
+      "latitude": 50.0021,
+      "longitude": 9.1506
+    },
+    {
+      "code": "AM",
+      "name": "Landkreis Amberg-Sulzbach",
+      "licenseExample": "AM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Amberg-Sulzbach",
+      "funFact": "Die Region ist bekannt für ihre zahlreichen Burgen und das größte stillgelegte Eisenbergwerk Deutschlands.",
+      "population": 102793,
+      "latitude": 49.4941,
+      "longitude": 11.8622
+    },
+    {
+      "code": "AN",
+      "name": "Landkreis Ansbach",
+      "licenseExample": "AN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Ansbach",
+      "funFact": "Hier befindet sich das Fränkische Freilandmuseum – eines der größten Freilichtmuseen Europas.",
+      "population": 184815,
+      "latitude": 49.3046,
+      "longitude": 10.671
+    },
+    {
+      "code": "ANA",
+      "name": "Annaberg-Buchholz",
+      "licenseExample": "ANA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Annaberg-Buchholz",
+      "funFact": "Annaberg-Buchholz ist Zentrum des sächsischen Erzbergbaus und berühmt für seine historische Weihnachtsmarktkultur.",
+      "population": 20146,
+      "latitude": 50.5773,
+      "longitude": 13.0083
+    },
+    {
+      "code": "ANG",
+      "name": "Angermünde",
+      "licenseExample": "ANG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Angermünde",
+      "funFact": "Hier liegt das UNESCO-Weltnaturerbe Nationalpark Unteres Odertal – die einzige Fluss-Auenwildnis Deutschlands.",
+      "population": 13510,
+      "latitude": 53.0165,
+      "longitude": 14.0028
+    },
+    {
+      "code": "ANK",
+      "name": "Anklam",
+      "licenseExample": "ANK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Anklam",
+      "funFact": "Der berühmte Luftfahrtpionier Otto Lilienthal wurde 1848 in Anklam geboren.",
+      "population": 12596,
+      "latitude": 53.8556,
+      "longitude": 13.6951
+    },
+    {
+      "code": "AÖ",
+      "name": "Landkreis Altötting",
+      "licenseExample": "AÖ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Altötting",
+      "funFact": "Altötting gilt als bedeutendster Marienwallfahrtsort Deutschlands.",
+      "population": 113323,
+      "latitude": 48.2333,
+      "longitude": 12.6833
+    },
+    {
+      "code": "AP",
+      "name": "Stadt Apolda",
+      "licenseExample": "AP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Apolda",
+      "funFact": "Apolda ist bekannt als Glockenstadt und ein Zentrum deutscher Strickwarenindustrie.",
+      "population": 21930,
+      "latitude": 51.0274,
+      "longitude": 11.5156
+    },
+    {
+      "code": "ASL",
+      "name": "Aschersleben",
+      "licenseExample": "ASL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Aschersleben",
+      "funFact": "Aschersleben ist die älteste urkundlich erwähnte Stadt Sachsen-Anhalts.",
+      "population": 26337,
+      "latitude": 51.7562,
+      "longitude": 11.4678
+    },
+    {
+      "code": "ASZ",
+      "name": "Aue-Schwarzenberg",
+      "licenseExample": "ASZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Aue-Schwarzenberg",
+      "funFact": "Die Silberstraße verbindet traditionsreiche Bergbaustädte – UNESCO-Welterbe seit 2019.",
+      "population": 91275,
+      "latitude": 50.5914,
+      "longitude": 12.8008
+    },
+    {
+      "code": "AT",
+      "name": "Altentreptow",
+      "licenseExample": "AT – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Altentreptow",
+      "funFact": "Altentreptow besitzt noch gut erhaltene Teile der mittelalterlichen Stadtmauer.",
+      "population": 5331,
+      "latitude": 53.6972,
+      "longitude": 13.2442
+    },
+    {
+      "code": "AU",
+      "name": "Aue",
+      "licenseExample": "AU – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Aue_(Sachsen)",
+      "funFact": "Aue war bis ins 20. Jahrhundert Zentrum der Farben- und Textilindustrie.",
+      "population": 15957,
+      "latitude": 50.5877,
+      "longitude": 12.6976
+    },
+    {
+      "code": "AUR",
+      "name": "Landkreis Aurich",
+      "licenseExample": "AUR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Aurich",
+      "funFact": "Zu Aurich gehören die Ostfriesischen Inseln und das berühmte Teemuseum.",
+      "population": 191981,
+      "latitude": 53.4692,
+      "longitude": 7.4825
+    },
+    {
+      "code": "AW",
+      "name": "Landkreis Ahrweiler",
+      "licenseExample": "AW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Ahrweiler",
+      "funFact": "Die Ahr ist eines der nördlichsten Weinanbaugebiete Europas und bekannt für Rotwein.",
+      "population": 129780,
+      "latitude": 50.5443,
+      "longitude": 7.1073
+    },
+    {
+      "code": "AZ",
+      "name": "Landkreis Alzey-Worms",
+      "licenseExample": "AZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Alzey-Worms",
+      "funFact": "Die Weinbauregion Rheinhessen prägt den Landkreis, der zahlreiche Weinfeste bietet.",
+      "population": 134416,
+      "latitude": 49.7439,
+      "longitude": 8.1147
+    },
+    {
+      "code": "B",
+      "name": "Berlin",
+      "licenseExample": "B – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Berlin",
+      "funFact": "Berlin hat mehr Brücken als Venedig und ist neunmal größer als Paris.",
+      "population": 3669491,
+      "latitude": 52.52,
+      "longitude": 13.405
+    },
+    {
+      "code": "BAD",
+      "name": "Baden-Baden",
+      "licenseExample": "BAD – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Baden-Baden",
+      "funFact": "Berühmter Kurort, UNESCO-Welterbe und internationales Zentrum der Luxusthermen.",
+      "population": 56011,
+      "latitude": 48.7606,
+      "longitude": 8.2398
+    },
+    {
+      "code": "BA",
+      "name": "Bamberg",
+      "licenseExample": "BA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bamberg",
+      "funFact": "Die Altstadt ist UNESCO-Weltkulturerbe, Bamberg zählt über 1.000 denkmalgeschützte Häuser.",
+      "population": 78527,
+      "latitude": 49.8917,
+      "longitude": 10.8877
+    },
+    {
+      "code": "BAR",
+      "name": "Landkreis Barnim",
+      "licenseExample": "BAR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Barnim",
+      "funFact": "Hier liegt der berühmte Buchenwald Grumsin, UNESCO-Weltnaturerbe.",
+      "population": 185446,
+      "latitude": 52.7519,
+      "longitude": 13.616
+    },
+    {
+      "code": "BB",
+      "name": "Brandenburg an der Havel",
+      "licenseExample": "BB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel",
+      "funFact": "Wiege der Mark Brandenburg, mit den ältesten gotischen Backsteinkirchen Norddeutschlands.",
+      "population": 72472,
+      "latitude": 52.4167,
+      "longitude": 12.55
+    },
+    {
+      "code": "BC",
+      "name": "Biberach",
+      "licenseExample": "BC – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Biberach",
+      "funFact": "Hier steht Deutschlands größte Riss-Englischbrücke (1874) und die Schützenfeststadt Biberach.",
+      "population": 205675,
+      "latitude": 48.0906,
+      "longitude": 9.7869
+    },
+    {
+      "code": "BGL",
+      "name": "Landkreis Berchtesgadener Land",
+      "licenseExample": "BGL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Berchtesgadener_Land",
+      "funFact": "Der Nationalpark Berchtesgaden umfasst den sagenumwobenen Watzmann und den Königssee.",
+      "population": 105999,
+      "latitude": 47.6598,
+      "longitude": 12.9875
+    },
+    {
+      "code": "BI",
+      "name": "Bielefeld",
+      "licenseExample": "BI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bielefeld",
+      "funFact": "Heimat der berühmten Sparrenburg und Ursprung der deutschen Nahrungsmittelindustrie.",
+      "population": 339387,
+      "latitude": 52.0211,
+      "longitude": 8.5325
+    },
+    {
+      "code": "BID",
+      "name": "Biedenkopf",
+      "licenseExample": "BID – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Biedenkopf",
+      "funFact": "Das Landgrafenschloss Biedenkopf stammt aus dem 12. Jahrhundert.",
+      "population": 13833,
+      "latitude": 50.919,
+      "longitude": 8.527
+    },
+    {
+      "code": "BIN",
+      "name": "Bingen am Rhein",
+      "licenseExample": "BIN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bingen_am_Rhein",
+      "funFact": "Die Stadt ist bekannt für den Mäuseturm und als Heimat der Hildegard von Bingen.",
+      "population": 26469,
+      "latitude": 49.967,
+      "longitude": 7.898
+    },
+    {
+      "code": "BIT",
+      "name": "Eifelkreis Bitburg-Prüm",
+      "licenseExample": "BIT – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Eifelkreis_Bitburg-Prüm",
+      "funFact": "Bitburg ist weltberühmt für seine Bierbrauerei und liegt an der römischen Straße Via Agrippa.",
+      "population": 97276,
+      "latitude": 49.967,
+      "longitude": 6.533
+    },
+    {
+      "code": "BIW",
+      "name": "Bischofswerda",
+      "licenseExample": "BIW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bischofswerda",
+      "funFact": "Die Stadt wird auch als 'Tor zur Oberlausitz' bezeichnet.",
+      "population": 11694,
+      "latitude": 51.1239,
+      "longitude": 14.1801
+    },
+    {
+      "code": "BK",
+      "name": "Landkreis Börde",
+      "licenseExample": "BK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Börde",
+      "funFact": "Die Magdeburger Börde zählt zu den fruchtbarsten Böden Europas, berühmt für Zuckerrübenanbau.",
+      "population": 172160,
+      "latitude": 52.1944,
+      "longitude": 11.3572
+    },
+    {
+      "code": "BL",
+      "name": "Landkreis Zollernalbkreis (Balingen)",
+      "licenseExample": "BL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Zollernalbkreis",
+      "funFact": "Der Zollernalbkreis beherbergt die Burg Hohenzollern, Stammsitz der preußischen Königsfamilie.",
+      "population": 188392,
+      "latitude": 48.2781,
+      "longitude": 8.8466
+    },
+    {
+      "code": "BLK",
+      "name": "Burgenlandkreis",
+      "licenseExample": "BLK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Burgenlandkreis",
+      "funFact": "Hier entspringt die Unstrut, berühmtes Weinanbaugebiet mit jahrhundertealter Tradition.",
+      "population": 174140,
+      "latitude": 51.1952,
+      "longitude": 11.7738
+    },
+    {
+      "code": "BM",
+      "name": "Rhein-Erft-Kreis (Bergheim)",
+      "licenseExample": "BM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Rhein-Erft-Kreis",
+      "funFact": "Die Region ist Braunkohlerevier und beheimatet das Schloss Paffendorf.",
+      "population": 468309,
+      "latitude": 50.9781,
+      "longitude": 6.6501
+    },
+    {
+      "code": "BN",
+      "name": "Bonn",
+      "licenseExample": "BN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bonn",
+      "funFact": "Beethoven wurde hier geboren; von 1949 bis 1990 war Bonn Hauptstadt der BRD.",
+      "population": 333933,
+      "latitude": 50.7374,
+      "longitude": 7.0982
+    },
+    {
+      "code": "BO",
+      "name": "Bochum",
+      "licenseExample": "BO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bochum",
+      "funFact": "Die ehemalige Bergbaustadt beherbergt das bekannte Musical Starlight Express.",
+      "population": 374737,
+      "latitude": 51.4818,
+      "longitude": 7.2162
+    },
+    {
+      "code": "BOR",
+      "name": "Kreis Borken",
+      "licenseExample": "BOR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Borken",
+      "funFact": "Die Region am Niederrhein grenzt an die Niederlande und ist für ihre Moorlandschaften bekannt.",
+      "population": 370797,
+      "latitude": 51.9223,
+      "longitude": 6.8411
+    },
+    {
+      "code": "BOT",
+      "name": "Bottrop",
+      "licenseExample": "BOT – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bottrop",
+      "funFact": "Hier befindet sich der riesige Freizeitpark Movie Park Germany sowie der Tetraeder, ein begehbares Kunstwerk.",
+      "population": 117383,
+      "latitude": 51.5238,
+      "longitude": 6.9285
+    },
+    {
+      "code": "BRA",
+      "name": "Brand-Erbisdorf",
+      "licenseExample": "BRA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Brand-Erbisdorf",
+      "funFact": "Die Stadt ist Teil des UNESCO-Welterbe 'Montanregion Erzgebirge/Krušnohoří'.",
+      "population": 9527,
+      "latitude": 50.8564,
+      "longitude": 13.3428
+    },
+    {
+      "code": "BS",
+      "name": "Braunschweig",
+      "licenseExample": "BS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Braunschweig",
+      "funFact": "Hier lebte Heinrich der Löwe – die Altstadt ist für den Löwen und Fachwerkensemble berühmt.",
+      "population": 249406,
+      "latitude": 52.2689,
+      "longitude": 10.5268
+    },
+    {
+      "code": "BT",
+      "name": "Bayreuth",
+      "licenseExample": "BT – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bayreuth",
+      "funFact": "International bekannt durch die Richard-Wagner-Festspiele im Opernhaus (UNESCO-Weltkulturerbe).",
+      "population": 75848,
+      "latitude": 49.9478,
+      "longitude": 11.5789
+    },
+    {
+      "code": "BTF",
+      "name": "Bitterfeld",
+      "licenseExample": "BTF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bitterfeld",
+      "funFact": "Bitterfeld war einst Zentrum der deutschen Chemieindustrie und wurde nach 1990 umfassend renaturiert.",
+      "population": 38808,
+      "latitude": 51.6167,
+      "longitude": 12.3167
+    },
+    {
+      "code": "BÜD",
+      "name": "Büdingen",
+      "licenseExample": "BÜD – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Büdingen",
+      "funFact": "Büdingen besitzt eine der besterhaltenen mittelalterlichen Stadtanlagen Deutschlands.",
+      "population": 22890,
+      "latitude": 50.2903,
+      "longitude": 9.1135
+    },
+    {
+      "code": "BU",
+      "name": "Landkreis Bühl (Baden)",
+      "licenseExample": "BU – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bühl_(Baden)",
+      "funFact": "Bühl ist berühmt für den Zwetschgenanbau und das jährlich stattfindende Zwetschgenfest.",
+      "population": 30838,
+      "latitude": 48.6961,
+      "longitude": 8.1408
+    },
+    {
+      "code": "BÜR",
+      "name": "Büren",
+      "licenseExample": "BÜR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Büren_(Westfalen)",
+      "funFact": "Die Wewelsburg bei Büren ist die einzige dreieckige Burg Deutschlands.",
+      "population": 21770,
+      "latitude": 51.5531,
+      "longitude": 8.5603
+    },
+    {
+      "code": "BZ",
+      "name": "Bautzen",
+      "licenseExample": "BZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bautzen",
+      "funFact": "Bautzen ist über 1.000 Jahre alt und gilt als heimliche Hauptstadt der Sorben in Deutschland.",
+      "population": 38775,
+      "latitude": 51.1802,
+      "longitude": 14.4349
+    },
+    {
+      "code": "C",
+      "name": "Chemnitz",
+      "licenseExample": "C – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Chemnitz",
+      "funFact": "Chemnitz war von 1953 bis 1990 offiziell Karl-Marx-Stadt und beherbergt eines der größten Karl-Marx-Denkmäler.",
+      "population": 247237,
+      "latitude": 50.8278,
+      "longitude": 12.9214
+    },
+    {
+      "code": "CAS",
+      "name": "Castrop-Rauxel",
+      "licenseExample": "CAS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Castrop-Rauxel",
+      "funFact": "Die Stadt war einst Zentrum des Ruhrbergbaus und ist für ihre Wasserburgen bekannt.",
+      "population": 74304,
+      "latitude": 51.5564,
+      "longitude": 7.3106
+    },
+    {
+      "code": "CB",
+      "name": "Cottbus",
+      "licenseExample": "CB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Cottbus",
+      "funFact": "Cottbus ist das Tor zum Spreewald und Zentrum der Lausitzer Sorben.",
+      "population": 99012,
+      "latitude": 51.7563,
+      "longitude": 14.3329
+    },
+    {
+      "code": "CE",
+      "name": "Landkreis Celle",
+      "licenseExample": "CE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Celle",
+      "funFact": "Celle besitzt ein prächtiges Welfenschloss und mehr als 400 Fachwerkhäuser in der Altstadt.",
+      "population": 178507,
+      "latitude": 52.6248,
+      "longitude": 10.0815
+    },
+    {
+      "code": "CHA",
+      "name": "Landkreis Cham",
+      "licenseExample": "CHA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Cham",
+      "funFact": "Das Grenzland Bayerischer Wald – bekannt für Waldmünchen und den Further Drachenstich.",
+      "population": 129398,
+      "latitude": 49.2252,
+      "longitude": 12.664
+    },
+    {
+      "code": "CLP",
+      "name": "Landkreis Cloppenburg",
+      "licenseExample": "CLP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Cloppenburg",
+      "funFact": "Eines der bedeutendsten Zentren der deutschen Geflügelwirtschaft.",
+      "population": 176925,
+      "latitude": 52.8461,
+      "longitude": 8.0479
+    },
+    {
+      "code": "CO",
+      "name": "Landkreis Coburg",
+      "licenseExample": "CO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Coburg",
+      "funFact": "Das Coburger Bratwurstfest und die Veste Coburg ziehen jedes Jahr viele Besucher an.",
+      "population": 86846,
+      "latitude": 50.2558,
+      "longitude": 10.9645
+    },
+    {
+      "code": "CR",
+      "name": "Crailsheim",
+      "licenseExample": "CR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Crailsheim",
+      "funFact": "Crailsheim ist für seine seit 1841 gefeierten Volksfeste und die historische Altstadt bekannt.",
+      "population": 35632,
+      "latitude": 49.1342,
+      "longitude": 10.0712
+    },
+    {
+      "code": "CW",
+      "name": "Landkreis Calw",
+      "licenseExample": "CW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Calw",
+      "funFact": "Calw ist Geburtsstadt von Hermann Hesse und bekannt für seine malerischen Fachwerkhäuser.",
+      "population": 162235,
+      "latitude": 48.7101,
+      "longitude": 8.7369
+    },
+    {
+      "code": "DA",
+      "name": "Darmstadt",
+      "licenseExample": "DA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Darmstadt",
+      "funFact": "Darmstadt trägt als erste deutsche Stadt den Ehrentitel 'Wissenschaftsstadt', Sitz von Weltraumkontrollzentrum ESOC.",
+      "population": 162588,
+      "latitude": 49.8728,
+      "longitude": 8.6512
+    },
+    {
+      "code": "DAH",
+      "name": "Landkreis Dachau",
+      "licenseExample": "DAH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Dachau",
+      "funFact": "Das ehemalige Konzentrationslager Dachau ist heute Gedenkstätte und Mahnmal für die Opfer des Nationalsozialismus.",
+      "population": 158465,
+      "latitude": 48.2651,
+      "longitude": 11.434
+    },
+    {
+      "code": "DAN",
+      "name": "Landkreis Lüchow-Dannenberg",
+      "licenseExample": "DAN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Lüchow-Dannenberg",
+      "funFact": "Deutschlands am dünnsten besiedelter Landkreis, bekannt durch das Wendland und die Rundlingsdörfer.",
+      "population": 48787,
+      "latitude": 53.0193,
+      "longitude": 11.0987
+    },
+    {
+      "code": "DAU",
+      "name": "Landkreis Vulkaneifel (Daun)",
+      "licenseExample": "DAU – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Vulkaneifel",
+      "funFact": "In der Vulkaneifel finden sich einmalige Maare, also mit Wasser gefüllte Vulkankrater.",
+      "population": 61386,
+      "latitude": 50.1961,
+      "longitude": 6.8311
+    },
+    {
+      "code": "DBR",
+      "name": "Landkreis Rostock (ehem. Bad Doberan)",
+      "licenseExample": "DBR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Rostock",
+      "funFact": "Bad Doberan ist bekannt für das gotische Münster und die älteste Pferderennbahn auf dem europäischen Kontinent.",
+      "population": 220301,
+      "latitude": 54.0813,
+      "longitude": 12.0903
+    },
+    {
+      "code": "DD",
+      "name": "Dresden",
+      "licenseExample": "DD – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Dresden",
+      "funFact": "Die barocke Altstadt mit Frauenkirche und Zwinger brachte Dresden den Beinamen 'Elbflorenz' ein.",
+      "population": 558640,
+      "latitude": 51.0504,
+      "longitude": 13.7373
+    },
+    {
+      "code": "DE",
+      "name": "Dessau-Roßlau",
+      "licenseExample": "DE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Dessau-Roßlau",
+      "funFact": "Dessau ist weltbekannt als Wirkungsstätte des Bauhauses und UNESCO-Welterbe.",
+      "population": 79369,
+      "latitude": 51.8305,
+      "longitude": 12.242
+    },
+    {
+      "code": "DEG",
+      "name": "Landkreis Deggendorf",
+      "licenseExample": "DEG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Deggendorf",
+      "funFact": "Deggendorf ist Tor zum Bayerischen Wald und wichtiger Donauhafen.",
+      "population": 121852,
+      "latitude": 48.8373,
+      "longitude": 12.9609
+    },
+    {
+      "code": "DEL",
+      "name": "Delmenhorst",
+      "licenseExample": "DEL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Delmenhorst",
+      "funFact": "Bekannt für Jugendstilbauwerke, das Rathaus ist Wahrzeichen der Industriestadt.",
+      "population": 82962,
+      "latitude": 53.0494,
+      "longitude": 8.6318
+    },
+    {
+      "code": "DGF",
+      "name": "Landkreis Dingolfing-Landau",
+      "licenseExample": "DGF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Dingolfing-Landau",
+      "funFact": "Standort des weltweit größten BMW-Werks – Dingolfing zählt zur Spitzengruppe im Fahrzeugbau.",
+      "population": 97509,
+      "latitude": 48.6242,
+      "longitude": 12.5647
+    },
+    {
+      "code": "DH",
+      "name": "Landkreis Diepholz",
+      "licenseExample": "DH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Diepholz",
+      "funFact": "Diepholz beherbergt das internationale Moorfroschzentrum und die historischen Grafenschlösser.",
+      "population": 221947,
+      "latitude": 52.6018,
+      "longitude": 8.3771
+    },
+    {
+      "code": "DI",
+      "name": "Dieburg",
+      "licenseExample": "DI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Dieburg",
+      "funFact": "Dieburg ist für seine römischen Ausgrabungen und die bunten Fastnachtsumzüge bekannt.",
+      "population": 15895,
+      "latitude": 49.899,
+      "longitude": 8.8494
+    },
+    {
+      "code": "DIL",
+      "name": "Lahn-Dill-Kreis (Dillenburg)",
+      "licenseExample": "DIL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Lahn-Dill-Kreis",
+      "funFact": "Das Schloss Dillenburg gilt als Wiege des niederländischen Königshauses.",
+      "population": 252171,
+      "latitude": 50.7482,
+      "longitude": 8.2922
+    },
+    {
+      "code": "DIN",
+      "name": "Dinslaken",
+      "licenseExample": "DIN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Dinslaken",
+      "funFact": "Bekannt für die Trabrennbahn und das Fantastival im Burgtheater.",
+      "population": 68407,
+      "latitude": 51.5656,
+      "longitude": 6.7384
+    },
+    {
+      "code": "DIZ",
+      "name": "Rhein-Lahn-Kreis (Diez)",
+      "licenseExample": "DIZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Rhein-Lahn-Kreis",
+      "funFact": "Schloss Oranienstein prägt Diez und steht als Zeichen für das Haus Oranien.",
+      "population": 120011,
+      "latitude": 50.3709,
+      "longitude": 8.0108
+    },
+    {
+      "code": "DKB",
+      "name": "Dinkelsbühl",
+      "licenseExample": "DKB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Dinkelsbühl",
+      "funFact": "Die Altstadt von Dinkelsbühl ist Schauplatz der historischen Kinderzeche.",
+      "population": 11790,
+      "latitude": 49.0702,
+      "longitude": 10.3273
+    },
+    {
+      "code": "DL",
+      "name": "Landkreis Mittelsachsen (ehem. Döbeln)",
+      "licenseExample": "DL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Mittelsachsen",
+      "funFact": "Döbeln ist bekannt für seine Pferdebahn – die einzige ihrer Art Deutschlands.",
+      "population": 238249,
+      "latitude": 51.1257,
+      "longitude": 13.1095
+    },
+    {
+      "code": "DM",
+      "name": "Demmin",
+      "licenseExample": "DM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Demmin",
+      "funFact": "Die Peene-Stadt besitzt die älteste Steinbogenbrücke Vorpommerns.",
+      "population": 11370,
+      "latitude": 53.9073,
+      "longitude": 13.0396
+    },
+    {
+      "code": "DN",
+      "name": "Düren",
+      "licenseExample": "DN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Düren",
+      "funFact": "Düren ist überregional für seine Papierindustrie und den weltgrößten Annakirmes bekannt.",
+      "population": 263722,
+      "latitude": 50.8022,
+      "longitude": 6.4829
+    },
+    {
+      "code": "DO",
+      "name": "Dortmund",
+      "licenseExample": "DO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Dortmund",
+      "funFact": "Dortmund war Hansestadt, Hochburg der Bierbraukunst und ist heute Sitz von Borussia Dortmund.",
+      "population": 601402,
+      "latitude": 51.5136,
+      "longitude": 7.4653
+    },
+    {
+      "code": "DON",
+      "name": "Landkreis Donau-Ries",
+      "licenseExample": "DON – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Donau-Ries",
+      "funFact": "Bekannt für das Nördlinger Ries, einen der besterhaltenen Meteoritenkrater der Welt.",
+      "population": 134753,
+      "latitude": 48.8506,
+      "longitude": 10.5295
+    },
+    {
+      "code": "DU",
+      "name": "Duisburg",
+      "licenseExample": "DU – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Duisburg",
+      "funFact": "Duisburg besitzt den größten Binnenhafen Europas.",
+      "population": 498686,
+      "latitude": 51.4344,
+      "longitude": 6.7623
+    },
+    {
+      "code": "DÜW",
+      "name": "Landkreis Bad Dürkheim",
+      "licenseExample": "DÜW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Bad_Dürkheim",
+      "funFact": "Bad Dürkheim feiert das größte Weinfest der Welt, den Dürkheimer Wurstmarkt, und besitzt ein berühmtes Salinarium.",
+      "population": 134114,
+      "latitude": 49.4649,
+      "longitude": 8.1702
+    },
+    {
+      "code": "DW",
+      "name": "Dippoldiswalde",
+      "licenseExample": "DW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Dippoldiswalde",
+      "funFact": "Die Region ist Ausgangspunkt für Wintersport im Osterzgebirge und berühmt für ihre romanische Kirche.",
+      "population": 13956,
+      "latitude": 50.893,
+      "longitude": 13.672
+    },
+    {
+      "code": "DZ",
+      "name": "Landkreis Nordsachsen (Delitzsch)",
+      "licenseExample": "DZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Nordsachsen",
+      "funFact": "In Delitzsch wurde die erste Sparkasse Deutschlands gegründet (1778).",
+      "population": 197067,
+      "latitude": 51.5253,
+      "longitude": 12.3425
+    },
+    {
+      "code": "E",
+      "name": "Essen",
+      "licenseExample": "E – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Essen",
+      "funFact": "Zollverein in Essen ist UNESCO-Welterbe und eines der bedeutendsten Industriedenkmäler Europas.",
+      "population": 583267,
+      "latitude": 51.4566,
+      "longitude": 7.0123
+    },
+    {
+      "code": "EB",
+      "name": "Eilenburg",
+      "licenseExample": "EB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Eilenburg",
+      "funFact": "Die Stadt ist bekannt für das älteste deutsche Naturschutzgebiet, die Hohburger Berge.",
+      "population": 16449,
+      "latitude": 51.4601,
+      "longitude": 12.6347
+    },
+    {
+      "code": "ED",
+      "name": "Landkreis Erding",
+      "licenseExample": "ED – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Erding",
+      "funFact": "Erding ist Heimat des bekannten Erdinger Weißbiers.",
+      "population": 144788,
+      "latitude": 48.3067,
+      "longitude": 11.9147
+    },
+    {
+      "code": "EE",
+      "name": "Landkreis Elbe-Elster",
+      "licenseExample": "EE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Elbe-Elster",
+      "funFact": "Die Region liegt an der Grenze von Brandenburg, Sachsen und Sachsen-Anhalt und gilt als Tor zur Lausitz.",
+      "population": 102995,
+      "latitude": 51.4563,
+      "longitude": 13.3221
+    },
+    {
+      "code": "EF",
+      "name": "Erfurt",
+      "licenseExample": "EF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Erfurt",
+      "funFact": "Die Krämerbrücke ist die längste bebaute und durchgehend bewohnte Brücke Europas.",
+      "population": 214843,
+      "latitude": 50.9787,
+      "longitude": 11.0328
+    },
+    {
+      "code": "EG",
+      "name": "Eggenfelden",
+      "licenseExample": "EG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Eggenfelden",
+      "funFact": "Eggenfelden war im Mittelalter Salz- und Getreidemarktplatz des Rottals.",
+      "population": 13500,
+      "latitude": 48.4036,
+      "longitude": 12.7581
+    },
+    {
+      "code": "EI",
+      "name": "Landkreis Eichstätt",
+      "licenseExample": "EI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Eichstätt",
+      "funFact": "Das Altmühltal ist ein Mekka für Fossiliensammler, hier wurde das berühmte Urvogelskelett 'Archaeopteryx' gefunden.",
+      "population": 137838,
+      "latitude": 48.8915,
+      "longitude": 11.186
+    },
+    {
+      "code": "EK",
+      "name": "Euskirchen",
+      "licenseExample": "EK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Euskirchen",
+      "funFact": "Das Städtchen ist Tor zur Eifelregion und bekannt für römische Thermenfunde.",
+      "population": 198870,
+      "latitude": 50.6604,
+      "longitude": 6.7873
+    },
+    {
+      "code": "EL",
+      "name": "Landkreis Emsland",
+      "licenseExample": "EL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Emsland",
+      "funFact": "Größter Landkreis Niedersachsens – Standort des Transrapid-Versuchswegs und berühmter Moorlandschaften.",
+      "population": 331953,
+      "latitude": 52.6763,
+      "longitude": 7.3027
+    },
+    {
+      "code": "EM",
+      "name": "Landkreis Emmendingen",
+      "licenseExample": "EM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Emmendingen",
+      "funFact": "Die Weinregion Kaiserstuhl ist für ihre Vulkanlandschaften und seltene Flora bekannt.",
+      "population": 167917,
+      "latitude": 48.119,
+      "longitude": 7.871
+    },
+    {
+      "code": "EMS",
+      "name": "Rhein-Lahn-Kreis (Bad Ems)",
+      "licenseExample": "EMS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Rhein-Lahn-Kreis",
+      "funFact": "Bad Ems ist eines der traditionsreichsten Heilbäder Europas und UNESCO-Welterbe.",
+      "population": 120011,
+      "latitude": 50.3303,
+      "longitude": 7.717
+    },
+    {
+      "code": "EN",
+      "name": "Ennepe-Ruhr-Kreis",
+      "licenseExample": "EN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Ennepe-Ruhr-Kreis",
+      "funFact": "Berühmt für zahlreiche Burgen und Industriegeschichte als Teil des Ruhrgebiets.",
+      "population": 324029,
+      "latitude": 51.3744,
+      "longitude": 7.4022
+    },
+    {
+      "code": "ER",
+      "name": "Erlangen",
+      "licenseExample": "ER – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Erlangen",
+      "funFact": "Bekannt für die traditionelle Bergkirchweih und den Siemens-Forschungsstandort.",
+      "population": 117919,
+      "latitude": 49.5906,
+      "longitude": 11.0078
+    },
+    {
+      "code": "ERB",
+      "name": "Odenwaldkreis (Erbach)",
+      "licenseExample": "ERB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Odenwaldkreis",
+      "funFact": "Der Odenwaldkreis ist für mystische Sagen und dichte Wälder berühmt.",
+      "population": 95979,
+      "latitude": 49.6556,
+      "longitude": 9.0061
+    },
+    {
+      "code": "ERH",
+      "name": "Landkreis Erlangen-Höchstadt",
+      "licenseExample": "ERH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Erlangen-Höchstadt",
+      "funFact": "Die zahlreichen Weiher der Region prägen die historische Fischzucht Frankens.",
+      "population": 139359,
+      "latitude": 49.6261,
+      "longitude": 10.9986
+    },
+    {
+      "code": "ES",
+      "name": "Landkreis Esslingen",
+      "licenseExample": "ES – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Esslingen",
+      "funFact": "Die Stadt Esslingen ist für ihre mittelalterliche Altstadt und die Sektproduktion bekannt.",
+      "population": 539747,
+      "latitude": 48.7386,
+      "longitude": 9.3198
+    },
+    {
+      "code": "ESB",
+      "name": "Eschenbach in der Oberpfalz",
+      "licenseExample": "ESB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Eschenbach_in_der_Oberpfalz",
+      "funFact": "Eschenbach wurde 1220 erstmals als Stadt erwähnt und liegt am historischen Goldenen Steig.",
+      "population": 4113,
+      "latitude": 49.7519,
+      "longitude": 11.8343
+    },
+    {
+      "code": "F",
+      "name": "Frankfurt am Main",
+      "licenseExample": "F – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Frankfurt_am_Main",
+      "funFact": "Frankfurt besitzt Deutschlands höchsten Wolkenkratzer und ist Zentrum für Börse, Banken und Messen.",
+      "population": 763380,
+      "latitude": 50.1109,
+      "longitude": 8.6821
+    },
+    {
+      "code": "FB",
+      "name": "Wetteraukreis (Friedberg)",
+      "licenseExample": "FB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wetteraukreis",
+      "funFact": "Elvis Presley leistete seinen Militärdienst in der 'Elvisstadt' Friedberg.",
+      "population": 311735,
+      "latitude": 50.3369,
+      "longitude": 8.7444
+    },
+    {
+      "code": "FD",
+      "name": "Landkreis Fulda",
+      "licenseExample": "FD – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Fulda",
+      "funFact": "Die Barockstadt Fulda ist Bischofssitz und berühmt für ihre imposante Domkirche.",
+      "population": 221486,
+      "latitude": 50.5558,
+      "longitude": 9.6808
+    },
+    {
+      "code": "FDS",
+      "name": "Landkreis Freudenstadt",
+      "licenseExample": "FDS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Freudenstadt",
+      "funFact": "Die Region gilt als Tor zum Nordschwarzwald und ist bekannt für ihre Heilbäder und Thermen.",
+      "population": 117702,
+      "latitude": 48.4647,
+      "longitude": 8.4129
+    },
+    {
+      "code": "FEU",
+      "name": "Feuchtwangen",
+      "licenseExample": "FEU – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Feuchtwangen",
+      "funFact": "Feuchtwangen ist berühmt für seine Kreuzgangspiele in romanischer Kulisse.",
+      "population": 12488,
+      "latitude": 49.1631,
+      "longitude": 10.3252
+    },
+    {
+      "code": "FF",
+      "name": "Frankfurt (Oder)",
+      "licenseExample": "FF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Frankfurt_(Oder)",
+      "funFact": "Frankfurt (Oder) ist Geburtsort von Heinrich von Kleist und Partnerstadt zum polnischen Słubice auf der anderen Seite des Flusses.",
+      "population": 57385,
+      "latitude": 52.3471,
+      "longitude": 14.5506
+    },
+    {
+      "code": "FG",
+      "name": "Landkreis Mittelsachsen (ehem. Freiberg)",
+      "licenseExample": "FG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Mittelsachsen",
+      "funFact": "Freiberg besitzt die älteste Bergakademie der Welt und gehört zum Montan-UNESCO-Weltkulturerbe.",
+      "population": 238249,
+      "latitude": 50.921,
+      "longitude": 13.3433
+    },
+    {
+      "code": "FL",
+      "name": "Flensburg",
+      "licenseExample": "FL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Flensburg",
+      "funFact": "Deutschlands nördlichste Stadt ist für ihren Rum, den historischen Hafen und das Kraftfahrt-Bundesamt bekannt.",
+      "population": 90823,
+      "latitude": 54.7833,
+      "longitude": 9.4333
+    },
+    {
+      "code": "FN",
+      "name": "Friedrichshafen",
+      "licenseExample": "FN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Friedrichshafen",
+      "funFact": "Friedrichshafen ist Geburtsstätte des Zeppelins und Standort bedeutender Luftfahrtindustrie.",
+      "population": 61983,
+      "latitude": 47.6544,
+      "longitude": 9.4795
+    },
+    {
+      "code": "FO",
+      "name": "Forchheim",
+      "licenseExample": "FO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Forchheim",
+      "funFact": "Die Stadt ist für ihren Kellerwald und das traditionsreiche Annafest bekannt.",
+      "population": 32367,
+      "latitude": 49.7222,
+      "longitude": 11.0609
+    },
+    {
+      "code": "FOR",
+      "name": "Forst (Lausitz)",
+      "licenseExample": "FOR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Forst_(Lausitz)",
+      "funFact": "Forst gilt als Rosenstadt und beherbergt den größten Rosengarten Deutschlands.",
+      "population": 17739,
+      "latitude": 51.7357,
+      "longitude": 14.6383
+    },
+    {
+      "code": "FR",
+      "name": "Freiburg im Breisgau",
+      "licenseExample": "FR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Freiburg_im_Breisgau",
+      "funFact": "Die sonnige Stadt ist für ihre mittelalterliche Altstadt und die Bächle bekannt.",
+      "population": 232317,
+      "latitude": 47.999,
+      "longitude": 7.8421
+    },
+    {
+      "code": "FRG",
+      "name": "Landkreis Freyung-Grafenau",
+      "licenseExample": "FRG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Freyung-Grafenau",
+      "funFact": "Das Gebiet liegt im Bayerischen Wald, mit Nationalpark und gläserner Dreiländerregion.",
+      "population": 78950,
+      "latitude": 48.8088,
+      "longitude": 13.5605
+    },
+    {
+      "code": "FRI",
+      "name": "Landkreis Friesland",
+      "licenseExample": "FRI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Friesland",
+      "funFact": "Die Region ist für die Nordseeheilbäder und das Schloss Jever bekannt.",
+      "population": 98741,
+      "latitude": 53.5776,
+      "longitude": 7.9006
+    },
+    {
+      "code": "FRW",
+      "name": "Bezirk Frankfurt (Oder)-West",
+      "licenseExample": "FRW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Frankfurt_(Oder)",
+      "funFact": "Dieser Bezirk war eine Verwaltungseinheit der ehemaligen DDR.",
+      "population": 57385,
+      "latitude": 52.3471,
+      "longitude": 14.5506
+    },
+    {
+      "code": "FÜ",
+      "name": "Fürth",
+      "licenseExample": "FÜ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Fürth",
+      "funFact": "Fürth war Oscar-prämierter Drehort für den Film ‚Das Boot‘ und ist für sein Ballonmuseum bekannt.",
+      "population": 130956,
+      "latitude": 49.4774,
+      "longitude": 10.9887
+    },
+    {
+      "code": "FÜS",
+      "name": "Füssen",
+      "licenseExample": "FÜS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Füssen",
+      "funFact": "Füssen ist Startpunkt der Romantischen Straße und liegt fußläufig zum Schloss Neuschwanstein.",
+      "population": 15273,
+      "latitude": 47.5693,
+      "longitude": 10.6996
+    },
+    {
+      "code": "G",
+      "name": "Gera",
+      "licenseExample": "G – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Gera",
+      "funFact": "Gera war Residenz der Fürsten von Reuß und ist für seine vielen Villen aus der Gründerzeit bekannt.",
+      "population": 92979,
+      "latitude": 50.8803,
+      "longitude": 12.0827
+    },
+    {
+      "code": "GA",
+      "name": "Landkreis Sächsische Schweiz-Osterzgebirge (Geising)",
+      "licenseExample": "GA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Sächsische_Schweiz-Osterzgebirge",
+      "funFact": "Geising liegt an der Silberstraße und ist beliebtes Ziel für Wintersport im Erzgebirge.",
+      "population": 241780,
+      "latitude": 50.7667,
+      "longitude": 13.7333
+    },
+    {
+      "code": "GAN",
+      "name": "Gandersheim",
+      "licenseExample": "GAN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bad_Gandersheim",
+      "funFact": "Bad Gandersheim beherbergt das älteste deutschsprachige Literaturfestival.",
+      "population": 10795,
+      "latitude": 51.8711,
+      "longitude": 10.0177
+    },
+    {
+      "code": "GAP",
+      "name": "Landkreis Garmisch-Partenkirchen",
+      "licenseExample": "GAP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Garmisch-Partenkirchen",
+      "funFact": "Enthält die Zugspitze, Deutschlands höchsten Berg, und den berühmten Wintersportort.",
+      "population": 89710,
+      "latitude": 47.4917,
+      "longitude": 11.0969
+    },
+    {
+      "code": "GDB",
+      "name": "Gadebusch",
+      "licenseExample": "GDB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Gadebusch",
+      "funFact": "Die wuchtige Stadtkirche und das Schloss prägen das Stadtbild von Gadebusch.",
+      "population": 5629,
+      "latitude": 53.7006,
+      "longitude": 11.1112
+    },
+    {
+      "code": "GE",
+      "name": "Gelsenkirchen",
+      "licenseExample": "GE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Gelsenkirchen",
+      "funFact": "Heimat des Fußballclubs Schalke 04 und berühmte Zeche Zollverein.",
+      "population": 259645,
+      "latitude": 51.5177,
+      "longitude": 7.0857
+    },
+    {
+      "code": "GEL",
+      "name": "Geldern",
+      "licenseExample": "GEL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Geldern",
+      "funFact": "Die Stadt ist berühmt für ihr Blumenkorsofestival, das größte seiner Art in Deutschland.",
+      "population": 33855,
+      "latitude": 51.5207,
+      "longitude": 6.326
+    },
+    {
+      "code": "GEO",
+      "name": "Landkreis Bamberg (Gerolzhofen)",
+      "licenseExample": "GEO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Gerolzhofen",
+      "funFact": "Gerolzhofen ist das Tor zum Steigerwald und bekannt für typische fränkische Weinlagen.",
+      "population": 6674,
+      "latitude": 49.8998,
+      "longitude": 10.3469
+    },
+    {
+      "code": "GER",
+      "name": "Landkreis Germersheim",
+      "licenseExample": "GER – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Germersheim",
+      "funFact": "Die Region ist für ihren Tabakanbau und das Festungsensemble Germersheim berühmt.",
+      "population": 129634,
+      "latitude": 49.2193,
+      "longitude": 8.3677
+    },
+    {
+      "code": "GF",
+      "name": "Landkreis Gifhorn",
+      "licenseExample": "GF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Gifhorn",
+      "funFact": "Gifhorn besitzt das internationale Wind- und Wassermühlenmuseum.",
+      "population": 178940,
+      "latitude": 52.4861,
+      "longitude": 10.5486
+    },
+    {
+      "code": "GG",
+      "name": "Landkreis Groß-Gerau",
+      "licenseExample": "GG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Groß-Gerau",
+      "funFact": "Groß-Gerau ist bekannt für seine Spargelfelder und als Geburtsort des Luftfahrtpioniers Ludwig Bölkow.",
+      "population": 284463,
+      "latitude": 49.9236,
+      "longitude": 8.4822
+    },
+    {
+      "code": "GHA",
+      "name": "Geithain",
+      "licenseExample": "GHA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Geithain",
+      "funFact": "Geithain besitzt einen der ältesten noch funktionierenden Ziehbrunnen Deutschlands.",
+      "population": 6091,
+      "latitude": 51.0607,
+      "longitude": 12.691
+    },
+    {
+      "code": "GHC",
+      "name": "Gräfenhainichen",
+      "licenseExample": "GHC – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Gräfenhainichen",
+      "funFact": "Die Region ist berühmt für die EXPO-Industrierelikte Ferropolis, die 'Stadt aus Eisen'.",
+      "population": 11393,
+      "latitude": 51.7355,
+      "longitude": 12.4505
+    },
+    {
+      "code": "GI",
+      "name": "Landkreis Gießen",
+      "licenseExample": "GI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Gießen",
+      "funFact": "Gießen liegt an Lahn und Wieseck und ist traditionsreiche Universitätsstadt.",
+      "population": 267691,
+      "latitude": 50.5841,
+      "longitude": 8.6784
+    },
+    {
+      "code": "GK",
+      "name": "Geilenkirchen",
+      "licenseExample": "GK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Geilenkirchen",
+      "funFact": "Geilenkirchen ist Standort eines der größten AWACS-Luftwaffenstützpunkte Europas.",
+      "population": 27342,
+      "latitude": 50.9669,
+      "longitude": 6.1171
+    },
+    {
+      "code": "GL",
+      "name": "Rheinisch-Bergischer Kreis (Bergisch Gladbach)",
+      "licenseExample": "GL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Rheinisch-Bergischer_Kreis",
+      "funFact": "Bergisch Gladbach ist für seine Papierherstellung und das Schloss Bensberg bekannt.",
+      "population": 285527,
+      "latitude": 50.9856,
+      "longitude": 7.1173
+    },
+    {
+      "code": "GM",
+      "name": "Oberbergischer Kreis (Gummersbach)",
+      "licenseExample": "GM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Oberbergischer_Kreis",
+      "funFact": "Die Wiehler Tropfsteinhöhle liegt im Oberbergischen Kreis.",
+      "population": 272253,
+      "latitude": 51.0229,
+      "longitude": 7.5655
+    },
+    {
+      "code": "GMS",
+      "name": "Gröningen",
+      "licenseExample": "GMS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Gröningen_(Sachsen-Anhalt)",
+      "funFact": "Gröningen besitzt ein ehemaliges Benediktinerkloster und zählt zu den ältesten Siedlungen der Region.",
+      "population": 7086,
+      "latitude": 51.9278,
+      "longitude": 11.1684
+    },
+    {
+      "code": "GN",
+      "name": "Gelnhausen",
+      "licenseExample": "GN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Gelnhausen",
+      "funFact": "Gelnhausen wurde als 'Barbarossastadt' gegründet und hat eine vollständig erhaltene mittelalterliche Altstadt.",
+      "population": 22372,
+      "latitude": 50.2014,
+      "longitude": 9.1882
+    },
+    {
+      "code": "GÖ",
+      "name": "Landkreis Göttingen",
+      "licenseExample": "GÖ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Göttingen",
+      "funFact": "Hier steht das berühmte Gänseliesel, Deutschlands meistgeküsste Mädchenstatue.",
+      "population": 326037,
+      "latitude": 51.5321,
+      "longitude": 9.9358
+    },
+    {
+      "code": "GP",
+      "name": "Landkreis Göppingen",
+      "licenseExample": "GP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Göppingen",
+      "funFact": "Göppingen ist Stammsitz des Traditionsmodelleisenbahnherstellers Märklin.",
+      "population": 256436,
+      "latitude": 48.7036,
+      "longitude": 9.6548
+    },
+    {
+      "code": "GR",
+      "name": "Landkreis Görlitz",
+      "licenseExample": "GR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Görlitz",
+      "funFact": "Görlitz zählt zu den schönsten Altstädten Deutschlands und war Drehort für Filme wie 'Grand Budapest Hotel'.",
+      "population": 247306,
+      "latitude": 51.1621,
+      "longitude": 14.9691
+    },
+    {
+      "code": "GRI",
+      "name": "Griesheim",
+      "licenseExample": "GRI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Griesheim",
+      "funFact": "Griesheim war eine der ersten Städte mit einem modernen militärischen Flugplatz in Deutschland.",
+      "population": 27265,
+      "latitude": 49.8609,
+      "longitude": 8.5658
+    },
+    {
+      "code": "GRM",
+      "name": "Grimma",
+      "licenseExample": "GRM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Grimma",
+      "funFact": "Grimma beeindruckt mit seiner historischen Klosterkirche und ist bekannt für das internationale Nachwuchs-Paddelrennen.",
+      "population": 28231,
+      "latitude": 51.2335,
+      "longitude": 12.7289
+    },
+    {
+      "code": "GS",
+      "name": "Landkreis Goslar",
+      "licenseExample": "GS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Goslar",
+      "funFact": "Die Kaiserpfalz Goslar ist UNESCO-Weltkulturerbe und Wahrzeichen des Harzgebiets.",
+      "population": 133170,
+      "latitude": 51.9047,
+      "longitude": 10.428
+    },
+    {
+      "code": "GT",
+      "name": "Kreis Gütersloh",
+      "licenseExample": "GT – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Gütersloh",
+      "funFact": "Gütersloh ist europaweiter Hauptsitz von Bertelsmann und Miele.",
+      "population": 371337,
+      "latitude": 51.9025,
+      "longitude": 8.3857
+    },
+    {
+      "code": "GTH",
+      "name": "Landkreis Gotha",
+      "licenseExample": "GTH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Gotha",
+      "funFact": "Im Schloss Friedenstein in Gotha befindet sich das älteste Schlossmuseum der Welt.",
+      "population": 134808,
+      "latitude": 50.9481,
+      "longitude": 10.7018
+    },
+    {
+      "code": "GÜ",
+      "name": "Landkreis Rostock (ehem. Güstrow)",
+      "licenseExample": "GÜ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Rostock",
+      "funFact": "Schloss Güstrow gilt als eines der bedeutendsten Renaissance-Schlösser Norddeutschlands.",
+      "population": 220301,
+      "latitude": 53.797,
+      "longitude": 12.1736
+    },
+    {
+      "code": "GZ",
+      "name": "Landkreis Günzburg",
+      "licenseExample": "GZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Günzburg",
+      "funFact": "Hier liegt das Legoland Deutschland, eines der größten Freizeitparks des Landes.",
+      "population": 129236,
+      "latitude": 48.4566,
+      "longitude": 10.27
+    },
+    {
+      "code": "H",
+      "name": "Hannover",
+      "licenseExample": "H – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Hannover",
+      "funFact": "Hannover richtet das größte Schützenfest der Welt und die traditionsreiche Messe aus.",
+      "population": 543099,
+      "latitude": 52.3759,
+      "longitude": 9.732
+    },
+    {
+      "code": "HA",
+      "name": "Hagen",
+      "licenseExample": "HA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Hagen",
+      "funFact": "Hagen ist 'Tor zum Sauerland' und beherbergt das Westfälische Freilichtmuseum.",
+      "population": 188529,
+      "latitude": 51.3671,
+      "longitude": 7.4633
+    },
+    {
+      "code": "HAL",
+      "name": "Halle (Saale)",
+      "licenseExample": "HAL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Halle_(Saale)",
+      "funFact": "Halle war Zentrum des mitteldeutschen Salzhandels und Geburtsstadt von Georg Friedrich Händel.",
+      "population": 239232,
+      "latitude": 51.4821,
+      "longitude": 11.9695
+    },
+    {
+      "code": "HAM",
+      "name": "Hamm",
+      "licenseExample": "HAM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Hamm",
+      "funFact": "Hamm besitzt das größte Bauwerk Nordrhein-Westfalens – das Kohlekraftwerk Westfalen.",
+      "population": 179397,
+      "latitude": 51.6739,
+      "longitude": 7.815
+    },
+    {
+      "code": "HAS",
+      "name": "Landkreis Haßberge",
+      "licenseExample": "HAS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Haßberge",
+      "funFact": "Die Ruine Schmachtenburg und Fachwerkdörfer prägen die malerische Landschaft der Haßberge.",
+      "population": 82735,
+      "latitude": 50.0803,
+      "longitude": 10.5706
+    },
+    {
+      "code": "HB",
+      "name": "Bremen",
+      "licenseExample": "HB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bremen",
+      "funFact": "Bremen ist für die Bremer Stadtmusikanten, das UNESCO-Weltkulturerbe Rathaus und die traditionsreiche Hafenwirtschaft bekannt.",
+      "population": 569352,
+      "latitude": 53.0793,
+      "longitude": 8.8017
+    },
+    {
+      "code": "HBN",
+      "name": "Landkreis Hildburghausen",
+      "licenseExample": "HBN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Hildburghausen",
+      "funFact": "Das Schloss Hildburghausen gilt als barockes Juwel Südthüringens.",
+      "population": 62286,
+      "latitude": 50.4276,
+      "longitude": 10.7182
+    },
+    {
+      "code": "HBS",
+      "name": "Harz (ehem. Halberstadt)",
+      "licenseExample": "HBS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Harz",
+      "funFact": "In Halberstadt steht Deutschlands älteste gotische Domkirche.",
+      "population": 213625,
+      "latitude": 51.8959,
+      "longitude": 11.0491
+    },
+    {
+      "code": "HC",
+      "name": "Hohenstein-Ernstthal",
+      "licenseExample": "HC – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Hohenstein-Ernstthal",
+      "funFact": "Der Sachsenring in Hohenstein-Ernstthal ist legendär als Austragungsort des Motorrad-Grand-Prix.",
+      "population": 15363,
+      "latitude": 50.8197,
+      "longitude": 12.7052
+    },
+    {
+      "code": "HD",
+      "name": "Heidelberg",
+      "licenseExample": "HD – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Heidelberg",
+      "funFact": "Heidelberg ist bekannt für seine malerische Schlossruine und die älteste Universität Deutschlands.",
+      "population": 162858,
+      "latitude": 49.3988,
+      "longitude": 8.6724
+    },
+    {
+      "code": "HE",
+      "name": "Landkreis Helmstedt",
+      "licenseExample": "HE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Helmstedt",
+      "funFact": "Helmstedt war ein berühmter Innerdeutscher Grenzübergang während der Teilung Deutschlands.",
+      "population": 90461,
+      "latitude": 52.2326,
+      "longitude": 10.9998
+    },
+    {
+      "code": "HEB",
+      "name": "Landkreis Nürnberger Land (Hersbruck)",
+      "licenseExample": "HEB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Nürnberger_Land",
+      "funFact": "Hersbruck war einst bedeutende Hopfenstadt und hat eines der größten Freibäder Süddeutschlands.",
+      "population": 174762,
+      "latitude": 49.5114,
+      "longitude": 11.4308
+    },
+    {
+      "code": "HER",
+      "name": "Herne",
+      "licenseExample": "HER – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Herne",
+      "funFact": "Herne ist für die Cranger Kirmes, eines der größten Volksfeste Deutschlands, bekannt.",
+      "population": 156327,
+      "latitude": 51.5388,
+      "longitude": 7.2257
+    },
+    {
+      "code": "HF",
+      "name": "Kreis Herford",
+      "licenseExample": "HF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Herford",
+      "funFact": "In Herford steht das MARTa, ein Museum für zeitgenössische Kunst und Design von Frank Gehry.",
+      "population": 250452,
+      "latitude": 52.1146,
+      "longitude": 8.6735
+    },
+    {
+      "code": "HG",
+      "name": "Hochtaunuskreis (Bad Homburg)",
+      "licenseExample": "HG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Hochtaunuskreis",
+      "funFact": "Der Hochtaunus gilt als grüne Lunge der Rhein-Main-Region und Rückzugsort für Frankfurter Bürger.",
+      "population": 236978,
+      "latitude": 50.2266,
+      "longitude": 8.6112
+    },
+    {
+      "code": "HGW",
+      "name": "Hansestadt Greifswald",
+      "licenseExample": "HGW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Greifswald",
+      "funFact": "Die Universität Greifswald wurde bereits 1456 gegründet.",
+      "population": 59371,
+      "latitude": 54.0934,
+      "longitude": 13.3871
+    },
+    {
+      "code": "HH",
+      "name": "Hamburg",
+      "licenseExample": "HH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Hamburg",
+      "funFact": "Hamburg besitzt mehr Brücken als Amsterdam und Venedig zusammen und ist berühmt für seinen Hafen.",
+      "population": 1852478,
+      "latitude": 53.5511,
+      "longitude": 9.9937
+    },
+    {
+      "code": "HL",
+      "name": "Lübeck",
+      "licenseExample": "HL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Lübeck",
+      "funFact": "Lübeck war Königin der Hanse und ist für sein Marzipan weltberühmt.",
+      "population": 219899,
+      "latitude": 53.8655,
+      "longitude": 10.6866
+    },
+    {
+      "code": "HM",
+      "name": "Landkreis Hameln-Pyrmont",
+      "licenseExample": "HM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Hameln-Pyrmont",
+      "funFact": "Hameln ist weltweit bekannt durch die Sage vom Rattenfänger und die Weserrenaissance-Architektur.",
+      "population": 146118,
+      "latitude": 52.1031,
+      "longitude": 9.3561
+    },
+    {
+      "code": "HN",
+      "name": "Heilbronn",
+      "licenseExample": "HN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Heilbronn",
+      "funFact": "Heilbronn trägt den Beinamen 'Stadt des Weins' und hat mehr Brücken als Venedig.",
+      "population": 128061,
+      "latitude": 49.1401,
+      "longitude": 9.2205
+    },
+    {
+      "code": "HO",
+      "name": "Landkreis Hof",
+      "licenseExample": "HO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Hof",
+      "funFact": "Die Region liegt im Dreiländereck Bayern, Sachsen und Thüringen.",
+      "population": 93851,
+      "latitude": 50.3167,
+      "longitude": 11.9167
+    },
+    {
+      "code": "HÖS",
+      "name": "Höchstadt an der Aisch",
+      "licenseExample": "HÖS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Höchstadt_an_der_Aisch",
+      "funFact": "Höchstadt ist für Eishockey und die Fachwerkinnenstadt bekannt.",
+      "population": 13682,
+      "latitude": 49.7085,
+      "longitude": 10.8045
+    },
+    {
+      "code": "HP",
+      "name": "Landkreis Bergstraße (Heppenheim)",
+      "licenseExample": "HP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Bergstraße",
+      "funFact": "Der Kreis ist bekannt für die 'Bergsträßer Weinstraße' und das internationale Frauenradrennen.",
+      "population": 267249,
+      "latitude": 49.643,
+      "longitude": 8.637
+    },
+    {
+      "code": "HR",
+      "name": "Schwalm-Eder-Kreis (Homberg/Efze)",
+      "licenseExample": "HR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Schwalm-Eder-Kreis",
+      "funFact": "Die Gegend ist bekannt für Trachten und das Märchen Rotkäppchen.",
+      "population": 172468,
+      "latitude": 51.0589,
+      "longitude": 9.3974
+    },
+    {
+      "code": "HS",
+      "name": "Kreis Heinsberg",
+      "licenseExample": "HS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Heinsberg",
+      "funFact": "Der westlichste Kreis Deutschlands – bekannter Karneval und Selfkant als geographischer Extrempunkt.",
+      "population": 254322,
+      "latitude": 51.0632,
+      "longitude": 6.0997
+    },
+    {
+      "code": "HSK",
+      "name": "Hochsauerlandkreis",
+      "licenseExample": "HSK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Hochsauerlandkreis",
+      "funFact": "Diese Urlaubsregion ist für Wintersport und den Kahler Asten bekannt.",
+      "population": 259310,
+      "latitude": 51.3463,
+      "longitude": 8.4111
+    },
+    {
+      "code": "HST",
+      "name": "Hansestadt Stralsund",
+      "licenseExample": "HST – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Stralsund",
+      "funFact": "Stralsunds Altstadt ist UNESCO-Welterbe und gilt als 'Tor zur Insel Rügen'.",
+      "population": 58976,
+      "latitude": 54.3091,
+      "longitude": 13.0818
+    },
+    {
+      "code": "HU",
+      "name": "Main-Kinzig-Kreis (Hanau)",
+      "licenseExample": "HU – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Main-Kinzig-Kreis",
+      "funFact": "Hanau ist die Geburtsstadt der Brüder Grimm und bekannt für ihre Märchenfestspiele.",
+      "population": 419777,
+      "latitude": 50.134,
+      "longitude": 8.9157
+    },
+    {
+      "code": "HV",
+      "name": "Havelland",
+      "licenseExample": "HV – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Havelland",
+      "funFact": "Das Havelland wurde durch Theodor Fontanes Wanderungen und das Gedicht 'Herr von Ribbeck auf Ribbeck' berühmt.",
+      "population": 162950,
+      "latitude": 52.6175,
+      "longitude": 12.4847
+    },
+    {
+      "code": "HVL",
+      "name": "Landkreis Havelland",
+      "licenseExample": "HVL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Havelland",
+      "funFact": "Im Havelland liegen zahlreiche historische Herrenhäuser und das Naturschutzgebiet Gülper See.",
+      "population": 162950,
+      "latitude": 52.6072,
+      "longitude": 12.6561
+    },
+    {
+      "code": "HW",
+      "name": "Hallein",
+      "licenseExample": "HW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Hallein",
+      "funFact": "Hallein ist bekannt für seine Salzwelten und die Nähe zu Salzburg.",
+      "population": 21632,
+      "latitude": 47.6838,
+      "longitude": 13.0913
+    },
+    {
+      "code": "HY",
+      "name": "Hoyerswerda",
+      "licenseExample": "HY – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Hoyerswerda",
+      "funFact": "Stadt der Lausitz, bekannt für ihre frühe sozialistische Plattenbausiedlung und den Scheibesee.",
+      "population": 29640,
+      "latitude": 51.4416,
+      "longitude": 14.2647
+    },
+    {
+      "code": "IGB",
+      "name": "Sankt Ingbert",
+      "licenseExample": "IGB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Sankt_Ingbert",
+      "funFact": "Industriekultur, Bier und das jährliche Bundesfestival Junger Film prägen Sankt Ingbert.",
+      "population": 37040,
+      "latitude": 49.2767,
+      "longitude": 7.1162
+    },
+    {
+      "code": "IK",
+      "name": "Ilm-Kreis",
+      "licenseExample": "IK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Ilm-Kreis",
+      "funFact": "In Ilmenau im Ilm-Kreis lernte schon Goethe die Kurorte und den Thüringer Wald zu schätzen.",
+      "population": 108123,
+      "latitude": 50.6846,
+      "longitude": 10.9139
+    },
+    {
+      "code": "IL",
+      "name": "Ilmenau",
+      "licenseExample": "IL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Ilmenau",
+      "funFact": "Goethe bezeichnete Ilmenau als Lieblingskurort und schrieb hier das berühmte Gedicht 'Wandrers Nachtlied'.",
+      "population": 38406,
+      "latitude": 50.6838,
+      "longitude": 10.9145
+    },
+    {
+      "code": "IN",
+      "name": "Ingolstadt",
+      "licenseExample": "IN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Ingolstadt",
+      "funFact": "Heimat von Audi und Ursprungsuniversität des bayerischen Reinheitsgebots (1516).",
+      "population": 141988,
+      "latitude": 48.7656,
+      "longitude": 11.4237
+    },
+    {
+      "code": "IZ",
+      "name": "Landkreis Itzehoe (Steinburg)",
+      "licenseExample": "IZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Steinburg",
+      "funFact": "Die Störschleife prägt Itzehoe, das für sein Jazzfestival und das Theater Itzehoe bekannt ist.",
+      "population": 133512,
+      "latitude": 53.9217,
+      "longitude": 9.5134
+    },
+    {
+      "code": "JB",
+      "name": "Jüterbog",
+      "licenseExample": "JB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Jüterbog",
+      "funFact": "Jüterbog liegt am Rand des Naturparks Nuthe-Nieplitz und hat eine markante Backsteingotik.",
+      "population": 12061,
+      "latitude": 51.9968,
+      "longitude": 13.0797
+    },
+    {
+      "code": "JE",
+      "name": "Jena",
+      "licenseExample": "JE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Jena",
+      "funFact": "Jena ist traditionsreiche Universitätsstadt und Wiege optischer Technologien.",
+      "population": 111343,
+      "latitude": 50.9271,
+      "longitude": 11.5892
+    },
+    {
+      "code": "JL",
+      "name": "Jerichower Land",
+      "licenseExample": "JL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Jerichower_Land",
+      "funFact": "Der Elbe-Havel-Kanal ist eine wichtige Schifffahrtsstraße durch das Jerichower Land.",
+      "population": 89963,
+      "latitude": 52.2156,
+      "longitude": 12.0797
+    },
+    {
+      "code": "JÜL",
+      "name": "Jülich",
+      "licenseExample": "JÜL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Jülich",
+      "funFact": "Das Forschungszentrum Jülich zählt zu den größten Forschungseinrichtungen Europas.",
+      "population": 33471,
+      "latitude": 50.921,
+      "longitude": 6.3605
+    },
+    {
+      "code": "K",
+      "name": "Köln",
+      "licenseExample": "K – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Köln",
+      "funFact": "Der Kölner Dom ist das meistbesuchte Bauwerk Deutschlands und Weltkulturerbe.",
+      "population": 1080394,
+      "latitude": 50.9375,
+      "longitude": 6.9603
+    },
+    {
+      "code": "KA",
+      "name": "Karlsruhe",
+      "licenseExample": "KA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Karlsruhe",
+      "funFact": "Karlsruhe ist Sitz des Bundesgerichtshofs und führt das berühmte Fächerstraßenmuster.",
+      "population": 308436,
+      "latitude": 49.0069,
+      "longitude": 8.4037
+    },
+    {
+      "code": "KB",
+      "name": "Waldeck-Frankenberg (Korbach)",
+      "licenseExample": "KB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Waldeck-Frankenberg",
+      "funFact": "Die Region ist Heimat des Edersees, einem der beliebtesten Stauseen Deutschlands.",
+      "population": 155608,
+      "latitude": 51.2745,
+      "longitude": 8.8821
+    },
+    {
+      "code": "KC",
+      "name": "Landkreis Kronach",
+      "licenseExample": "KC – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Kronach",
+      "funFact": "Kronach ist für seine Festung Rosenberg und die historische Altstadt bekannt.",
+      "population": 66893,
+      "latitude": 50.2395,
+      "longitude": 11.3299
+    },
+    {
+      "code": "KE",
+      "name": "Kempten (Allgäu)",
+      "licenseExample": "KE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kempten_(Allgäu)",
+      "funFact": "Kempten zählt zu den ältesten Städten Deutschlands; Archäopark mit römischen Ausgrabungen.",
+      "population": 71636,
+      "latitude": 47.7264,
+      "longitude": 10.3153
+    },
+    {
+      "code": "KEH",
+      "name": "Landkreis Kelheim",
+      "licenseExample": "KEH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Kelheim",
+      "funFact": "Die Befreiungshalle Kelheim ist ein nationales Monument zur Erinnerung an die Napoleonischen Kriege.",
+      "population": 127530,
+      "latitude": 48.9136,
+      "longitude": 11.8762
+    },
+    {
+      "code": "KEM",
+      "name": "Kemnath",
+      "licenseExample": "KEM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kemnath",
+      "funFact": "Im Kemnather Land gibt es zahlreiche Granitvorkommen und eine lange Ofenbauertradition.",
+      "population": 5326,
+      "latitude": 49.8391,
+      "longitude": 11.8937
+    },
+    {
+      "code": "KF",
+      "name": "Landkreis Kaufbeuren (Ostallgäu)",
+      "licenseExample": "KF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kaufbeuren",
+      "funFact": "Kaufbeuren ist für sein Tänzelfest als ältestes Kinderfest Bayerns bekannt.",
+      "population": 44450,
+      "latitude": 47.8835,
+      "longitude": 10.6224
+    },
+    {
+      "code": "KG",
+      "name": "Landkreis Bad Kissingen",
+      "licenseExample": "KG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Bad_Kissingen",
+      "funFact": "Bad Kissingen gehört zu den Great Spa Towns of Europe, UNESCO-Welterbe seit 2021.",
+      "population": 103286,
+      "latitude": 50.2009,
+      "longitude": 10.0776
+    },
+    {
+      "code": "KH",
+      "name": "Landkreis Bad Kreuznach",
+      "licenseExample": "KH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Bad_Kreuznach",
+      "funFact": "Bekannt für seine Felsenkirchen und das jährlich stattfindende Nahetal-Weinfest.",
+      "population": 160308,
+      "latitude": 49.843,
+      "longitude": 7.8671
+    },
+    {
+      "code": "KI",
+      "name": "Kiel",
+      "licenseExample": "KI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kiel",
+      "funFact": "Kiel ist Gastgeber der weltweit größten Segelveranstaltung, der Kieler Woche.",
+      "population": 246794,
+      "latitude": 54.3233,
+      "longitude": 10.1394
+    },
+    {
+      "code": "KIB",
+      "name": "Donnersbergkreis (Kirchheimbolanden)",
+      "licenseExample": "KIB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Donnersbergkreis",
+      "funFact": "Der Donnersberg ist mit 687 m die höchste Erhebung der Pfalz.",
+      "population": 75792,
+      "latitude": 49.6717,
+      "longitude": 8.0189
+    },
+    {
+      "code": "KK",
+      "name": "Kevelaer",
+      "licenseExample": "KK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kevelaer",
+      "funFact": "Kevelaer ist einer der bedeutendsten Wallfahrtsorte Nordwesteuropas.",
+      "population": 28262,
+      "latitude": 51.5812,
+      "longitude": 6.2472
+    },
+    {
+      "code": "KL",
+      "name": "Kaiserslautern",
+      "licenseExample": "KL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kaiserslautern",
+      "funFact": "Kaiserslautern ist als IT- und Wissenschaftsstadt bekannt, mit lautstarker Fußballkultur am Betzenberg.",
+      "population": 100669,
+      "latitude": 49.4401,
+      "longitude": 7.7491
+    },
+    {
+      "code": "KLE",
+      "name": "Kleve",
+      "licenseExample": "KLE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kleve",
+      "funFact": "Die Schwanenburg ist Wahrzeichen von Kleve und Inspirationsquelle für Richard Wagner.",
+      "population": 51713,
+      "latitude": 51.7885,
+      "longitude": 6.1381
+    },
+    {
+      "code": "KLZ",
+      "name": "Klötze",
+      "licenseExample": "KLZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Klötze",
+      "funFact": "Klötze liegt am Drömling-Naturpark, einem der wichtigsten Vogelbrutgebiete Mitteldeutschlands.",
+      "population": 9272,
+      "latitude": 52.6322,
+      "longitude": 11.1581
+    },
+    {
+      "code": "KM",
+      "name": "Kamenz",
+      "licenseExample": "KM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kamenz",
+      "funFact": "Kamenz ist Geburtsstadt des Dichters Gotthold Ephraim Lessing.",
+      "population": 15533,
+      "latitude": 51.2689,
+      "longitude": 14.0963
+    },
+    {
+      "code": "KN",
+      "name": "Konstanz",
+      "licenseExample": "KN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Konstanz",
+      "funFact": "Konstanz war Austragungsort des Konstanzer Konzils (1414–1418) und grenzt direkt an die Schweiz.",
+      "population": 84967,
+      "latitude": 47.6779,
+      "longitude": 9.1755
+    },
+    {
+      "code": "KO",
+      "name": "Koblenz",
+      "licenseExample": "KO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Koblenz",
+      "funFact": "Koblenz liegt am Deutschen Eck, dem Zusammenfluss von Rhein und Mosel; bekanntes UNESCO-Weltkulturerbe.",
+      "population": 113844,
+      "latitude": 50.3569,
+      "longitude": 7.5889
+    },
+    {
+      "code": "KR",
+      "name": "Krefeld",
+      "licenseExample": "KR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Krefeld",
+      "funFact": "Krefeld ist Stadt der Seide und Samt, mit spektakulärem Zoo und Art-déco-Architektur.",
+      "population": 226869,
+      "latitude": 51.3388,
+      "longitude": 6.5853
+    },
+    {
+      "code": "KÜN",
+      "name": "Hohenlohekreis (Künzelsau)",
+      "licenseExample": "KÜN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Hohenlohekreis",
+      "funFact": "Die Region ist geprägt von Burgen und hohen Schlössern im romantischen Hohenloher Land.",
+      "population": 112469,
+      "latitude": 49.2817,
+      "longitude": 9.6841
+    },
+    {
+      "code": "KUS",
+      "name": "Landkreis Kusel",
+      "licenseExample": "KUS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Kusel",
+      "funFact": "Der Landkreis ist durch tiefe Wälder, Burgen und die Musiktradition um Fritz Wunderlich berühmt.",
+      "population": 69727,
+      "latitude": 49.5378,
+      "longitude": 7.4058
+    },
+    {
+      "code": "KW",
+      "name": "Landkreis Dahme-Spreewald (Königs Wusterhausen)",
+      "licenseExample": "KW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Dahme-Spreewald",
+      "funFact": "Königs Wusterhausen ist Sitz des ältesten Radiosenders Deutschlands und bekannt für Wasserlandschaften.",
+      "population": 179439,
+      "latitude": 52.2948,
+      "longitude": 13.6183
+    },
+    {
+      "code": "KYF",
+      "name": "Kyffhäuserkreis",
+      "licenseExample": "KYF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kyffhäuserkreis",
+      "funFact": "Bekannt ist der Kyffhäuser durch das monumentale Kaiser-Wilhelm-Nationaldenkmal und Barbarossasage.",
+      "population": 72649,
+      "latitude": 51.4109,
+      "longitude": 10.7225
+    },
+    {
+      "code": "L",
+      "name": "Leipzig",
+      "licenseExample": "L – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Leipzig",
+      "funFact": "Leipzig ist Stadt der Buchmesse, Musikstadt Bachs und Heimat der ältesten Universitätsbibliothek Deutschlands.",
+      "population": 625196,
+      "latitude": 51.3397,
+      "longitude": 12.3731
+    },
+    {
+      "code": "LA",
+      "name": "Landshut",
+      "licenseExample": "LA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landshut",
+      "funFact": "Die Landshuter Hochzeit zählt zu den größten historischen Festen Europas.",
+      "population": 76922,
+      "latitude": 48.5296,
+      "longitude": 12.1618
+    },
+    {
+      "code": "LAA",
+      "name": "Lauf an der Pegnitz",
+      "licenseExample": "LAA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Lauf_an_der_Pegnitz",
+      "funFact": "Die Stadt ist bekannt für ihre Wasserburg und das Industriemuseum Lauf.",
+      "population": 26836,
+      "latitude": 49.5131,
+      "longitude": 11.2822
+    },
+    {
+      "code": "LAN",
+      "name": "Landau an der Isar",
+      "licenseExample": "LAN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landau_an_der_Isar",
+      "funFact": "Landau ist eine der ältesten im Zuge der bayerischen Ostkolonisation gegründeten Städte.",
+      "population": 13767,
+      "latitude": 48.6724,
+      "longitude": 12.6949
+    },
+    {
+      "code": "LAS",
+      "name": "Landkreis Oberspreewald-Lausitz (Senftenberg)",
+      "licenseExample": "LAS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Oberspreewald-Lausitz",
+      "funFact": "In Senftenberg beginnt das Lausitzer Seenland, eine der größten künstlichen Seelandschaften Europas.",
+      "population": 105447,
+      "latitude": 51.5122,
+      "longitude": 14.0046
+    },
+    {
+      "code": "LB",
+      "name": "Landkreis Ludwigsburg",
+      "licenseExample": "LB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Ludwigsburg",
+      "funFact": "Das Ludwigsburger Residenzschloss wird auch das 'schwäbische Versailles' genannt.",
+      "population": 555412,
+      "latitude": 48.8947,
+      "longitude": 9.195
+    },
+    {
+      "code": "LBS",
+      "name": "Landkreis Limbach-Oberfrohna",
+      "licenseExample": "LBS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Limbach-Oberfrohna",
+      "funFact": "Die Textilgeschichte prägt die Stadt bis heute – regelmäßig finden außergewöhnliche Oldtimertreffen statt.",
+      "population": 23912,
+      "latitude": 50.8567,
+      "longitude": 12.7583
+    },
+    {
+      "code": "LBZ",
+      "name": "Bad Liebenwerda",
+      "licenseExample": "LBZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bad_Liebenwerda",
+      "funFact": "Bad Liebenwerda zählt zu den traditionsreichsten Moorbädern in Deutschland.",
+      "population": 8658,
+      "latitude": 51.5184,
+      "longitude": 13.386
+    },
+    {
+      "code": "LD",
+      "name": "Landau in der Pfalz",
+      "licenseExample": "LD – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landau_in_der_Pfalz",
+      "funFact": "Landau ist das Zentrum des größten deutschen Weinbaugebiets, der Pfalz.",
+      "population": 47064,
+      "latitude": 49.1981,
+      "longitude": 8.1119
+    },
+    {
+      "code": "LDS",
+      "name": "Landkreis Dahme-Spreewald",
+      "licenseExample": "LDS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Dahme-Spreewald",
+      "funFact": "Die einzigartige Flusslandschaft des Spreewalds gehört zum UNESCO-Biosphärenreservat.",
+      "population": 179439,
+      "latitude": 52.2948,
+      "longitude": 13.6183
+    },
+    {
+      "code": "LER",
+      "name": "Landkreis Leer",
+      "licenseExample": "LER – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Leer",
+      "funFact": "Ostfriesische Teekultur und das internationale Filmfestival prägen den Kreis Leer.",
+      "population": 173224,
+      "latitude": 53.2326,
+      "longitude": 7.4513
+    },
+    {
+      "code": "LEV",
+      "name": "Leverkusen",
+      "licenseExample": "LEV – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Leverkusen",
+      "funFact": "Leverkusen ist Standort von Bayer und bekannt für seinen erfolgreichen Fußballverein Bayer 04.",
+      "population": 165738,
+      "latitude": 51.0459,
+      "longitude": 7.0192
+    },
+    {
+      "code": "LF",
+      "name": "Laufen",
+      "licenseExample": "LF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Laufen_(Salzach)",
+      "funFact": "Die Salzachbrücke verbindet Laufen mit Oberndorf in Österreich; historisch bedeutender Salzumschlagsplatz.",
+      "population": 7414,
+      "latitude": 47.939,
+      "longitude": 12.9395
+    },
+    {
+      "code": "LG",
+      "name": "Landkreis Lüneburg",
+      "licenseExample": "LG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Lüneburg",
+      "funFact": "Die Stadt Lüneburg wurde durch den Salzabbau reich und ist Namensgeberin der Lüneburger Heide.",
+      "population": 186222,
+      "latitude": 53.2462,
+      "longitude": 10.4141
+    },
+    {
+      "code": "LI",
+      "name": "Lindau (Bodensee)",
+      "licenseExample": "LI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Lindau_(Bodensee)",
+      "funFact": "Die Inselstadt Lindau ist berühmt für die Hafeneinfahrt mit Löwenstatue und Leuchtturm.",
+      "population": 26178,
+      "latitude": 47.546,
+      "longitude": 9.6868
+    },
+    {
+      "code": "LIF",
+      "name": "Landkreis Lichtenfels",
+      "licenseExample": "LIF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Lichtenfels",
+      "funFact": "Lichtenfels wird als 'Deutsche Korbstadt' bezeichnet und liegt an der Stromschnelle des Mains.",
+      "population": 66414,
+      "latitude": 50.1487,
+      "longitude": 11.0579
+    },
+    {
+      "code": "LIN",
+      "name": "Landkreis Ludwigslust-Parchim (Linz)",
+      "licenseExample": "LIN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Ludwigslust-Parchim",
+      "funFact": "Das Großschutzgebiet Lewitz mit zahlreichen Störchen liegt im Landkreis.",
+      "population": 207304,
+      "latitude": 53.3268,
+      "longitude": 11.4972
+    },
+    {
+      "code": "LIP",
+      "name": "Kreis Lippe",
+      "licenseExample": "LIP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Lippe",
+      "funFact": "Das Hermannsdenkmal bei Detmold erinnert an die Schlacht im Teutoburger Wald.",
+      "population": 349383,
+      "latitude": 51.9268,
+      "longitude": 8.8726
+    },
+    {
+      "code": "LK",
+      "name": "Landkreis Ludwigslust-Parchim",
+      "licenseExample": "LK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Ludwigslust-Parchim",
+      "funFact": "Im Landkreis befindet sich mit dem Schaalsee das größte Trinkwasserreservoir Norddeutschlands.",
+      "population": 207304,
+      "latitude": 53.3863,
+      "longitude": 11.4894
+    },
+    {
+      "code": "LL",
+      "name": "Landkreis Landsberg am Lech",
+      "licenseExample": "LL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Landsberg_am_Lech",
+      "funFact": "Die Stadt Landsberg liegt direkt an der Romantischen Straße und ist für ihr historisches Stadtbild bekannt.",
+      "population": 126242,
+      "latitude": 48.0483,
+      "longitude": 10.8725
+    },
+    {
+      "code": "LM",
+      "name": "Landkreis Limburg-Weilburg",
+      "licenseExample": "LM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Limburg-Weilburg",
+      "funFact": "Der romanische Limburger Dom thront malerisch über der Lahn.",
+      "population": 169188,
+      "latitude": 50.3744,
+      "longitude": 8.1979
+    },
+    {
+      "code": "LN",
+      "name": "Lübbenau/Spreewald",
+      "licenseExample": "LN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Lübbenau/Spreewald",
+      "funFact": "Lübbenau ist Tor zum Spreewald, einem weitverzweigten Wasserlabyrinth und UNESCO-Biosphärenreservat.",
+      "population": 16137,
+      "latitude": 51.8602,
+      "longitude": 13.9692
+    },
+    {
+      "code": "LÖ",
+      "name": "Lörrach",
+      "licenseExample": "LÖ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Lörrach",
+      "funFact": "Lörrach ist die deutsche Hauptstadt der Basler Fasnacht und berühmt für das Stimmen-Festival.",
+      "population": 50564,
+      "latitude": 47.6136,
+      "longitude": 7.6629
+    },
+    {
+      "code": "LOS",
+      "name": "Landkreis Oder-Spree (Beeskow)",
+      "licenseExample": "LOS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Oder-Spree",
+      "funFact": "Im Naturpark Schlaubetal liegen artenreiche Buchenwälder entlang glasklarer Bäche.",
+      "population": 180767,
+      "latitude": 52.1722,
+      "longitude": 14.2444
+    },
+    {
+      "code": "LP",
+      "name": "Kreis Soest (Lippstadt)",
+      "licenseExample": "LP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Soest",
+      "funFact": "Lippstadt ist mit ihren 750 Jahren eine der ältesten Gründungsstädte Westfalens.",
+      "population": 303331,
+      "latitude": 51.6739,
+      "longitude": 8.346
+    },
+    {
+      "code": "LRO",
+      "name": "Landkreis Rostock",
+      "licenseExample": "LRO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Rostock",
+      "funFact": "Der Landkreis vereint Ostseeküste, Seen, Moore und historische Hansestädte auf engem Raum.",
+      "population": 220301,
+      "latitude": 53.8917,
+      "longitude": 12.1029
+    },
+    {
+      "code": "LSA",
+      "name": "Landkreis Altmärkische Wische (Seehausen (Altmark))",
+      "licenseExample": "LSA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Seehausen_(Altmark)",
+      "funFact": "Seehausen besitzt eine gut erhaltene Backstein-Stadtkirche und liegt am Biosphärenreservat Flusslandschaft Elbe.",
+      "population": 8259,
+      "latitude": 52.8886,
+      "longitude": 11.7531
+    },
+    {
+      "code": "LSN",
+      "name": "Löbau (ehem. Löbau-Zittau)",
+      "licenseExample": "LSN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Löbau",
+      "funFact": "Löbau beherbergt das einzige erhaltene gusseiserne Haus Europas (Haus Schminke) – Bauhaus-Ikone.",
+      "population": 14699,
+      "latitude": 51.0941,
+      "longitude": 14.668
+    },
+    {
+      "code": "LU",
+      "name": "Ludwigshafen am Rhein",
+      "licenseExample": "LU – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Ludwigshafen_am_Rhein",
+      "funFact": "Ludwigshafen ist Stammsitz des Chemiekonzerns BASF, des größten Chemiewerks der Welt.",
+      "population": 171061,
+      "latitude": 49.4774,
+      "longitude": 8.4452
+    },
+    {
+      "code": "LÜN",
+      "name": "Lünen",
+      "licenseExample": "LÜN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Lünen",
+      "funFact": "Lünen ist für Deutschlands größte Halde, die Halde Victoria, sowie das Kino-Fest Lünen bekannt.",
+      "population": 87441,
+      "latitude": 51.6167,
+      "longitude": 7.5285
+    },
+    {
+      "code": "LUX",
+      "name": "Stadt Luxemburg (nicht Deutschland, aber historisch Kürzel im Saarland)",
+      "licenseExample": "LUX – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Luxemburg_(Stadt)",
+      "funFact": "Luxemburg war nach dem Ersten Weltkrieg zeitweise Sitz alliierter Kontrollkommandos in der Saarregion.",
+      "population": 132778,
+      "latitude": 49.6117,
+      "longitude": 6.1319
+    },
+    {
+      "code": "M",
+      "name": "München",
+      "licenseExample": "M – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/München",
+      "funFact": "München ist bekannt als Weltstadt mit Herz, Austragungsort des Oktoberfests und Heimat von FC Bayern.",
+      "population": 1558395,
+      "latitude": 48.1351,
+      "longitude": 11.582
+    },
+    {
+      "code": "MA",
+      "name": "Mannheim",
+      "licenseExample": "MA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Mannheim",
+      "funFact": "Mannheim war die Geburtsstadt des Automobils (Benz 1886) und ist für das Quadratestadt-Rastersystem berühmt.",
+      "population": 311831,
+      "latitude": 49.4875,
+      "longitude": 8.466
+    },
+    {
+      "code": "MAI",
+      "name": "Mainburg",
+      "licenseExample": "MAI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Mainburg",
+      "funFact": "Mainburg liegt im größten zusammenhängenden Hopfenanbaugebiet der Welt, der Hallertau.",
+      "population": 15613,
+      "latitude": 48.6461,
+      "longitude": 11.7822
+    },
+    {
+      "code": "MAB",
+      "name": "Marienberg",
+      "licenseExample": "MAB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Marienberg",
+      "funFact": "Die Erzgebirgsstadt Marienberg besitzt einen der größten Marktplätze Sachsens und beeindruckende Renaissancebaukunst.",
+      "population": 16879,
+      "latitude": 50.6501,
+      "longitude": 13.1723
+    },
+    {
+      "code": "MAK",
+      "name": "Marktredwitz",
+      "licenseExample": "MAK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Marktredwitz",
+      "funFact": "Marktredwitz gilt als Tor zum Fichtelgebirge und veranstaltet das älteste Sambafestival außerhalb Brasiliens.",
+      "population": 16823,
+      "latitude": 50.0034,
+      "longitude": 12.0859
+    },
+    {
+      "code": "MAL",
+      "name": "Landkreis Rottal-Inn (Malching)",
+      "licenseExample": "MAL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Rottal-Inn",
+      "funFact": "Die Region steht für Thermalbäder und Skulpturengärten in ländlicher Umgebung.",
+      "population": 121460,
+      "latitude": 48.4039,
+      "longitude": 12.8325
+    },
+    {
+      "code": "MAP",
+      "name": "Marktredwitz (eigener Kreis früher)",
+      "licenseExample": "MAP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Marktredwitz",
+      "funFact": "Ehemals eigenständiger Landkreis, heute ein Teil von Wunsiedel – für Porzellantradition bekannt.",
+      "population": 16823,
+      "latitude": 50.0034,
+      "longitude": 12.0859
+    },
+    {
+      "code": "MB",
+      "name": "Landkreis Miesbach",
+      "licenseExample": "MB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Miesbach",
+      "funFact": "Am Tegernsee gelegen, berühmt für Brauchtum und Wintersport.",
+      "population": 108422,
+      "latitude": 47.7852,
+      "longitude": 11.8378
+    },
+    {
+      "code": "MD",
+      "name": "Magdeburg",
+      "licenseExample": "MD – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Magdeburg",
+      "funFact": "Magdeburg ist bekannt für den ersten gotischen Dom Deutschlands und die Wasserkunst von Otto von Guericke.",
+      "population": 239364,
+      "latitude": 52.1205,
+      "longitude": 11.6276
+    },
+    {
+      "code": "ME",
+      "name": "Kreis Mettmann",
+      "licenseExample": "ME – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Mettmann",
+      "funFact": "Im Neandertal wurde das Skelett des berühmten Neandertalers gefunden.",
+      "population": 485919,
+      "latitude": 51.2277,
+      "longitude": 6.9728
+    },
+    {
+      "code": "MEI",
+      "name": "Landkreis Meißen",
+      "licenseExample": "MEI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Meißen",
+      "funFact": "Meißen ist die Wiege des europäischen Porzellans und berühmt für die Albrechtsburg.",
+      "population": 237219,
+      "latitude": 51.1672,
+      "longitude": 13.4687
+    },
+    {
+      "code": "MEK",
+      "name": "Mittlerer Erzgebirgskreis",
+      "licenseExample": "MEK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Mittlerer_Erzgebirgskreis",
+      "funFact": "Der Kreis ist für seine Bergbaugeschichte und die erzgebirgischen Weihnachtsbräuche bekannt.",
+      "population": 80472,
+      "latitude": 50.6595,
+      "longitude": 13.1948
+    },
+    {
+      "code": "MEL",
+      "name": "Landkreis Spree-Neiße (Forst (Lausitz))",
+      "licenseExample": "MEL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Spree-Neiße",
+      "funFact": "Berühmt für die Moorlandschaften und das Rosenfest in Forst.",
+      "population": 116974,
+      "latitude": 51.7357,
+      "longitude": 14.6383
+    },
+    {
+      "code": "MES",
+      "name": "Mettmann-Süd/Mettmann-Stadt",
+      "licenseExample": "MES – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Mettmann",
+      "funFact": "Die Gegend ist Fundort bedeutender Fossilien aus dem Tertiär.",
+      "population": 39167,
+      "latitude": 51.2505,
+      "longitude": 6.9757
+    },
+    {
+      "code": "MG",
+      "name": "Mönchengladbach",
+      "licenseExample": "MG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Mönchengladbach",
+      "funFact": "Heimat des Erstligafußballclubs Borussia und bedeutendes Textilzentrum.",
+      "population": 261756,
+      "latitude": 51.1805,
+      "longitude": 6.4428
+    },
+    {
+      "code": "MH",
+      "name": "Mülheim an der Ruhr",
+      "licenseExample": "MH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Mülheim_an_der_Ruhr",
+      "funFact": "Mülheim gilt als die grüne Stadt an der Ruhr und Heimat der ersten elektrischen Straßenbahn Deutschlands.",
+      "population": 172488,
+      "latitude": 51.4322,
+      "longitude": 6.8826
+    },
+    {
+      "code": "MI",
+      "name": "Kreis Minden-Lübbecke",
+      "licenseExample": "MI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Minden-Lübbecke",
+      "funFact": "Minden ist bekannt für sein über 1200 Jahre altes Domkapitel und das Wasserstraßenkreuz.",
+      "population": 303684,
+      "latitude": 52.2896,
+      "longitude": 8.9141
+    },
+    {
+      "code": "MIL",
+      "name": "Landkreis Miltenberg",
+      "licenseExample": "MIL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Miltenberg",
+      "funFact": "Die Region ist berühmt für ihre malerischen Fachwerkorte am fränkischen Rotweinwanderweg.",
+      "population": 129631,
+      "latitude": 49.7026,
+      "longitude": 9.2624
+    },
+    {
+      "code": "MK",
+      "name": "Märkischer Kreis",
+      "licenseExample": "MK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Märkischer_Kreis",
+      "funFact": "Das Sauerland im Märkischen Kreis ist eine der waldreichsten Regionen Deutschlands.",
+      "population": 410825,
+      "latitude": 51.2357,
+      "longitude": 7.6352
+    },
+    {
+      "code": "MOD",
+      "name": "Marktoberdorf",
+      "licenseExample": "MOD – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Marktoberdorf",
+      "funFact": "Marktoberdorf ist bekannt für das Internationale Festival junger Opernsänger.",
+      "population": 19148,
+      "latitude": 47.7793,
+      "longitude": 10.6189
+    },
+    {
+      "code": "MO",
+      "name": "Moers",
+      "licenseExample": "MO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Moers",
+      "funFact": "Moers war ehemalige Oranier-Festung und ist heute für das Moers Festival weltbekannter Spielort für Jazz.",
+      "population": 103019,
+      "latitude": 51.4539,
+      "longitude": 6.6278
+    },
+    {
+      "code": "MON",
+      "name": "Monschau",
+      "licenseExample": "MON – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Monschau",
+      "funFact": "Monschau ist durch seine Fachwerkaltstadt und die Senfmühle überregional bekannt.",
+      "population": 11919,
+      "latitude": 50.5546,
+      "longitude": 6.2443
+    },
+    {
+      "code": "MOS",
+      "name": "Neckar-Odenwald-Kreis (Mosbach)",
+      "licenseExample": "MOS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Neckar-Odenwald-Kreis",
+      "funFact": "Mosbach bietet das weltweit größte Experimentiermuseum für Kälte, das Kälte-Kolleg.",
+      "population": 141785,
+      "latitude": 49.3566,
+      "longitude": 9.1513
+    },
+    {
+      "code": "MQ",
+      "name": "Merseburg-Querfurt",
+      "licenseExample": "MQ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Merseburg-Querfurt",
+      "funFact": "Merseburg ist für seinen über 1.000-jährigen Kaiserdom und die Merseburger Zaubersprüche bekannt.",
+      "population": 97554,
+      "latitude": 51.3552,
+      "longitude": 11.9925
+    },
+    {
+      "code": "MR",
+      "name": "Marburg-Biedenkopf",
+      "licenseExample": "MR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Marburg-Biedenkopf",
+      "funFact": "Marburg ist hessische Universitätsstadt und zählt fast ein Drittel Studierende an der Gesamtbevölkerung.",
+      "population": 245014,
+      "latitude": 50.8019,
+      "longitude": 8.7665
+    },
+    {
+      "code": "MS",
+      "name": "Münster",
+      "licenseExample": "MS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Münster",
+      "funFact": "Fahrradhauptstadt Deutschlands und Verhandlungsort des Westfälischen Friedens (1648).",
+      "population": 323825,
+      "latitude": 51.9624,
+      "longitude": 7.6257
+    },
+    {
+      "code": "MSE",
+      "name": "Mecklenburgische Seenplatte",
+      "licenseExample": "MSE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Mecklenburgische_Seenplatte",
+      "funFact": "Das größte zusammenhängende Seengebiet Deutschlands – Paradies für Wassersportfans.",
+      "population": 254174,
+      "latitude": 53.5137,
+      "longitude": 13.2567
+    },
+    {
+      "code": "MSH",
+      "name": "Landkreis Mansfeld-Südharz",
+      "licenseExample": "MSH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Mansfeld-Südharz",
+      "funFact": "Hier wurde Martin Luther geboren; Mansfelder Kupferbergbau war jahrhundertelang bedeutend.",
+      "population": 122347,
+      "latitude": 51.5058,
+      "longitude": 11.4316
+    },
+    {
+      "code": "MSP",
+      "name": "Landkreis Main-Spessart",
+      "licenseExample": "MSP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Main-Spessart",
+      "funFact": "Der Spessart ist für seine Sagen um Räuber und verwunschene Wälder berühmt.",
+      "population": 126945,
+      "latitude": 49.9783,
+      "longitude": 9.6041
+    },
+    {
+      "code": "MST",
+      "name": "Neustrelitz",
+      "licenseExample": "MST – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Neustrelitz",
+      "funFact": "Neustrelitz ist für sein klassizistisches Stadtzentrum und als Tor zur Mecklenburgischen Seenplatte bekannt.",
+      "population": 20634,
+      "latitude": 53.3604,
+      "longitude": 13.0739
+    },
+    {
+      "code": "MTK",
+      "name": "Main-Taunus-Kreis",
+      "licenseExample": "MTK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Main-Taunus-Kreis",
+      "funFact": "Dieser hessische Kreis ist wirtschaftsstarke Pendlerregion rund um Frankfurt.",
+      "population": 242872,
+      "latitude": 50.143,
+      "longitude": 8.4441
+    },
+    {
+      "code": "MTL",
+      "name": "Muldental",
+      "licenseExample": "MTL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Muldental",
+      "funFact": "Das Muldental ist bekannt für seine Schlösser, Burgen und historischen Mühlen entlang der Mulde.",
+      "population": 139375,
+      "latitude": 51.2833,
+      "longitude": 12.6833
+    },
+    {
+      "code": "MÜ",
+      "name": "Landkreis Mühldorf am Inn",
+      "licenseExample": "MÜ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Mühldorf_am_Inn",
+      "funFact": "Mühldorf zählt zu den bayerischen Innstädten mit markantem historischen Stadtplatz.",
+      "population": 120341,
+      "latitude": 48.2471,
+      "longitude": 12.5212
+    },
+    {
+      "code": "MÜR",
+      "name": "Landkreis Mecklenburgische Seenplatte (Malchin, Waren)",
+      "licenseExample": "MÜR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Mecklenburgische_Seenplatte",
+      "funFact": "Im Landkreis liegt Deutschlands größte zusammenhängende Seenplatte mit der Müritz als größtem See.",
+      "population": 254174,
+      "latitude": 53.3905,
+      "longitude": 12.7422
+    },
+    {
+      "code": "MÜB",
+      "name": "Mühldorf am Inn",
+      "licenseExample": "MÜB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Mühldorf_am_Inn",
+      "funFact": "Die Altstadt am Inn ist wegen ihrer Arkadenhäuser architektonisch sehr reizvoll.",
+      "population": 20432,
+      "latitude": 48.2471,
+      "longitude": 12.5212
+    },
+    {
+      "code": "MÜL",
+      "name": "Mühlhausen/Thüringen",
+      "licenseExample": "MÜL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Mühlhausen/Thüringen",
+      "funFact": "Die Stadt hat eine erhaltene mittelalterliche Stadtmauer und war einst Reichsstadt.",
+      "population": 33980,
+      "latitude": 51.209,
+      "longitude": 10.4507
+    },
+    {
+      "code": "MYK",
+      "name": "Landkreis Mayen-Koblenz",
+      "licenseExample": "MYK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Mayen-Koblenz",
+      "funFact": "Das Vulkanpark-Erlebniszentrum in Mayen-Koblenz erklärt die vulkanische Vergangenheit der Eifel.",
+      "population": 215195,
+      "latitude": 50.3851,
+      "longitude": 7.4747
+    },
+    {
+      "code": "MZG",
+      "name": "Landkreis Merzig-Wadern",
+      "licenseExample": "MZG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Merzig-Wadern",
+      "funFact": "Im Landkreis liegt die bekannte Saarschleife, eine der berühmtesten Flusslandschaften Deutschlands.",
+      "population": 103883,
+      "latitude": 49.4431,
+      "longitude": 6.6301
+    },
+    {
+      "code": "ND",
+      "name": "Landkreis Neuburg-Schrobenhausen",
+      "licenseExample": "ND – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Neuburg-Schrobenhausen",
+      "funFact": "Hier in Neuburg an der Donau fließt die Donau durch einen der ältesten Wasserbaukanäle Europas.",
+      "population": 97298,
+      "latitude": 48.7329,
+      "longitude": 11.2581
+    },
+    {
+      "code": "NDH",
+      "name": "Landkreis Nordhausen",
+      "licenseExample": "NDH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Nordhausen",
+      "funFact": "Nordhausen ist berühmt für Kornbrand und das größte Fachwerkhaus Thüringens.",
+      "population": 84088,
+      "latitude": 51.501,
+      "longitude": 10.7936
+    },
+    {
+      "code": "NE",
+      "name": "Rhein-Kreis Neuss",
+      "licenseExample": "NE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Rhein-Kreis_Neuss",
+      "funFact": "Die Region ist für das Quirinusmünster und ihre römischen Funde in Neuss bekannt.",
+      "population": 455429,
+      "latitude": 51.1987,
+      "longitude": 6.6879
+    },
+    {
+      "code": "NEA",
+      "name": "Landkreis Neustadt an der Aisch-Bad Windsheim",
+      "licenseExample": "NEA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Neustadt_an_der_Aisch-Bad_Windsheim",
+      "funFact": "Bad Windsheim beheimatet das größte Freilandmuseum Bayerns.",
+      "population": 99776,
+      "latitude": 49.5046,
+      "longitude": 10.7119
+    },
+    {
+      "code": "NEB",
+      "name": "Naumburg (Saale)",
+      "licenseExample": "NEB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Naumburg_(Saale)",
+      "funFact": "Der spätromanisch-gotische Dom von Naumburg ist UNESCO-Welterbe.",
+      "population": 32982,
+      "latitude": 51.1501,
+      "longitude": 11.8089
+    },
+    {
+      "code": "NES",
+      "name": "Landkreis Rhön-Grabfeld (ehem. Bad Neustadt an der Saale)",
+      "licenseExample": "NES – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Rhön-Grabfeld",
+      "funFact": "Die Rhön ist Biosphärenreservat und steht für einzigartige Moor- und Kuppenlandschaften.",
+      "population": 80193,
+      "latitude": 50.3207,
+      "longitude": 10.2336
+    },
+    {
+      "code": "NEW",
+      "name": "Landkreis Neustadt an der Waldnaab",
+      "licenseExample": "NEW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Neustadt_an_der_Waldnaab",
+      "funFact": "Das Glaszentrum Neustadt und die Burg Falkenberg prägen die Region.",
+      "population": 94313,
+      "latitude": 49.7315,
+      "longitude": 12.1795
+    },
+    {
+      "code": "NF",
+      "name": "Kreis Nordfriesland",
+      "licenseExample": "NF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Nordfriesland",
+      "funFact": "Nordfriesland umfasst Deutschlands einzige Halligen und das UNESCO-Weltnaturerbe Wattenmeer.",
+      "population": 167257,
+      "latitude": 54.4631,
+      "longitude": 9.0396
+    },
+    {
+      "code": "NI",
+      "name": "Nienburg/Weser",
+      "licenseExample": "NI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Nienburg/Weser",
+      "funFact": "Die Nienburger Spargelfeste sind landesweit bekannt.",
+      "population": 120273,
+      "latitude": 52.6333,
+      "longitude": 9.2167
+    },
+    {
+      "code": "NK",
+      "name": "Neunkirchen (Saar)",
+      "licenseExample": "NK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Neunkirchen_(Saar)",
+      "funFact": "Stahlindustrie prägte die Stadt, heute ist Neunkirchen für Parks und das Musicaltheater bekannt.",
+      "population": 46946,
+      "latitude": 49.3443,
+      "longitude": 7.1797
+    },
+    {
+      "code": "NL",
+      "name": "Neuleiningen",
+      "licenseExample": "NL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Neuleiningen",
+      "funFact": "Die Burgruine Neuleiningen bietet Panoramablicke über die Pfalz und Rheinebene.",
+      "population": 871,
+      "latitude": 49.5425,
+      "longitude": 8.1346
+    },
+    {
+      "code": "NOH",
+      "name": "Landkreis Grafschaft Bentheim",
+      "licenseExample": "NOH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Grafschaft_Bentheim",
+      "funFact": "Nordhorn ist eine traditionelle Textilstadt und verfügt über ein großes innerstädtisches Wasserlabyrinth.",
+      "population": 137129,
+      "latitude": 52.432,
+      "longitude": 7.0656
+    },
+    {
+      "code": "NOL",
+      "name": "Landkreis Görlitz (früher Niederschlesischer Oberlausitzkreis)",
+      "licenseExample": "NOL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Görlitz",
+      "funFact": "Die Region umfasst Teile der Oberlausitz — geprägt von Sorbenkultur und einzigartigen Schrotholzhäusern.",
+      "population": 247306,
+      "latitude": 51.1621,
+      "longitude": 14.9691
+    },
+    {
+      "code": "NOM",
+      "name": "Landkreis Northeim",
+      "licenseExample": "NOM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Northeim",
+      "funFact": "Die Fachwerkstadt Northeim liegt direkt am Weserbergland und ist für Musikfestivals bekannt.",
+      "population": 132661,
+      "latitude": 51.7079,
+      "longitude": 9.9989
+    },
+    {
+      "code": "NOR",
+      "name": "Norden",
+      "licenseExample": "NOR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Norden_(Ostfriesland)",
+      "funFact": "Norden ist Deutschlands nordwestlichste Stadt auf dem Festland und Tor zu den Ostfriesischen Inseln.",
+      "population": 25401,
+      "latitude": 53.5992,
+      "longitude": 7.205
+    },
+    {
+      "code": "NP",
+      "name": "Neuruppin",
+      "licenseExample": "NP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Neuruppin",
+      "funFact": "Geburtsstadt von Theodor Fontane, bekannt für klassizistische Bauten und Ruppiner See.",
+      "population": 31903,
+      "latitude": 52.9255,
+      "longitude": 12.8067
+    },
+    {
+      "code": "NR",
+      "name": "Landkreis Neuwied",
+      "licenseExample": "NR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Neuwied",
+      "funFact": "Neuwied ist bekannt für das monumentale Schloss Engers und den Geysir Andernach.",
+      "population": 184903,
+      "latitude": 50.4349,
+      "longitude": 7.4709
+    },
+    {
+      "code": "NRW",
+      "name": "Nordrhein-Westfalen (historisch auf DDR-Schildern in Brandenburg vergeben)",
+      "licenseExample": "NRW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Nordrhein-Westfalen",
+      "funFact": "Das Kürzel NRW wurde in den 1990ern auf speziellen Exportkennzeichen für Westdeutsche in Brandenburg verwendet.",
+      "population": 17932651,
+      "latitude": 51.4332,
+      "longitude": 7.6616
+    },
+    {
+      "code": "NU",
+      "name": "Neu-Ulm",
+      "licenseExample": "NU – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Neu-Ulm",
+      "funFact": "Im Landkreis steht das Vöhlinschloss Illertissen – Renaissancezentrum und Museum.",
+      "population": 182378,
+      "latitude": 48.3937,
+      "longitude": 10.0027
+    },
+    {
+      "code": "NVP",
+      "name": "Nordvorpommern",
+      "licenseExample": "NVP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Nordvorpommern",
+      "funFact": "Historisches Kürzel für den inzwischen fusionierten Landkreis Vorpommern-Rügen, mit berühmter Darß-Zingst-Lagune.",
+      "population": 224338,
+      "latitude": 54.3044,
+      "longitude": 12.7312
+    },
+    {
+      "code": "NW",
+      "name": "Neustadt an der Weinstraße",
+      "licenseExample": "NW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Neustadt_an_der_Weinstraße",
+      "funFact": "Herz der Deutschen Weinstraße, bekannt für ihren historischen Marktplatz und Weinfeste.",
+      "population": 53939,
+      "latitude": 49.3506,
+      "longitude": 8.1376
+    },
+    {
+      "code": "NWM",
+      "name": "Nordwestmecklenburg",
+      "licenseExample": "NWM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Nordwestmecklenburg",
+      "funFact": "Die mecklenburgische Ostseeküste um Boltenhagen liegt in diesem Kreis.",
+      "population": 157337,
+      "latitude": 53.8737,
+      "longitude": 11.0268
+    },
+    {
+      "code": "NY",
+      "name": "Niesky",
+      "licenseExample": "NY – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Niesky",
+      "funFact": "Die Holzarchitektur Nieskys ist deutschlandweit einzigartig, gegründet von Herrnhutern.",
+      "population": 9731,
+      "latitude": 51.2936,
+      "longitude": 14.8255
+    },
+    {
+      "code": "OAL",
+      "name": "Landkreis Ostallgäu",
+      "licenseExample": "OAL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Ostallgäu",
+      "funFact": "Heimat der berühmten Königsschlösser Neuschwanstein und Hohenschwangau, umgeben von Alpenpanorama.",
+      "population": 145984,
+      "latitude": 47.5747,
+      "longitude": 10.6639
+    },
+    {
+      "code": "OB",
+      "name": "Oberhausen",
+      "licenseExample": "OB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Oberhausen",
+      "funFact": "Die Stadt beherbergt das größte Einkaufszentrum Europas, das CentrO, und das bekannte Gasometer-Museum.",
+      "population": 211866,
+      "latitude": 51.4964,
+      "longitude": 6.8638
+    },
+    {
+      "code": "OG",
+      "name": "Ortenaukreis (Offenburg)",
+      "licenseExample": "OG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Ortenaukreis",
+      "funFact": "Die Ortenau ist Weinanbaugebiet und Heimat des Schwarzwaldklassikers Schwarzwälder Kirschtorte.",
+      "population": 427899,
+      "latitude": 48.4738,
+      "longitude": 7.9441
+    },
+    {
+      "code": "OH",
+      "name": "Kreis Ostholstein",
+      "licenseExample": "OH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Ostholstein",
+      "funFact": "Ostholstein erstreckt sich entlang der Lübecker Bucht und umfasst die Trauminsel Fehmarn.",
+      "population": 199274,
+      "latitude": 54.0882,
+      "longitude": 10.8107
+    },
+    {
+      "code": "OHA",
+      "name": "Landkreis Osterode am Harz",
+      "licenseExample": "OHA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Osterode_am_Harz",
+      "funFact": "Historische Bergbauorte und der traditionsreiche Harzer Hexenstieg prägen die Region.",
+      "population": 74072,
+      "latitude": 51.7291,
+      "longitude": 10.2557
+    },
+    {
+      "code": "OHV",
+      "name": "Landkreis Oberhavel",
+      "licenseExample": "OHV – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Oberhavel",
+      "funFact": "Brandenburgs östlichster Punkt und Standort von Bauwerken der Preußischen Schlösserstiftung.",
+      "population": 223982,
+      "latitude": 52.7402,
+      "longitude": 13.1919
+    },
+    {
+      "code": "OHZ",
+      "name": "Landkreis Osterholz",
+      "licenseExample": "OHZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Osterholz",
+      "funFact": "Osterholz-Scharmbeck ist für die Museums-Moorkate und das Künstlerdorf Worpswede berühmt.",
+      "population": 115636,
+      "latitude": 53.2166,
+      "longitude": 8.803
+    },
+    {
+      "code": "OL",
+      "name": "Oldenburg (Oldb) und Landkreis Oldenburg",
+      "licenseExample": "OL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Oldenburg_(Oldb)",
+      "funFact": "Oldenburg gewann 2004 den Titel ‚Stadt der Wissenschaft‘ und glänzt mit lebendiger Kunstszene.",
+      "population": 170731,
+      "latitude": 53.1435,
+      "longitude": 8.2146
+    },
+    {
+      "code": "OPR",
+      "name": "Landkreis Ostprignitz-Ruppin",
+      "licenseExample": "OPR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Ostprignitz-Ruppin",
+      "funFact": "Hier liegt das Rheinsberger Schloss und das Ruppiner Seengebiet — Inspirationsquelle für Theodor Fontane.",
+      "population": 99380,
+      "latitude": 53.1807,
+      "longitude": 12.4822
+    },
+    {
+      "code": "OS",
+      "name": "Stadt und Landkreis Osnabrück",
+      "licenseExample": "OS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Osnabrück",
+      "funFact": "Osnabrück ist Friedensstadt mit Verhandlungsort des Westfälischen Friedens und Wiege der deutschen Fahrradindustrie.",
+      "population": 367817,
+      "latitude": 52.2799,
+      "longitude": 8.0472
+    },
+    {
+      "code": "OSL",
+      "name": "Landkreis Oberspreewald-Lausitz",
+      "licenseExample": "OSL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Oberspreewald-Lausitz",
+      "funFact": "Das Gebiet liegt im Herzen des Lausitzer Seenlands mit zahlreichen gefluteten Tagebauen.",
+      "population": 105447,
+      "latitude": 51.4833,
+      "longitude": 14.0167
+    },
+    {
+      "code": "OVI",
+      "name": "Oberviechtach",
+      "licenseExample": "OVI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Oberviechtach",
+      "funFact": "Geburtsort des Abenteurers und Gelehrten Johann Andreas Eisenbarth.",
+      "population": 4966,
+      "latitude": 49.4572,
+      "longitude": 12.4123
+    },
+    {
+      "code": "P",
+      "name": "Potsdam",
+      "licenseExample": "P – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Potsdam",
+      "funFact": "Potsdam ist bekannt für das UNESCO-Welterbe Sanssouci und seine prachtvollen Parklandschaften.",
+      "population": 183154,
+      "latitude": 52.3906,
+      "longitude": 13.0645
+    },
+    {
+      "code": "PA",
+      "name": "Landkreis Passau",
+      "licenseExample": "PA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Passau",
+      "funFact": "Passau wird als Drei-Flüsse-Stadt bezeichnet – Donau, Inn und Ilz treffen hier zusammen.",
+      "population": 196110,
+      "latitude": 48.5768,
+      "longitude": 13.4648
+    },
+    {
+      "code": "PAF",
+      "name": "Landkreis Pfaffenhofen an der Ilm",
+      "licenseExample": "PAF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Pfaffenhofen_an_der_Ilm",
+      "funFact": "Die Region ist das Herz des größten Hopfenanbaugebiets der Welt – der Hallertau.",
+      "population": 133237,
+      "latitude": 48.5297,
+      "longitude": 11.498
+    },
+    {
+      "code": "PAN",
+      "name": "Landkreis Rottal-Inn (Pfarrkirchen)",
+      "licenseExample": "PAN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Rottal-Inn",
+      "funFact": "Pfarrkirchen ist für sein Trabrennen und die Brunnenstadttradition bekannt.",
+      "population": 121460,
+      "latitude": 48.4368,
+      "longitude": 12.9396
+    },
+    {
+      "code": "PB",
+      "name": "Paderborn",
+      "licenseExample": "PB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Paderborn",
+      "funFact": "Paderborn gilt als Ursprung des Quellflusses Pader und sticht mit der höchsten Kirchen-Dichte in Deutschland hervor.",
+      "population": 307074,
+      "latitude": 51.715,
+      "longitude": 8.7521
+    },
+    {
+      "code": "PE",
+      "name": "Landkreis Peine",
+      "licenseExample": "PE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Peine",
+      "funFact": "Die Region ist bekannt für ihre Stahlindustrie und die Peiner Eule als Wahrzeichen.",
+      "population": 137972,
+      "latitude": 52.3209,
+      "longitude": 10.2292
+    },
+    {
+      "code": "PER",
+      "name": "Perleberg",
+      "licenseExample": "PER – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Perleberg",
+      "funFact": "Perleberg ist ehemalige Hansestadt mit einer malerischen Altstadtinsel.",
+      "population": 12166,
+      "latitude": 53.0728,
+      "longitude": 11.8604
+    },
+    {
+      "code": "PF",
+      "name": "Enzkreis und Stadt Pforzheim",
+      "licenseExample": "PF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Pforzheim",
+      "funFact": "Pforzheim ist als ‚Goldstadt‘ weltberühmt für Schmuck- und Uhrenindustrie.",
+      "population": 125678,
+      "latitude": 48.8941,
+      "longitude": 8.7055
+    },
+    {
+      "code": "PI",
+      "name": "Kreis Pinneberg",
+      "licenseExample": "PI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Pinneberg",
+      "funFact": "Pinneberg ist flächenmäßig der kleinste Kreis Schleswig-Holsteins mit dem größten Baumschulgebiet Europas.",
+      "population": 322544,
+      "latitude": 53.6629,
+      "longitude": 9.8006
+    },
+    {
+      "code": "PL",
+      "name": "Plauen",
+      "licenseExample": "PL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Plauen",
+      "funFact": "Plauen ist das Zentrum der berühmten Plauener Spitze und Symbolstadt der Wende 1989.",
+      "population": 63374,
+      "latitude": 50.4972,
+      "longitude": 12.137
+    },
+    {
+      "code": "PLÖ",
+      "name": "Kreis Plön",
+      "licenseExample": "PLÖ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Plön",
+      "funFact": "Im Kreis gibt es über 80 Seen, darunter den Großen Plöner See, den größten in Schleswig-Holstein.",
+      "population": 129995,
+      "latitude": 54.1624,
+      "longitude": 10.4252
+    },
+    {
+      "code": "PM",
+      "name": "Landkreis Potsdam-Mittelmark",
+      "licenseExample": "PM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Potsdam-Mittelmark",
+      "funFact": "Berliner Umland, Naturpark Hoher Fläming und Deutschlands größtes Spargelfest in Beelitz – alles im Landkreis PM.",
+      "population": 224427,
+      "latitude": 52.2251,
+      "longitude": 12.8699
+    },
+    {
+      "code": "PR",
+      "name": "Landkreis Prignitz",
+      "licenseExample": "PR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Prignitz",
+      "funFact": "Die Prignitz ist bekannt für ihren Elberadweg und alte Backsteinkirchen in idyllischer Landschaft.",
+      "population": 73559,
+      "latitude": 53.1339,
+      "longitude": 11.8441
+    },
+    {
+      "code": "PS",
+      "name": "Pirmasens",
+      "licenseExample": "PS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Pirmasens",
+      "funFact": "Einst Zentrum der deutschen Schuhproduktion, heute bekannt für das Dynamikum Science Center.",
+      "population": 40444,
+      "latitude": 49.2015,
+      "longitude": 7.6057
+    },
+    {
+      "code": "PVL",
+      "name": "Landkreis Ludwigslust (Parchim, Ludwigslust-Parchim)",
+      "licenseExample": "PVL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Ludwigslust",
+      "funFact": "Die Barockstadt Ludwigslust wird das 'Versailles des Nordens' genannt.",
+      "population": 207304,
+      "latitude": 53.3268,
+      "longitude": 11.4972
+    },
+    {
+      "code": "PÜ",
+      "name": "Landkreis Bad Pyrmont",
+      "licenseExample": "PÜ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Bad_Pyrmont",
+      "funFact": "Bad Pyrmont ist traditionsreiches Heilbad mit barocker Kuranlage und Palmengarten.",
+      "population": 18686,
+      "latitude": 51.9851,
+      "longitude": 9.2463
+    },
+    {
+      "code": "QLB",
+      "name": "Quedlinburg",
+      "licenseExample": "QLB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Quedlinburg",
+      "funFact": "Die Altstadt von Quedlinburg ist als Fachwerk-UNESCO-Weltkulturerbe international bekannt.",
+      "population": 22202,
+      "latitude": 51.7862,
+      "longitude": 11.1472
+    },
+    {
+      "code": "R",
+      "name": "Regensburg",
+      "licenseExample": "R – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Regensburg",
+      "funFact": "Regensburg ist die besterhaltene mittelalterliche Großstadt Deutschlands, berühmt für die Steinerne Brücke.",
+      "population": 155317,
+      "latitude": 49.0134,
+      "longitude": 12.1016
+    },
+    {
+      "code": "RD",
+      "name": "Kreis Rendsburg-Eckernförde",
+      "licenseExample": "RD – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Rendsburg-Eckernförde",
+      "funFact": "Der Nord-Ostsee-Kanal, meistbefahrene künstliche Wasserstraße der Welt, durchzieht den Kreis.",
+      "population": 278369,
+      "latitude": 54.3019,
+      "longitude": 9.6653
+    },
+    {
+      "code": "RE",
+      "name": "Kreis Recklinghausen",
+      "licenseExample": "RE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Recklinghausen",
+      "funFact": "Recklinghausen beherbergt die Ruhrfestspiele – eines der ältesten Theaterfestivals Europas.",
+      "population": 611196,
+      "latitude": 51.6141,
+      "longitude": 7.1977
+    },
+    {
+      "code": "REG",
+      "name": "Landkreis Regen",
+      "licenseExample": "REG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Regen",
+      "funFact": "Der Bayerische Wald und das Glaszentrum Zwiesel prägen die Region Regen.",
+      "population": 77127,
+      "latitude": 48.9713,
+      "longitude": 13.1295
+    },
+    {
+      "code": "RG",
+      "name": "Landkreis Meißen (ehem. Riesa-Großenhain)",
+      "licenseExample": "RG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Meißen",
+      "funFact": "In der Region befindet sich das bekannte Elbdorf Diesbar-Seußlitz, Zentrum für Elbtalwein.",
+      "population": 237219,
+      "latitude": 51.3081,
+      "longitude": 13.3012
+    },
+    {
+      "code": "RH",
+      "name": "Landkreis Roth",
+      "licenseExample": "RH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Roth",
+      "funFact": "Jährlich Austragungsort des berühmten Triathlons Challenge Roth und von fränkischer Seenlandschaft geprägt.",
+      "population": 128324,
+      "latitude": 49.2462,
+      "longitude": 11.1067
+    },
+    {
+      "code": "RI",
+      "name": "Landkreis Schaumburg (Rinteln)",
+      "licenseExample": "RI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Schaumburg",
+      "funFact": "Rinteln liegt an der Weser und beeindruckt durch ihre Weserrenaissance-Architektur.",
+      "population": 157715,
+      "latitude": 52.1859,
+      "longitude": 9.0816
+    },
+    {
+      "code": "RO",
+      "name": "Landkreis Rosenheim",
+      "licenseExample": "RO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Rosenheim",
+      "funFact": "Die Region ist für ihre vielen Seen und das größte bayerische Volksfest außerhalb Münchens, das Herbstfest Rosenheim, bekannt.",
+      "population": 267306,
+      "latitude": 47.8571,
+      "longitude": 12.1325
+    },
+    {
+      "code": "ROW",
+      "name": "Landkreis Rotenburg (Wümme)",
+      "licenseExample": "ROW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Rotenburg_(Wümme)",
+      "funFact": "Die Oste-Wörpe-Niederung bietet seltene Vogelbeobachtungsmöglichkeiten und idyllische Radwege.",
+      "population": 163940,
+      "latitude": 53.1077,
+      "longitude": 9.4097
+    },
+    {
+      "code": "RS",
+      "name": "Remscheid",
+      "licenseExample": "RS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Remscheid",
+      "funFact": "Remscheid ist traditionsreicher Standort für Werkzeugindustrie und Ausgangspunkt der Müngstener Brücke.",
+      "population": 112684,
+      "latitude": 51.1787,
+      "longitude": 7.1925
+    },
+    {
+      "code": "RT",
+      "name": "Landkreis Reutlingen",
+      "licenseExample": "RT – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Reutlingen",
+      "funFact": "Die Achalm ist das Wahrzeichen der Stadt und die Schwäbische Alb hier UNESCO-Biosphärengebiet.",
+      "population": 289482,
+      "latitude": 48.4914,
+      "longitude": 9.2043
+    },
+    {
+      "code": "RÜD",
+      "name": "Rheingau-Taunus-Kreis (Rüdesheim am Rhein)",
+      "licenseExample": "RÜD – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Rheingau-Taunus-Kreis",
+      "funFact": "Rüdesheim ist berühmt für die Drosselgasse und als Tor zum Weltkulturerbe Oberes Mittelrheintal.",
+      "population": 190120,
+      "latitude": 49.9811,
+      "longitude": 7.9275
+    },
+    {
+      "code": "RÜG",
+      "name": "Landkreis Vorpommern-Rügen (ehem. Rügen)",
+      "licenseExample": "RÜG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Vorpommern-Rügen",
+      "funFact": "Die Kreideküste auf der Insel Rügen gehört zu den bekanntesten Naturwundern Deutschlands.",
+      "population": 218711,
+      "latitude": 54.4247,
+      "longitude": 13.566
+    },
+    {
+      "code": "RV",
+      "name": "Landkreis Ravensburg",
+      "licenseExample": "RV – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Ravensburg",
+      "funFact": "Die Stadt Ravensburg ist weltweit für ihre Spielefabrik und den mittelalterlichen Blaserturm bekannt.",
+      "population": 288773,
+      "latitude": 47.7816,
+      "longitude": 9.6108
+    },
+    {
+      "code": "RW",
+      "name": "Landkreis Rottweil",
+      "licenseExample": "RW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Rottweil",
+      "funFact": "Rottweil ist Namensgeber und Ursprungsort der weltbekannten Hunderasse.",
+      "population": 141641,
+      "latitude": 48.167,
+      "longitude": 8.6277
+    },
+    {
+      "code": "RZ",
+      "name": "Kreis Herzogtum Lauenburg (Ratzeburg)",
+      "licenseExample": "RZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Herzogtum_Lauenburg",
+      "funFact": "Der Naturpark Lauenburgische Seen und das UNESCO-Weltkulturerbe Möllner Till Eulenspiegel-Mythos machen die Region besonders.",
+      "population": 200927,
+      "latitude": 53.7009,
+      "longitude": 10.7652
+    },
+    {
+      "code": "S",
+      "name": "Stuttgart",
+      "licenseExample": "S – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Stuttgart",
+      "funFact": "Stuttgart ist Heimat der Automobilmarken Mercedes-Benz und Porsche sowie traditionsreicher Weinlagen.",
+      "population": 635911,
+      "latitude": 48.7758,
+      "longitude": 9.1829
+    },
+    {
+      "code": "SAD",
+      "name": "Landkreis Schwandorf",
+      "licenseExample": "SAD – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Schwandorf",
+      "funFact": "Die Gegend ist für ihre Eisenbahngeschichte und das Oberpfälzer Seenland bekannt.",
+      "population": 148792,
+      "latitude": 49.3307,
+      "longitude": 12.1109
+    },
+    {
+      "code": "SAW",
+      "name": "Altmarkkreis Salzwedel",
+      "licenseExample": "SAW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Altmarkkreis_Salzwedel",
+      "funFact": "Salzwedel ist berühmt für Baumkuchen und eine mittelalterliche Altstadt.",
+      "population": 82209,
+      "latitude": 52.8536,
+      "longitude": 11.1608
+    },
+    {
+      "code": "SB",
+      "name": "Saarbrücken",
+      "licenseExample": "SB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Saarbrücken",
+      "funFact": "Die Stadt ist Hauptstadt des Saarlandes und bekannt für ihre barocke Ludwigskirche.",
+      "population": 179634,
+      "latitude": 49.2402,
+      "longitude": 6.9969
+    },
+    {
+      "code": "SC",
+      "name": "Schwabach",
+      "licenseExample": "SC – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Schwabach",
+      "funFact": "Berühmt für Blattgold-Handwerk und kunstvolle Fachwerkhäuser.",
+      "population": 41000,
+      "latitude": 49.3306,
+      "longitude": 11.0186
+    },
+    {
+      "code": "SCZ",
+      "name": "Saale-Orla-Kreis (Schleiz)",
+      "licenseExample": "SCZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Saale-Orla-Kreis",
+      "funFact": "Die Gegend ist für das Schleizer Dreieck, Deutschlands älteste Naturrennstrecke, bekannt.",
+      "population": 81303,
+      "latitude": 50.578,
+      "longitude": 11.8118
+    },
+    {
+      "code": "SDH",
+      "name": "Sondershausen",
+      "licenseExample": "SDH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Sondershausen",
+      "funFact": "Das Sondershäuser Schloss und das Musikfestival sind kulturelle Highlights der Region.",
+      "population": 20912,
+      "latitude": 51.3699,
+      "longitude": 10.8683
+    },
+    {
+      "code": "SDL",
+      "name": "Landkreis Stendal",
+      "licenseExample": "SDL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Stendal",
+      "funFact": "Stendal liegt an der 'Straße der Romanik' und beherbergt einen bedeutenden Dom.",
+      "population": 109734,
+      "latitude": 52.6048,
+      "longitude": 11.8519
+    },
+    {
+      "code": "SE",
+      "name": "Kreis Segeberg",
+      "licenseExample": "SE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Segeberg",
+      "funFact": "Die Karl-May-Spiele in Bad Segeberg locken jedes Jahr hunderttausende Abenteuerfans an.",
+      "population": 281058,
+      "latitude": 53.9413,
+      "longitude": 10.3016
+    },
+    {
+      "code": "SEE",
+      "name": "Seehausen (Altmark)",
+      "licenseExample": "SEE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Seehausen_(Altmark)",
+      "funFact": "Bekannt für mittelalterliche Stadtanlagen und die romanische Feldsteinkirche.",
+      "population": 3695,
+      "latitude": 52.8926,
+      "longitude": 11.7478
+    },
+    {
+      "code": "SF",
+      "name": "Senftenberg",
+      "licenseExample": "SF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Senftenberg",
+      "funFact": "Senftenberg liegt im Lausitzer Seenland, Europas größtem künstlichem Seengebiet.",
+      "population": 23329,
+      "latitude": 51.5071,
+      "longitude": 14.0095
+    },
+    {
+      "code": "SG",
+      "name": "Solingen",
+      "licenseExample": "SG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Solingen",
+      "funFact": "Solingen heißt die 'Klingenstadt' – weltbekannt für ihre Schneidwarenindustrie.",
+      "population": 161366,
+      "latitude": 51.1652,
+      "longitude": 7.0671
+    },
+    {
+      "code": "SHG",
+      "name": "Landkreis Schaumburg",
+      "licenseExample": "SHG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Schaumburg",
+      "funFact": "Das Bückeburger Schloss ist Wahrzeichen der Region und Residenz des Fürstenhauses Schaumburg-Lippe.",
+      "population": 157715,
+      "latitude": 52.2763,
+      "longitude": 9.0828
+    },
+    {
+      "code": "SHK",
+      "name": "Saale-Holzland-Kreis",
+      "licenseExample": "SHK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Saale-Holzland-Kreis",
+      "funFact": "Saale-Holzland ist für seine vielen Burgen und den 'Thüringer Kräutergarten' bekannt.",
+      "population": 82652,
+      "latitude": 50.928,
+      "longitude": 11.7441
+    },
+    {
+      "code": "SHL",
+      "name": "Suhl",
+      "licenseExample": "SHL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Suhl",
+      "funFact": "Suhl war ein Zentrum des deutschen Büchsenmacherhandwerks im Thüringer Wald.",
+      "population": 34678,
+      "latitude": 50.6099,
+      "longitude": 10.7039
+    },
+    {
+      "code": "SI",
+      "name": "Kreis Siegen-Wittgenstein",
+      "licenseExample": "SI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Siegen-Wittgenstein",
+      "funFact": "Das Siegerland ist bekannt für Fachwerkdörfer, Wintersport und die Wiege von Peter Paul Rubens.",
+      "population": 275120,
+      "latitude": 50.8771,
+      "longitude": 8.0248
+    },
+    {
+      "code": "SIG",
+      "name": "Landkreis Sigmaringen",
+      "licenseExample": "SIG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Sigmaringen",
+      "funFact": "Das Hohenzollernschloss Sigmaringen ist Wahrzeichen der Region und Stammsitz des Fürstenhauses.",
+      "population": 131260,
+      "latitude": 48.0883,
+      "longitude": 9.2202
+    },
+    {
+      "code": "SIM",
+      "name": "Rhein-Hunsrück-Kreis (Simmern)",
+      "licenseExample": "SIM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Rhein-Hunsrück-Kreis",
+      "funFact": "In Simmern liegt die längste Hängeseilbrücke Deutschlands (Geierlay).",
+      "population": 102973,
+      "latitude": 49.9805,
+      "longitude": 7.5224
+    },
+    {
+      "code": "SK",
+      "name": "Saalekreis",
+      "licenseExample": "SK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Saalekreis",
+      "funFact": "Saalekreis ist ein bekanntes Weinanbaugebiet an der Saale-Unstrut-Region.",
+      "population": 184518,
+      "latitude": 51.4583,
+      "longitude": 11.8191
+    },
+    {
+      "code": "SL",
+      "name": "Schleswig-Flensburg",
+      "licenseExample": "SL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Schleswig-Flensburg",
+      "funFact": "Der Kreis ist geprägt von Angelner Hügellandschaft, Wikingermuseum Haithabu (UNESCO) und Ostseeküste.",
+      "population": 202838,
+      "latitude": 54.569,
+      "longitude": 9.4842
+    },
+    {
+      "code": "SLE",
+      "name": "Schleiden",
+      "licenseExample": "SLE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Schleiden",
+      "funFact": "Schleiden ist Sitz des Nationalparks Eifel.",
+      "population": 12871,
+      "latitude": 50.5298,
+      "longitude": 6.4658
+    },
+    {
+      "code": "SLF",
+      "name": "Landkreis Saalfeld-Rudolstadt",
+      "licenseExample": "SLF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Saalfeld-Rudolstadt",
+      "funFact": "Die legendäre Burg Greifenstein im Schwarzatal zog Goethe und Schiller an.",
+      "population": 102994,
+      "latitude": 50.6495,
+      "longitude": 11.3641
+    },
+    {
+      "code": "SLS",
+      "name": "Landkreis Saarlouis",
+      "licenseExample": "SLS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Saarlouis",
+      "funFact": "Die Stadt wurde als preußische Festung gegründet und ist heute Zentrum der französischen Saarregion.",
+      "population": 192557,
+      "latitude": 49.3134,
+      "longitude": 6.7519
+    },
+    {
+      "code": "SLÜ",
+      "name": "Schlüchtern",
+      "licenseExample": "SLÜ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Schlüchtern",
+      "funFact": "Schlüchtern ist bekannt für die ehemalige Benediktinerabtei und seine Apfelweintradition.",
+      "population": 15683,
+      "latitude": 50.3494,
+      "longitude": 9.5238
+    },
+    {
+      "code": "SÖM",
+      "name": "Landkreis Sömmerda",
+      "licenseExample": "SÖM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Sömmerda",
+      "funFact": "Der Landkreis ist bekannt für seine Rolle beim Bau des ersten modernen Taschenrechners.",
+      "population": 67206,
+      "latitude": 51.1589,
+      "longitude": 11.1179
+    },
+    {
+      "code": "SO",
+      "name": "Kreis Soest",
+      "licenseExample": "SO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Soest",
+      "funFact": "Soest ist eine der ältesten Städte Westfalens, berühmt für ihre grüne Soester Börde.",
+      "population": 303331,
+      "latitude": 51.5741,
+      "longitude": 8.1062
+    },
+    {
+      "code": "SON",
+      "name": "Landkreis Sonneberg",
+      "licenseExample": "SON – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Sonneberg",
+      "funFact": "Bekannt als Traditionszentrum für Spielzeugherstellung und das Deutsche Spielzeugmuseum.",
+      "population": 55586,
+      "latitude": 50.3633,
+      "longitude": 11.172
+    },
+    {
+      "code": "SP",
+      "name": "Speyer",
+      "licenseExample": "SP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Speyer",
+      "funFact": "Speyerer Dom ist UNESCO-Weltkulturerbe und größte erhaltene romanische Kirche Europas.",
+      "population": 50342,
+      "latitude": 49.3175,
+      "longitude": 8.4317
+    },
+    {
+      "code": "SPN",
+      "name": "Landkreis Spree-Neiße",
+      "licenseExample": "SPN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Spree-Neiße",
+      "funFact": "Teil des UNESCO-Biosphärenreservats Spreewald, einzigartiges Labyrinth aus Fließen und Kanälen.",
+      "population": 116974,
+      "latitude": 51.5072,
+      "longitude": 14.6435
+    },
+    {
+      "code": "SR",
+      "name": "Straubing",
+      "licenseExample": "SR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Straubing",
+      "funFact": "Die Region ist bekannt für das Gäubodenvolksfest, eines der größten Volksfeste Bayerns.",
+      "population": 48376,
+      "latitude": 48.8804,
+      "longitude": 12.5731
+    },
+    {
+      "code": "SRB",
+      "name": "Saarburg",
+      "licenseExample": "SRB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Saarburg",
+      "funFact": "Der Wasserfall mitten in der Altstadt gilt als Wahrzeichen; Saarburg ist auch Winzerstadt.",
+      "population": 7022,
+      "latitude": 49.6071,
+      "longitude": 6.5485
+    },
+    {
+      "code": "SRO",
+      "name": "Stadtroda",
+      "licenseExample": "SRO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Stadtroda",
+      "funFact": "Stadtroda ist die Heimatstadt des berühmten Psychiatriepioniers Johann Christian Reil.",
+      "population": 5984,
+      "latitude": 50.8498,
+      "longitude": 11.7258
+    },
+    {
+      "code": "ST",
+      "name": "Kreis Steinfurt",
+      "licenseExample": "ST – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Steinfurt",
+      "funFact": "Die Region ist bekannt für ihre Dörfer wie Tecklenburg und das Bockraden-Schloss.",
+      "population": 448095,
+      "latitude": 52.2474,
+      "longitude": 7.6184
+    },
+    {
+      "code": "STA",
+      "name": "Landkreis Starnberg",
+      "licenseExample": "STA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Starnberg",
+      "funFact": "Fünfseenland, Promistandorte und der Starnberger See machen die Region berühmt.",
+      "population": 137392,
+      "latitude": 48.0014,
+      "longitude": 11.3403
+    },
+    {
+      "code": "STB",
+      "name": "Stendal (ehemaliger Landkreis Stendal-Bismark)",
+      "licenseExample": "STB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Stendal",
+      "funFact": "Bismark ist für seine märkische Romanik und prächtigen Backsteinbauten bekannt.",
+      "population": 109734,
+      "latitude": 52.6048,
+      "longitude": 11.8519
+    },
+    {
+      "code": "STD",
+      "name": "Landkreis Stade",
+      "licenseExample": "STD – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Stade",
+      "funFact": "Bekannt durch Altes Land, das größte Obstanbaugebiet Nordeuropas, und Fachwerkidylle in Stade.",
+      "population": 205287,
+      "latitude": 53.5999,
+      "longitude": 9.476
+    },
+    {
+      "code": "STE",
+      "name": "Stockach",
+      "licenseExample": "STE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Stockach",
+      "funFact": "Stockach gilt als Tor zum Bodensee und ist Schauplatz kurioser Narrengerichte zur Fasnetszeit.",
+      "population": 17493,
+      "latitude": 47.8515,
+      "longitude": 9.0231
+    },
+    {
+      "code": "STL",
+      "name": "Stollberg/Erzgebirge",
+      "licenseExample": "STL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Stollberg/Erzgeb.",
+      "funFact": "Ehemals Montanstadt mit Bergbaugeschichte, heute Zentrum des Erzgebirges.",
+      "population": 11741,
+      "latitude": 50.7092,
+      "longitude": 12.7855
+    },
+    {
+      "code": "SU",
+      "name": "Rhein-Sieg-Kreis (Siegburg)",
+      "licenseExample": "SU – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Rhein-Sieg-Kreis",
+      "funFact": "Der Rhein-Sieg-Kreis ist der bevölkerungsreichste Landkreis Deutschlands und bekannt für das Siebengebirge.",
+      "population": 601574,
+      "latitude": 50.7979,
+      "longitude": 7.2054
+    },
+    {
+      "code": "SÜW",
+      "name": "Landkreis Südliche Weinstraße",
+      "licenseExample": "SÜW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Südliche_Weinstraße",
+      "funFact": "Hier startet die Deutsche Weinstraße am Deutschen Weintor in Schweigen-Rechtenbach.",
+      "population": 111326,
+      "latitude": 49.2008,
+      "longitude": 8.0977
+    },
+    {
+      "code": "SW",
+      "name": "Landkreis Schweinfurt",
+      "licenseExample": "SW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Schweinfurt",
+      "funFact": "Die Region ist für ihre Weindörfer im Maindreieck und für die Wallfahrtskirche Maria im Weingarten bekannt.",
+      "population": 115989,
+      "latitude": 50.0437,
+      "longitude": 10.2417
+    },
+    {
+      "code": "SZ",
+      "name": "Salzgitter",
+      "licenseExample": "SZ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Salzgitter",
+      "funFact": "Salzgitter zählt zu den jüngsten Großstädten Deutschlands und ist Zentrum der Stahlindustrie.",
+      "population": 104325,
+      "latitude": 52.1508,
+      "longitude": 10.3896
+    },
+    {
+      "code": "TBB",
+      "name": "Main-Tauber-Kreis (Tauberbischofsheim)",
+      "licenseExample": "TBB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Main-Tauber-Kreis",
+      "funFact": "Tauberbischofsheim ist die 'Fechterstadt', international bekannt durch Olympiasieger.",
+      "population": 133008,
+      "latitude": 49.6246,
+      "longitude": 9.6607
+    },
+    {
+      "code": "TDO",
+      "name": "Nordsachsen (Taucha, Delitzsch)",
+      "licenseExample": "TDO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Nordsachsen",
+      "funFact": "Herzstück der Leipziger Tieflandsbucht, wirtschaftlich geprägt durch Landwirtschaft und Industrie.",
+      "population": 197067,
+      "latitude": 51.3834,
+      "longitude": 12.6472
+    },
+    {
+      "code": "TE",
+      "name": "Tecklenburg",
+      "licenseExample": "TE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Tecklenburg",
+      "funFact": "Das Freilichttheater im Burghof zieht jährlich über 100.000 Besucher an.",
+      "population": 9192,
+      "latitude": 52.2222,
+      "longitude": 7.8131
+    },
+    {
+      "code": "TF",
+      "name": "Landkreis Teltow-Fläming",
+      "licenseExample": "TF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Teltow-Fläming",
+      "funFact": "Der Landkreis ist Standort des Rangsdorfer Flugplatzes – berühmter Startplatz des Stauffenberg-Attentats.",
+      "population": 182566,
+      "latitude": 52.2191,
+      "longitude": 13.1457
+    },
+    {
+      "code": "TG",
+      "name": "Torgau",
+      "licenseExample": "TG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Torgau",
+      "funFact": "Torgau war Residenzstadt der sächsischen Kurfürsten und Ort des historischen Treffens zwischen Amerikanern und Sowjets 1945.",
+      "population": 20044,
+      "latitude": 51.5603,
+      "longitude": 13.0006
+    },
+    {
+      "code": "THL",
+      "name": "Thale",
+      "licenseExample": "THL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Thale",
+      "funFact": "Thale ist bekannt für das Bodetal, die Roßtrappe und Sagen um die Hexentanzplätze des Harzes.",
+      "population": 17060,
+      "latitude": 51.747,
+      "longitude": 11.0497
+    },
+    {
+      "code": "TIR",
+      "name": "Landkreis Tirschenreuth",
+      "licenseExample": "TIR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Tirschenreuth",
+      "funFact": "Der Kreis ist Zentrum der traditionellen Teichwirtschaft und 'Land der 1.000 Teiche'.",
+      "population": 72045,
+      "latitude": 49.8765,
+      "longitude": 12.331
+    },
+    {
+      "code": "TO",
+      "name": "Stadt Torgau",
+      "licenseExample": "TO – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Torgau",
+      "funFact": "Torgau besitzt eines der ältesten Renaissance-Schlösser Deutschlands.",
+      "population": 20044,
+      "latitude": 51.5603,
+      "longitude": 13.0006
+    },
+    {
+      "code": "TR",
+      "name": "Trier",
+      "licenseExample": "TR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Trier",
+      "funFact": "Trier ist die älteste Stadt Deutschlands und berühmt für die Römerbauten wie die Porta Nigra (UNESCO-Welterbe).",
+      "population": 111528,
+      "latitude": 49.7499,
+      "longitude": 6.6371
+    },
+    {
+      "code": "TS",
+      "name": "Landkreis Traunstein",
+      "licenseExample": "TS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Traunstein",
+      "funFact": "Der Chiemsee, das bayerische Meer, und die berühmte Fraueninsel liegen hier.",
+      "population": 179551,
+      "latitude": 47.8682,
+      "longitude": 12.6307
+    },
+    {
+      "code": "TÖL",
+      "name": "Landkreis Bad Tölz-Wolfratshausen",
+      "licenseExample": "TÖL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Bad_Tölz-Wolfratshausen",
+      "funFact": "Die Region ist ein Zentrum bayerischer Blasmusik und Heimat des beliebten Leonhardirittts.",
+      "population": 128593,
+      "latitude": 47.7611,
+      "longitude": 11.5589
+    },
+    {
+      "code": "TRG",
+      "name": "Torgelow",
+      "licenseExample": "TRG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Torgelow",
+      "funFact": "Torgelow ist bekannt für die Eisenhütten-Tradition und das Slawendorf als Freilichtmuseum.",
+      "population": 8236,
+      "latitude": 53.6312,
+      "longitude": 13.9971
+    },
+    {
+      "code": "TUT",
+      "name": "Landkreis Tuttlingen",
+      "licenseExample": "TUT – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Tuttlingen",
+      "funFact": "Tuttlingen ist das Zentrum der deutschen Medizintechnik, mehr als die Hälfte der Welt-Chirurgiemechanikinstrumente stammen von hier.",
+      "population": 145887,
+      "latitude": 47.9837,
+      "longitude": 8.8147
+    },
+    {
+      "code": "ÜB",
+      "name": "Überlingen",
+      "licenseExample": "ÜB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Überlingen",
+      "funFact": "Die historische Altstadt und Uferpromenade am Bodensee machen Überlingen zu einem der beliebtesten Kurorte der Region.",
+      "population": 22492,
+      "latitude": 47.7697,
+      "longitude": 9.1668
+    },
+    {
+      "code": "UE",
+      "name": "Landkreis Uelzen",
+      "licenseExample": "UE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Uelzen",
+      "funFact": "Der Hundertwasser-Bahnhof in Uelzen ist ein architektonisches Highlight der Stadt.",
+      "population": 93614,
+      "latitude": 52.9651,
+      "longitude": 10.5615
+    },
+    {
+      "code": "UER",
+      "name": "Uecker-Randow",
+      "licenseExample": "UER – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Uecker-Randow",
+      "funFact": "Deutschlands östlichster Landkreis entstand 1994 – geprägt von Seen, Mooren und Kranichen.",
+      "population": 73330,
+      "latitude": 53.5271,
+      "longitude": 14.0518
+    },
+    {
+      "code": "UL",
+      "name": "Ulm",
+      "licenseExample": "UL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Ulm",
+      "funFact": "Berühmtes gotisches Münster mit dem höchsten Kirchturm der Welt und Geburtsstadt von Albert Einstein.",
+      "population": 128887,
+      "latitude": 48.4011,
+      "longitude": 9.9876
+    },
+    {
+      "code": "UM",
+      "name": "Landkreis Uckermark",
+      "licenseExample": "UM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Uckermark",
+      "funFact": "Mit ausgedehnten Seen und Wiesen gilt die Uckermark als 'Toskana des Nordens'.",
+      "population": 117989,
+      "latitude": 53.2144,
+      "longitude": 13.8606
+    },
+    {
+      "code": "UN",
+      "name": "Kreis Unna",
+      "licenseExample": "UN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Unna",
+      "funFact": "Der Kreis grenzt an das Ruhrgebiet und ist für gut ausgebaute Radwege und Zechenturmdenkmäler bekannt.",
+      "population": 392907,
+      "latitude": 51.5362,
+      "longitude": 7.6903
+    },
+    {
+      "code": "V",
+      "name": "Vogtlandkreis (Plauen)",
+      "licenseExample": "V – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Vogtlandkreis",
+      "funFact": "Das Vogtland ist berühmt für seine Musikinstrumentenbauertradition und die Göltzschtalbrücke, größte Ziegelbrücke der Welt.",
+      "population": 221823,
+      "latitude": 50.4972,
+      "longitude": 12.137
+    },
+    {
+      "code": "VB",
+      "name": "Vogelsbergkreis",
+      "licenseExample": "VB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Vogelsbergkreis",
+      "funFact": "Hier liegt Europas größtes erloschenes Vulkangebiet, der Hoherodskopf ist beliebtes Ausflugsziel.",
+      "population": 103783,
+      "latitude": 50.6167,
+      "longitude": 9.3333
+    },
+    {
+      "code": "VEC",
+      "name": "Landkreis Vechta",
+      "licenseExample": "VEC – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Vechta",
+      "funFact": "Das Land zwischen Osnabrück und Bremen ist Hochburg des Reitsports und der Stoppelmarkt Vechta ist eines der ältesten Volksfeste.",
+      "population": 145507,
+      "latitude": 52.7284,
+      "longitude": 8.2912
+    },
+    {
+      "code": "VER",
+      "name": "Landkreis Verden",
+      "licenseExample": "VER – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Verden",
+      "funFact": "Berühmt für Pferdezucht und die Aller-Weser-Radroute sowie das Verdener Domensemble.",
+      "population": 138812,
+      "latitude": 52.9231,
+      "longitude": 9.2347
+    },
+    {
+      "code": "VG",
+      "name": "Vorpommern-Greifswald",
+      "licenseExample": "VG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Vorpommern-Greifswald",
+      "funFact": "Region mit Deutschlands sonnigsten Ostseeinseln Usedom und Rügen, beliebt als Urlaubsparadies.",
+      "population": 237526,
+      "latitude": 53.6752,
+      "longitude": 13.4117
+    },
+    {
+      "code": "VIE",
+      "name": "Kreis Viersen",
+      "licenseExample": "VIE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Viersen",
+      "funFact": "Naturpark Schwalm-Nette prägt die Landschaft und Radwandern entlang Mühlen und Wasserburgen ist beliebt.",
+      "population": 300189,
+      "latitude": 51.2549,
+      "longitude": 6.3918
+    },
+    {
+      "code": "VK",
+      "name": "Völklingen",
+      "licenseExample": "VK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Völklingen",
+      "funFact": "Das Weltkulturerbe Völklinger Hütte zeugt vom Industriezeitalter an der Saar.",
+      "population": 38273,
+      "latitude": 49.2522,
+      "longitude": 6.8583
+    },
+    {
+      "code": "VL",
+      "name": "Vogtländischer Oberlandkreis (Vogtländischer Oberland, historisch)",
+      "licenseExample": "VL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Vogtländischer_Oberland",
+      "funFact": "Region geprägt von Grenzlandgeschichte zwischen Thüringen, Sachsen und Böhmen.",
+      "population": 7845,
+      "latitude": 50.5745,
+      "longitude": 12.0906
+    },
+    {
+      "code": "VOF",
+      "name": "Vohenstrauß",
+      "licenseExample": "VOF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Vohenstrauß",
+      "funFact": "Die Stadt am Rande des Oberpfälzer Waldes ist bekannt für ihre Prozessionsfeste.",
+      "population": 7424,
+      "latitude": 49.6248,
+      "longitude": 12.3436
+    },
+    {
+      "code": "VR",
+      "name": "Vorpommern-Rügen",
+      "licenseExample": "VR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Vorpommern-Rügen",
+      "funFact": "Vorpommern-Rügen umfasst die Kreideküste der Insel Rügen sowie die Hansestadt Stralsund, beide UNESCO-Welterbe.",
+      "population": 218711,
+      "latitude": 54.4005,
+      "longitude": 13.1168
+    },
+    {
+      "code": "VS",
+      "name": "Schwarzwald-Baar-Kreis (Villingen-Schwenningen)",
+      "licenseExample": "VS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Schwarzwald-Baar-Kreis",
+      "funFact": "Am Rande der Schwäbischen Alb entspringen Donau und Neckar; Villingen ist Fasnet-Hochburg.",
+      "population": 213006,
+      "latitude": 48.0617,
+      "longitude": 8.4697
+    },
+    {
+      "code": "W",
+      "name": "Wuppertal",
+      "licenseExample": "W – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wuppertal",
+      "funFact": "Bekannt durch die Schwebebahn und als Geburtsstadt von Friedrich Engels.",
+      "population": 354912,
+      "latitude": 51.2562,
+      "longitude": 7.1508
+    },
+    {
+      "code": "WAF",
+      "name": "Kreis Warendorf",
+      "licenseExample": "WAF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Warendorf",
+      "funFact": "Das Münsterland ist von Schlössern und Pferdewirtschaft geprägt, in Warendorf steht das Deutsche Olympiade-Komitee für Reiterei.",
+      "population": 277481,
+      "latitude": 51.9533,
+      "longitude": 7.9873
+    },
+    {
+      "code": "WAK",
+      "name": "Wartburgkreis",
+      "licenseExample": "WAK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wartburgkreis",
+      "funFact": "Die Wartburg bei Eisenach ist UNESCO-Welterbe und Wirkstätte von Luther und der Heiligen Elisabeth.",
+      "population": 118791,
+      "latitude": 50.9766,
+      "longitude": 10.3142
+    },
+    {
+      "code": "WAN",
+      "name": "Wanne-Eickel",
+      "licenseExample": "WAN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wanne-Eickel",
+      "funFact": "Wanne-Eickel ist Standort des berühmten Cranger Kirmes – eines der größten Volksfeste Deutschlands.",
+      "population": 85000,
+      "latitude": 51.5378,
+      "longitude": 7.1461
+    },
+    {
+      "code": "WB",
+      "name": "Landkreis Wittenberg",
+      "licenseExample": "WB – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Wittenberg",
+      "funFact": "Wittenberg ist Lutherstadt und Ausgangspunkt der Reformation; UNESCO-Welterbe.",
+      "population": 124948,
+      "latitude": 51.8667,
+      "longitude": 12.65
+    },
+    {
+      "code": "WBS",
+      "name": "Worbis",
+      "licenseExample": "WBS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Worbis",
+      "funFact": "Worbis ist bekannt für seinen Bärenpark und die Thüringer Wurstkultur.",
+      "population": 5792,
+      "latitude": 51.3974,
+      "longitude": 10.3636
+    },
+    {
+      "code": "WDA",
+      "name": "Werdau",
+      "licenseExample": "WDA – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Werdau",
+      "funFact": "Die Textilstadt Werdau hat eine lange Industriegeschichte und ein Dampflok-Museum.",
+      "population": 20656,
+      "latitude": 50.7322,
+      "longitude": 12.3736
+    },
+    {
+      "code": "WER",
+      "name": "Werra-Meißner-Kreis",
+      "licenseExample": "WER – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Werra-Meißner-Kreis",
+      "funFact": "Die Region ist geprägt von Fachwerkstädten wie Eschwege und Bad Sooden-Allendorf.",
+      "population": 97999,
+      "latitude": 51.1915,
+      "longitude": 9.9912
+    },
+    {
+      "code": "WES",
+      "name": "Kreis Wesel",
+      "licenseExample": "WES – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kreis_Wesel",
+      "funFact": "Die Römer-Lippe-Route und das Schloss Moyland liegen im Kreis Wesel.",
+      "population": 457721,
+      "latitude": 51.6496,
+      "longitude": 6.6104
+    },
+    {
+      "code": "WF",
+      "name": "Landkreis Wolfenbüttel",
+      "licenseExample": "WF – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Wolfenbüttel",
+      "funFact": "Wolfenbüttel ist bekannt für die Herzog-August-Bibliothek und als Heimatstadt von Jägermeister.",
+      "population": 120398,
+      "latitude": 52.1662,
+      "longitude": 10.5391
+    },
+    {
+      "code": "WHV",
+      "name": "Wilhelmshaven",
+      "licenseExample": "WHV – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wilhelmshaven",
+      "funFact": "Wilhelmshaven ist Deutschlands größter Marinestandort und beherbergt das Deutsche Marinemuseum.",
+      "population": 76270,
+      "latitude": 53.5296,
+      "longitude": 8.1066
+    },
+    {
+      "code": "WI",
+      "name": "Wiesbaden",
+      "licenseExample": "WI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wiesbaden",
+      "funFact": "Wiesbaden ist eines der ältesten Kurbäder Europas und Hessens Landeshauptstadt.",
+      "population": 279003,
+      "latitude": 50.0826,
+      "longitude": 8.2415
+    },
+    {
+      "code": "WIL",
+      "name": "Landkreis Bernkastel-Wittlich",
+      "licenseExample": "WIL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Bernkastel-Wittlich",
+      "funFact": "Die Moselschleifen und traditionsreiche Weindörfer wie Bernkastel-Kues prägen die Region.",
+      "population": 113702,
+      "latitude": 49.9217,
+      "longitude": 6.8882
+    },
+    {
+      "code": "WIS",
+      "name": "Landkreis Nordwestmecklenburg (Wismar)",
+      "licenseExample": "WIS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wismar",
+      "funFact": "Wismar ist UNESCO-Welterbe für seine Backsteingotik und war lange Zeit Hansestadt.",
+      "population": 42141,
+      "latitude": 53.8916,
+      "longitude": 11.462
+    },
+    {
+      "code": "WK",
+      "name": "Wittstock/Dosse",
+      "licenseExample": "WK – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wittstock/Dosse",
+      "funFact": "Wittstock ist für seine komplett erhaltene Stadtmauer und Landesgartenschau bekannt.",
+      "population": 15094,
+      "latitude": 53.1651,
+      "longitude": 12.4951
+    },
+    {
+      "code": "WL",
+      "name": "Landkreis Harburg (Winsener Land, Winsen (Luhe))",
+      "licenseExample": "WL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Harburg",
+      "funFact": "Im Landkreis Harburg liegen Teile der Lüneburger Heide, einer der beliebtesten Naturparks Norddeutschlands.",
+      "population": 261296,
+      "latitude": 53.3664,
+      "longitude": 10.212
+    },
+    {
+      "code": "WLG",
+      "name": "Wolgast",
+      "licenseExample": "WLG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wolgast",
+      "funFact": "Wolgast wird auch als das Tor zur Insel Usedom bezeichnet und besitzt das Schloss der Herzöge von Pommern.",
+      "population": 11783,
+      "latitude": 54.0531,
+      "longitude": 13.7682
+    },
+    {
+      "code": "WM",
+      "name": "Landkreis Weilheim-Schongau",
+      "licenseExample": "WM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Weilheim-Schongau",
+      "funFact": "Die Region liegt im bayerischen Pfaffenwinkel mit einzigartiger Klosterlandschaft und dem UNESCO-Weltkulturerbe Wieskirche.",
+      "population": 137244,
+      "latitude": 47.8407,
+      "longitude": 11.1375
+    },
+    {
+      "code": "WN",
+      "name": "Rems-Murr-Kreis (Waiblingen)",
+      "licenseExample": "WN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Rems-Murr-Kreis",
+      "funFact": "Der Kreis ist Teil der Region Stuttgart und bekannt für Weinbau an der Rems.",
+      "population": 426665,
+      "latitude": 48.8328,
+      "longitude": 9.3164
+    },
+    {
+      "code": "WND",
+      "name": "Landkreis St. Wendel",
+      "licenseExample": "WND – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_St._Wendel",
+      "funFact": "Die Region grenzt an Frankreich und ist für das Bostalsee-Resort bekannt.",
+      "population": 88510,
+      "latitude": 49.4677,
+      "longitude": 7.1697
+    },
+    {
+      "code": "WOH",
+      "name": "Wolfhagen",
+      "licenseExample": "WOH – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wolfhagen",
+      "funFact": "Wolfhagen ist bekannt für seine historische Altstadt und das Mittelalter-Event 'Kultursommer'.",
+      "population": 12242,
+      "latitude": 51.3219,
+      "longitude": 9.1768
+    },
+    {
+      "code": "WOL",
+      "name": "Wolfsburg",
+      "licenseExample": "WOL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wolfsburg",
+      "funFact": "Wolfsburg ist die Heimat von Volkswagen und bekannt für die Autostadt.",
+      "population": 124371,
+      "latitude": 52.4227,
+      "longitude": 10.7865
+    },
+    {
+      "code": "WOR",
+      "name": "Landkreis Bad Tölz-Wolfratshausen (Wolfratshausen)",
+      "licenseExample": "WOR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Bad_Tölz-Wolfratshausen",
+      "funFact": "Wolfratshausen liegt am Zusammenfluss von Loisach und Isar und ist Ausgangspunkt für Floßfahrten nach München.",
+      "population": 128593,
+      "latitude": 47.9126,
+      "longitude": 11.4242
+    },
+    {
+      "code": "WOS",
+      "name": "Landkreis Freyung-Grafenau (Wolfstein)",
+      "licenseExample": "WOS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Freyung-Grafenau",
+      "funFact": "Wolfstein ist bekannt für seine Wallfahrtskirche und als Wintersportzentrum im Bayerischen Wald.",
+      "population": 78950,
+      "latitude": 48.8088,
+      "longitude": 13.5605
+    },
+    {
+      "code": "WR",
+      "name": "Landkreis Harz (Wernigerode)",
+      "licenseExample": "WR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Harz",
+      "funFact": "Wernigerode wird als 'bunte Stadt am Harz' bezeichnet und ist Ausgangspunkt der Harzquerbahn.",
+      "population": 213625,
+      "latitude": 51.8386,
+      "longitude": 10.7891
+    },
+    {
+      "code": "WS",
+      "name": "Wunsiedel im Fichtelgebirge",
+      "licenseExample": "WS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wunsiedel_im_Fichtelgebirge",
+      "funFact": "Wunsiedel ist berühmt für die Luisenburg-Festspiele und die größte Granit-Steinbruchsgruppe Europas.",
+      "population": 9174,
+      "latitude": 50.0425,
+      "longitude": 12.0018
+    },
+    {
+      "code": "WST",
+      "name": "Landkreis Ammerland (Westerstede)",
+      "licenseExample": "WST – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Ammerland",
+      "funFact": "Im Ammerland liegt der Park der Gärten, eine der größten Gartenanlagen Deutschlands, mit berühmter Rhododendronblüte.",
+      "population": 129955,
+      "latitude": 53.2551,
+      "longitude": 7.9328
+    },
+    {
+      "code": "WT",
+      "name": "Landkreis Waldshut",
+      "licenseExample": "WT – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Waldshut",
+      "funFact": "Die Wutachschlucht ist eines der spektakulärsten Naturschutzgebiete im Südwesten Deutschlands.",
+      "population": 139307,
+      "latitude": 47.6279,
+      "longitude": 8.2287
+    },
+    {
+      "code": "WTM",
+      "name": "Landkreis Wittmund",
+      "licenseExample": "WTM – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Wittmund",
+      "funFact": "Im Wattenmeer vor Wittmund liegen die legendären Ostfriesischen Inseln Spiekeroog und Langeoog.",
+      "population": 57825,
+      "latitude": 53.5786,
+      "longitude": 7.7708
+    },
+    {
+      "code": "WÜ",
+      "name": "Würzburg",
+      "licenseExample": "WÜ – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Würzburg",
+      "funFact": "Mit der Würzburger Residenz befindet sich hier ein UNESCO-Welterbe und Meisterwerk des Barock.",
+      "population": 128538,
+      "latitude": 49.7925,
+      "longitude": 9.938
+    },
+    {
+      "code": "WUG",
+      "name": "Landkreis Weißenburg-Gunzenhausen",
+      "licenseExample": "WUG – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Weißenburg-Gunzenhausen",
+      "funFact": "Gunzenhausen liegt am Altmühlsee im Fränkischen Seenland, einer beliebten Freizeitregion.",
+      "population": 99235,
+      "latitude": 49.1081,
+      "longitude": 10.7629
+    },
+    {
+      "code": "WUN",
+      "name": "Landkreis Wunsiedel im Fichtelgebirge",
+      "licenseExample": "WUN – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Wunsiedel_im_Fichtelgebirge",
+      "funFact": "Das Fichtelgebirge zählt zu Deutschlands ältesten Mittelgebirgen, berühmt für Granit, Porzellan und Luisenburg-Festival.",
+      "population": 71998,
+      "latitude": 50.0644,
+      "longitude": 12.0554
+    },
+    {
+      "code": "WW",
+      "name": "Westerwaldkreis",
+      "licenseExample": "WW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Westerwaldkreis",
+      "funFact": "Der 'Wäller' Westerwald ist bekannt für seine Töpferkultur und sanfte Mittelgebirgslandschaft.",
+      "population": 202490,
+      "latitude": 50.5649,
+      "longitude": 7.8728
+    },
+    {
+      "code": "WX",
+      "name": "Witzenhausen",
+      "licenseExample": "WX – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Witzenhausen",
+      "funFact": "Witzenhausen gilt als die Kirschenhochburg Deutschlands mit jährlich stattfindendem Kirschblütenfest.",
+      "population": 15551,
+      "latitude": 51.3419,
+      "longitude": 9.8555
+    },
+    {
+      "code": "WY",
+      "name": "Weyhe (ehemaliger Landkreis in Niedersachsen, historisch)",
+      "licenseExample": "WY – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Weyhe",
+      "funFact": "Weyhe wurde 1974 aus mehreren Dörfern südlich von Bremen gebildet und ist als Pendlergemeinde Teil der Stadtregion Bremen.",
+      "population": 30459,
+      "latitude": 52.9831,
+      "longitude": 8.8649
+    },
+    {
+      "code": "WZL",
+      "name": "Wanzleben",
+      "licenseExample": "WZL – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wanzleben-Börde",
+      "funFact": "Wanzleben liegt im Herzen der fruchtbaren Magdeburger Börde und ist für ihre Getreidespeicher beiderseits der Straße bekannt.",
+      "population": 14859,
+      "latitude": 52.0495,
+      "longitude": 11.4565
+    },
+    {
+      "code": "X",
+      "name": "NATO-Hauptquartiere (Sonderkennzeichen)",
+      "licenseExample": "X – 1234",
+      "wikiLink": "https://de.wikipedia.org/wiki/Wesel",
+      "funFact": "Heute dient das 'X'-Kennzeichen als Unterscheidungszeichen für Fahrzeuge internationaler NATO-Hauptquartiere in Deutschland. Ursprünglich war 'X' einst ausschließlich für Export‑ und Zoll‑Kennzeichen vorgesehen.",
+      "population": 60765,
+      "latitude": 51.6567,
+      "longitude": 6.6146
+    },
+    {
+      "code": "Y",
+      "name": "Bundeswehr (Sonderkennzeichen)",
+      "licenseExample": "Y – 123456",
+      "wikiLink": "https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Deutschland)#Kürzel_für_Bundeswehr,_Bundespolizei_und_das_Technische_Hilfswerk",
+      "funFact": "Das 'Y'-Kennzeichen ist heute exklusiv für Bundeswehrfahrzeuge reserviert. Bei der Gründung der Bundeswehr 1955 wurde 'Y' gewählt, da alle anderen Kombinationen wie 'BW' bereits vergeben waren.",
+      "population": null,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "code": "Z",
+      "name": "Landkreis Zwickau",
+      "licenseExample": "Z – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Landkreis_Zwickau",
+      "funFact": "In Zwickau begann die Erfolgsgeschichte des Trabant, und die Auto Union wurde hier gegründet.",
+      "population": 299702,
+      "latitude": 50.7108,
+      "longitude": 12.4894
+    },
+    {
+      "code": "ZE",
+      "name": "Zerbst/Anhalt",
+      "licenseExample": "ZE – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Zerbst/Anhalt",
+      "funFact": "In Zerbst wurde Katharina die Große geboren, die spätere Zarin von Russland.",
+      "population": 20458,
+      "latitude": 51.9645,
+      "longitude": 12.0844
+    },
+    {
+      "code": "ZI",
+      "name": "Zittau",
+      "licenseExample": "ZI – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Zittau",
+      "funFact": "Die Stadt liegt im Dreiländereck zu Polen und Tschechien und ist bekannt für ihr Fastentuch von 1472.",
+      "population": 25546,
+      "latitude": 50.8996,
+      "longitude": 14.8076
+    },
+    {
+      "code": "ZP",
+      "name": "Zschopau",
+      "licenseExample": "ZP – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Zschopau",
+      "funFact": "Als Motorradstadt prägte Zschopau mit DKW und MZ die ostdeutsche Zweiradgeschichte.",
+      "population": 9441,
+      "latitude": 50.7478,
+      "longitude": 13.0777
+    },
+    {
+      "code": "ZR",
+      "name": "Zeulenroda-Triebes",
+      "licenseExample": "ZR – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Zeulenroda-Triebes",
+      "funFact": "Zeulenroda ist wegen seines Stausees und der Textilindustrie bekannt.",
+      "population": 16891,
+      "latitude": 50.652,
+      "longitude": 11.9802
+    },
+    {
+      "code": "ZS",
+      "name": "Zossen",
+      "licenseExample": "ZS – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Zossen",
+      "funFact": "Zossen war Standort des ehemals streng geheimen sowjetischen Militärkomplexes Wünsdorf.",
+      "population": 21447,
+      "latitude": 52.2163,
+      "longitude": 13.4497
+    },
+    {
+      "code": "ZW",
+      "name": "Zweibrücken",
+      "licenseExample": "ZW – AB 123",
+      "wikiLink": "https://de.wikipedia.org/wiki/Zweibrücken",
+      "funFact": "Rosenstadt mit international bekanntem Rosengarten und Geburtsstadt von Herzog Karl II. August von Pfalz-Zweibrücken.",
+      "population": 34290,
+      "latitude": 49.2497,
+      "longitude": 7.3695
+    }
+  ]
+}
